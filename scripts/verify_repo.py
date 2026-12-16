@@ -174,8 +174,8 @@ else:
                 errors.append("state-base-cards: %s missing cell %s" % (code, cell))
         if "**押金五槽**" in body:
             dep += 1
-    if dep < 42:
-        errors.append("state-base-cards: deposit five-slot line in only %d cards (expected >= 42)" % dep)
+    if dep < 51:
+        errors.append("state-base-cards: deposit five-slot line in only %d cards (expected >= 51)" % dep)
     ok.append("state-base-cards: 51 jurisdictions with cells A-H; deposit five slots in %d cards" % dep)
     # city overlays: >= 50 city sections
     cov = read("protocols/city-overlays-2026-12-16.md")

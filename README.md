@@ -48,8 +48,8 @@ What lives in the repo is the part that does **not** rot:
 ```
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
-  state-data-protocol.md              # SBL v2.3: base card, locator, five slots, code entry table, exits
-  state-base-cards.md                 # 8-cell base cards: 51 jurisdictions (15 detailed + 36 standard); deposit five slots 42/51
+  state-data-protocol.md              # SBL v2.4: base card, locator, five slots, code entry table, exits
+  state-base-cards.md                 # 8-cell base cards: 51 jurisdictions (15 detailed + 36 standard); deposit five slots 51/51
   next-step-protocol.md               # Stage 3 no-card playbook: triage, executable test, rule of 3
   city-overlays-2026-12-16.md         # 50 cities: largest city of each jurisdiction (15 detailed + 35 standard; DC = state)
   tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
@@ -152,6 +152,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.1** — **close-out pass**: deposit five-slot lines for the last 9 detailed cards → **51/51 cards**; **SOL + arb_law** filled for all 36 standard cards; 4 conflicts resolved on current official texts (VT cap $10,000 · WV fee $50–$70 = statute tiers + $20 · DC judicial review 14 days under Rule 73 · MT $30 = $20 + $10 tech surcharge). SDP → SBL v2.4.
 - **v0.8.0** — **standard-card fill-in pass**: 36 standard cards gain a **deposit five-slot line** (42/51 cards now carry deposit samples); **C column** (filing fee / lawyer / appeal de novo) and **E column** negative findings (mini_WARN / rent_control / ARL) re-verified per state; **city overlays extended to 50 cities** (largest city of every jurisdiction except DC); corrections logged (AL 60 days · CO HB25-1249 · ID cap $15,000 · OK 45 days · SD 21 days · SC fee $105 from 2027 · WI $124/$131.50 · MA/MN mini-WARN 0 · MD ARL §14-1328). SDP → SBL v2.3.
 - **v0.7.0** — **51-jurisdiction state base cards complete** (added the remaining 36 standard cards: same 8-cell A–H template; `public` open-records cell added to B; unverified cells marked ⚪; city overlays remain the 15 largest cities). SDP → SBL v2.2.
 - **v0.6.3** — RSR gains **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees, LIVE, eff. 2025-05-12, only live-event tickets and short-term lodging) and the **FTC Rental Housing Fee Practices ANPRM** (PENDING, 2026-03-13, does not amend Part 464); 50-question regression on v0.6.2 archived (**46 card hits**, Q04/Q12 now hit, 0 borrowed, 0 invented, 362 lookups).

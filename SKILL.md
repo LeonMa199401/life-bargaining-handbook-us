@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.8.0
+version: 0.8.1
 status: sample-62-online
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -161,7 +161,7 @@ Use these nine fields, in this order:
 
 ## 5. State Base & Rule Locator — one base per state, any question (⭐ v0.3.0)
 
-**Read `protocols/state-data-protocol.md` (SBL v2.3) in full.** In short — two invariants:
+**Read `protocols/state-data-protocol.md` (SBL v2.4) in full.** In short — two invariants:
 
 **Invariant 1 — one base card per state (8 cells), the same for every question**
 A code entry & search pattern · **B Code Map** (topic → code/chapter — the locator's core) · C procedure base (small-claims cap · filing fee · lawyer? · appeal de novo · SOL · arbitration act) · D agencies · E flags (rent_control · ARL · wage floor · FEPA · mini-WARN · noncompete · privacy) · F city overlay · G federal floor (FLSA · FCRA · FDCPA · WARN · FAA · NSA) · H check meta.
@@ -178,7 +178,7 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 **New issues add a criterion (five-slot shell + topic tag) — the state base card does not change.**
 
 **Also in this layer:**
-- `protocols/state-base-cards.md` — 8-cell base cards for **all 51 jurisdictions**, checked 2026-12-16: 15 detailed top-population cards (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN) and 36 standard cards (8 cells each). **Deposit five-slot samples: 42/51** (6 detailed — CA·NY·TX·FL·WA·GA — plus all 36 standard); C-column (filing fee / lawyer / appeal de novo) and E-column negative findings (mini_WARN / rent_control / ARL) were re-verified for the 36 standard jurisdictions; city overlay cell F now points to 50 verified cities. Unverified cells remain ⚪.
+- `protocols/state-base-cards.md` — 8-cell base cards for **all 51 jurisdictions**, checked 2026-12-16: 15 detailed top-population cards (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN) and 36 standard cards (8 cells each). **Deposit five-slot samples: 51/51** (all detailed + standard cards); **SOL (written contract / personal injury / oral) and `arb_law` (general arbitration statute) filled for the 36 standard cards**; C-column (filing fee / lawyer / appeal de novo) and E-column negative findings (mini_WARN / rent_control / ARL) were re-verified for the 36 standard jurisdictions; city overlay cell F now points to 50 verified cities. Unverified cells remain ⚪.
 - `protocols/tag-subtopics.md` — **tag → sub-topic index** (search words, likely chapter, and the card — or `gap`). Use after Stage −1, before Code Map.
 
 ---
@@ -238,6 +238,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.8.1** — **close-out pass**: deposit five-slot lines added for the last 9 detailed cards (PA · IL · OH · NC · MI · NJ · VA · AZ · TN) → **51/51 cards**; **SOL + arb_law** filled for all 36 standard cards (written contract / personal injury / oral + general arbitration act with cite and ✅/🟡); **4 conflicts resolved on current official text**: VT small-claims cap $10,000 (2023 No. 46; old form $5,000 superseded; $5,000 only §5531(e) consumer-credit/medical debt), WV filing fee $50/$55/$60/$70 (= §50-3-1(a) tiers + $20 §50-3-1(g); SCA-MI-400 rev. 07/04/2025; old 2024 table obsolete), DC Motion for Judicial Review **14 calendar days** (Super. Ct. Civ. R. 73(b)(4)(A)(i), Promulgation Order 25-02; CMP "10 business days" obsolete) and Application for Allowance of Appeal 3 business days (§17-307(b) text says "three days"), MT filing fee **$30** (= $20 §25-35-608(1)(a) + $10 §3-1-317(1)(b) technology surcharge; defendant appearance $20). SDP → SBL v2.4; verifier now requires `押金五槽` in **every** card (51).
 - **v0.8.0** — **standard-card fill-in pass (deposit · procedure · flags · cities)**: all 36 standard cards gain a **押金五槽** line (deadline · trigger · itemization · wear-and-tear · penalty · cap — 42/51 cards now have deposit samples); **C column** now carries verified **filing fee / lawyer / appeal de novo** per state; **E column** fills **mini_WARN / rent_control / ARL** negative findings; **35 more city overlays** added to `protocols/city-overlays-2026-12-16.md` (50 cities total = largest city of every jurisdiction except DC). Corrections: AL 60-day deposit return; CO HB25-1249 (eff. 2026-01-01); CT 21 days; ID small-claims cap $5,000 → $15,000 (2026 ch. 196); MA/MN mini-WARN = 0; MD ARL §14-1328; OK 45-day deposit return; SD 21 days (SL 2026 ch. 179); SC fee $70 → $105 from 2027-01-01; WI filing total $124 (Milwaukee $131.50). SDP → SBL v2.3; verifier expects a `押金五槽` line in every card and ≥50 city sections. Research notes in `_state_cards_batch2/（batchA–F，工作区，不在仓库内）`.
 - **v0.7.0** — **51-jurisdiction state base cards complete**: added the remaining **36 standard cards** (AL AK AR CO CT DE HI ID IN IA KS KY LA ME MD MA MN MS MO MT NE NV NH NM ND OK OR SC SD UT VT WV WI WY DC) to `protocols/state-base-cards.md` — same 8-cell template A–H; B adds a `public` (open-records statute) cell; C keeps the code-map small-claims cap and marks fee/lawyer/de novo ⚪ unless verified; E fills flags with ✅/🟡/⚪; F gives largest city + municipal code and marks the city overlay ⚪ (only the 15 largest cities have overlays). SDP → SBL v2.2. Verifier expects **51** cards.
 - **v0.6.3** — Rule Status Register adds **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees — LIVE, effective 2025-05-12, covers only live-event tickets and short-term lodging; eCFR current to 2026-09-22) and **FTC Rental Housing Fee Practices ANPRM** (PENDING, 91 FR 12325, 2026-03-13, comments closed 2026-04-13 — does not amend Part 464); `tag-subtopics` deceptive-pricing gap notes the scope. **50-question regression** on the patched pack: 50/50 structure, **46 card hits** (Q04 → US-61, Q12 → US-62), 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, 362 lookups; archived in `tests/`.
@@ -255,5 +256,5 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 - **v0.2.0** — online standard: added **Stage −1 Jurisdiction Step** (connecting points + city overlay + special jurisdictions); new `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, conflict/cannot-retrieve exits); new `protocols/rule-status-register.md` (alive/dead + quarterly sweep); US-03 becomes the SD-1 pilot; each criterion gains a parameter slot.
 - **v0.1.1** — after the 20-question English-reader test: "which state" as question 0 (now folded into Stage −1); US-03 state-not-in-table fallback; source tags aligned with `protocols/verification-log.md`.
 - **v0.1.0** — sample: 15 criteria, method skeleton, source discipline.
-- **Next**: (1) quarterly sweep per `protocols/rule-status-register.md` §5 (federal register → agencies → the 51 jurisdictions, priority the 15 detailed ones → appellate courts); (2) gaps marked `gap` in `protocols/tag-subtopics.md` — add a card only when the rule of 3 is met (`protocols/next-step-protocol.md` §6), otherwise patch an existing card's "When it fails"; (3) add the remaining **9 deposit five-slot samples** for detailed cards PA·IL·OH·NC·MI·NJ·VA·AZ·TN; (4) drive down the remaining ⚪ in the 36 standard cards (SOL / arb_law / some city-level minimum-wage and paid-leave checks); (5) set the GitHub remote and the real LICENSE copyright e-mail.
+- **Next**: (1) quarterly sweep per `protocols/rule-status-register.md` §5 (federal register → agencies → the 51 jurisdictions, priority the 15 detailed ones → appellate courts); (2) gaps marked `gap` in `protocols/tag-subtopics.md` — add a card only when the rule of 3 is met (`protocols/next-step-protocol.md` §6), otherwise patch an existing card's "When it fails"; (3) drive down the remaining ⚪ (some agency/regulator cells, scattered city-level minimum-wage and paid-leave checks, and non-core C details); (4) set the GitHub remote (LICENSE copyright is now "Leon").
 - **Caveat**: not legal advice. Statutes and rules change; every citation carries the date it was checked.
