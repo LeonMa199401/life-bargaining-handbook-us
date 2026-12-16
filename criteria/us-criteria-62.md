@@ -1,4 +1,4 @@
-# The Issue Cards — U.S. Edition (v0.8.2 · 62 cards)
+# The Issue Cards — U.S. Edition (v0.8.3 · 62 cards)
 
 **62 cards**: US-01 … US-15 (first sample) + US-16 … US-60 (added v0.5.0) + US-61 … US-62 (added v0.6.0: child labor · NLRA concerted activity). Each card is a shell: it says what to look up and what to do in what order.
 
