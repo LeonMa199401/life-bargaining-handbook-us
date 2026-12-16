@@ -160,18 +160,18 @@ else:
         errors.append("README still says license not set")
     ok.append("LICENSE present (MIT)")
 
-# --- 8. top-15 state base cards + tag subtopics --------------------------
+# --- 8. state base cards (51) + tag subtopics -----------------------------
 sbc = read("protocols/state-base-cards.md")
 st = re.findall(r"(?m)^### ([A-Z]{2}) ", sbc)
-if len(st) != 15 or len(set(st)) != 15:
-    errors.append("state-base-cards: expected 15 state cards, found %d (%s)" % (len(st), ",".join(st)))
+if len(st) != 51 or len(set(st)) != 51:
+    errors.append("state-base-cards: expected 51 state cards, found %d (%s)" % (len(st), ",".join(st)))
 else:
     bl = re.split(r"(?m)^### [A-Z]{2} ", sbc)[1:]
     for code, body in zip(st, bl):
-        for cell in ("**G 联邦地板**", "**H 核验元**"):
+        for cell in ("**A**", "**B Code Map**", "**C**", "**D**", "**E**", "**F 城市**", "**G 联邦地板**", "**H 核验元**"):
             if cell not in body:
                 errors.append("state-base-cards: %s missing cell %s" % (code, cell))
-    ok.append("state-base-cards: 15 states with cells A-H (%s)" % " ".join(st))
+    ok.append("state-base-cards: 51 jurisdictions with cells A-H")
 ts = read("protocols/tag-subtopics.md")
 tags = ["employment", "housing", "consumer", "privacy", "platform", "procedure", "public"]
 missing_tags = [x for x in tags if not re.search(r"(?m)^## \d+\. " + x + r"[（ ]", ts)]

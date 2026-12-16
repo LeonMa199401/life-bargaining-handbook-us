@@ -48,8 +48,8 @@ What lives in the repo is the part that does **not** rot:
 ```
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
-  state-data-protocol.md              # SBL v2.1: base card, locator, five slots, code entry table, exits
-  state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16) + city overlays (cell F)
+  state-data-protocol.md              # SBL v2.2: base card, locator, five slots, code entry table, exits
+  state-base-cards.md                 # 8-cell base cards: 51 jurisdictions (15 detailed + 36 standard, checked 2026-12-16)
   next-step-protocol.md               # Stage 3 no-card playbook: triage, executable test, rule of 3
   city-overlays-2026-12-16.md         # largest city of each top-15 state: verified city rules + sources
   tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
@@ -91,7 +91,7 @@ CHANGELOG.md
 
 1. `SKILL.md` — stages, red lines, source tags.
 2. `criteria/us-criteria-62.md` — pull the matching card (shell); `protocols/tag-subtopics.md` maps tag → sub-topic → search words.
-3. `protocols/state-data-protocol.md` — load/get the state base card (`protocols/state-base-cards.md` for the top 15), run the locator, fill the five slots.
+3. `protocols/state-data-protocol.md` — load the state base card (`protocols/state-base-cards.md`: 51 jurisdictions — 15 detailed + 36 standard), run the locator, fill the five slots.
 4. `code-maps/code-map-51.md` — topic → which code / chapter.
 5. `protocols/rule-status-register.md` — before citing any federal rule.
 
@@ -119,7 +119,7 @@ CHANGELOG.md
 
 ### 3) Quarterly sweep
 
-Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / DOL WHD / EEOC / CFPB → the 15 top-state legislatures & AGs → appellate courts. Update the register, bump the version.
+Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / DOL WHD / EEOC / CFPB → the 51 jurisdictions (priority: the 15 detailed states) → appellate courts. Update the register, bump the version.
 
 ### 4) Do **not** PR
 
@@ -127,7 +127,7 @@ State-specific numbers, limits or dates into `criteria/` or the README. A number
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 15 state base cards (8 cells A–H), 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H), 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -152,6 +152,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.7.0** — **51-jurisdiction state base cards complete** (added the remaining 36 standard cards: same 8-cell A–H template; `public` open-records cell added to B; unverified cells marked ⚪; city overlays remain the 15 largest cities). SDP → SBL v2.2.
 - **v0.6.3** — RSR gains **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees, LIVE, eff. 2025-05-12, only live-event tickets and short-term lodging) and the **FTC Rental Housing Fee Practices ANPRM** (PENDING, 2026-03-13, does not amend Part 464); 50-question regression on v0.6.2 archived (**46 card hits**, Q04/Q12 now hit, 0 borrowed, 0 invented, 362 lookups).
 - **v0.6.2** — full QA pass: all 62 cards share the same shell (five slots + three ordered actions, no state numbers); base cards carry cells G/H; SKILL publishes the nine-field output format; stale cross-references fixed; verifier checks card structure and tags.
 - **v0.6.1** — **62 issue cards** · top-15 state base cards with **city overlays** · **`protocols/next-step-protocol.md`** (no-card playbook: executable next step, rule of 3 against card inflation) · real-post 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).

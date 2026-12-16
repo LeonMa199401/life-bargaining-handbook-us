@@ -1,7 +1,7 @@
-# State Base & Rule Locator (SBL) v2.1 — 2026-12-16
+# State Base & Rule Locator (SBL) v2.2 — 2026-12-16
 
 > **为什么从 v0.2 改**：v0.2 把取数办法按 10 个问题类写成 10 张模板（SD-1…SD-10）——**问题无限，模板就永远写不完**，每出新问题都要新模板。
-> **v2.1 (2026-12-16)** 15 个人口州底座卡已填实（`protocols/state-base-cards.md`，含 15 城市叠加层）；其余 36 法域走 Code Map + 运行时取数。
+> **v2.2 (2026-12-16)** **51 法域底座卡已全部建成**（`protocols/state-base-cards.md`：15 个人口州详版，含押金样例与 15 城叠加层；其余 36 法域标准版，8 格满、未核标 ⚪）。
 > **本版**：**一州一张「州底座卡」（与问题无关）＋ 一套通用「定位算法」（与问题无关）＋ 五个固定槽位（与问题无关）**。不再有「类」——只剩「给问题打主题标签 → 在 Code Map 里查一次表」。
 
 ---
@@ -103,11 +103,11 @@ H stale_after=6m
 
 ---
 
-## 4. 州底座卡（15 人口州 → `protocols/state-base-cards.md`）
+## 4. 州底座卡（51 法域 → `protocols/state-base-cards.md`）
 
-**完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN（人口前 15，核于 2026-12-16）。
+**完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— 51 法域全建（2026-12-16）：15 个人口州详版（CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN）＋ 其余 36 法域标准版（AL…WY + DC）。
 - 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限等） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control） · F 城市叠加（15 州最大城市已核，详见 `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一） · H 核验元。6 张卡另附**押金五槽**样例（截至 2026-12-16）。
-- 其余 36 法域：`code-maps/code-map-51.md` v1.1（51 行全核）定位法典 → `§2` Locator → `§3` 五槽。
+- 其余 36 法域：标准版卡已建（8 格满）；B 的 5 列取自 `code-maps/code-map-51.md` v1.1，F 格只到「最大城市＋市政法典入口」，城市叠加未核 ⚪。格内未标 ✅ 的一律先当 ⚪，按 `§2` Locator → `§3` 五槽取数。
 - 已验证押金五槽（样例，核于 2026-12-16）：CA 21 日 （腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）。
 - **数值仍以运行时复核为准**（SDP §5）。
 

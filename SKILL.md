@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.6.3
+version: 0.7.0
 status: sample-62-online
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -45,7 +45,7 @@ Ask **connecting points** (哪些连接点):
 
 Then resolve:
 
-1. **State** → does it have a full **base card** in the top-15 worked set (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN)? Yes → load that card (`protocols/state-base-cards.md`, 8 cells). No → **do not borrow another state's number**: take that state's row in `code-maps/code-map-51.md` → run the **State Base & Rule Locator** (`protocols/state-data-protocol.md`): Tag → Code Map → five slots, and mark numbers ⚪ until retrieved.
+1. **State** → load that state's **base card** from `protocols/state-base-cards.md` (all **51 jurisdictions**: 15 detailed top-population cards — CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN — and 36 standard cards). Cells tagged ⚪ are unverified: **do not borrow another state's number** — run the **State Base & Rule Locator** (`protocols/state-data-protocol.md`): Tag → Code Map → five slots, and mark numbers ⚪ until retrieved.
 2. **City** → big cities have their own ordinances (rent control, local ARL, minimum wage, 311). Ask "which city?" — cell **F** of the state card and `protocols/city-overlays-2026-12-16.md` give the largest city of each top-15 state; other cities → municipal code (⚪ until checked).
 3. **Choice-of-law / arbitration clause** → if the contract picks another state's law (remote work, app ToS), treat the governing law as an open question (see US-02).
 4. **Special jurisdictions → fall back to the general path, do not pretend**: federal employees, military, tribal lands, U.S. territories (PR / VI / GU), and **non-U.S. users** (UK / EU — this edition gives the U.S. rule only; EU users get the DSA note in US-08, UK users get the general path).
@@ -161,7 +161,7 @@ Use these nine fields, in this order:
 
 ## 5. State Base & Rule Locator — one base per state, any question (⭐ v0.3.0)
 
-**Read `protocols/state-data-protocol.md` (SBL v2.1) in full.** In short — two invariants:
+**Read `protocols/state-data-protocol.md` (SBL v2.2) in full.** In short — two invariants:
 
 **Invariant 1 — one base card per state (8 cells), the same for every question**
 A code entry & search pattern · **B Code Map** (topic → code/chapter — the locator's core) · C procedure base (small-claims cap · filing fee · lawyer? · appeal de novo · SOL · arbitration act) · D agencies · E flags (rent_control · ARL · wage floor · FEPA · mini-WARN · noncompete · privacy) · F city overlay · G federal floor (FLSA · FCRA · FDCPA · WARN · FAA · NSA) · H check meta.
@@ -178,7 +178,7 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 **New issues add a criterion (five-slot shell + topic tag) — the state base card does not change.**
 
 **Also in this layer:**
-- `protocols/state-base-cards.md` — full 8-cell base cards for the **top 15 states** (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN), checked 2026-12-16; other 36 → code map + runtime lookup.
+- `protocols/state-base-cards.md` — 8-cell base cards for **all 51 jurisdictions**, checked 2026-12-16: 15 detailed top-population cards (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN; deposit worked examples + city overlays) and 36 standard cards (8 cells, unverified cells marked ⚪).
 - `protocols/tag-subtopics.md` — **tag → sub-topic index** (search words, likely chapter, and the card — or `gap`). Use after Stage −1, before Code Map.
 
 ---
@@ -189,7 +189,7 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 
 - **Before any answer rests on a federal rule**: check the register. If the rule is **VACATED / WITHDRAWN** → never cite it as authority; say when it died (🟢 case) and give the substitute.
 - **Must re-check before answering** when: the rule is <3 years old · has been litigated · its tag is ⚪/🟡 · the user says "I heard it changed" · the register row is >6 months stale.
-- **Quarterly sweep** (§5 of the register): federalregister.gov → agencies (FTC/DOL/EEOC/CFPB) → the 15 top-state legislatures & AGs → appellate courts.
+- **Quarterly sweep** (§5 of the register): federalregister.gov → agencies (FTC/DOL/EEOC/CFPB) → the 51 jurisdictions (priority: the 15 detailed states) → appellate courts.
 - **Conflict** (found ≠ stored) → answer on the current value + log `CONFLICT | …` + fix next version (mirrors the Chinese edition's "conflict triggers maintenance").
 
 ---
@@ -238,6 +238,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.7.0** — **51-jurisdiction state base cards complete**: added the remaining **36 standard cards** (AL AK AR CO CT DE HI ID IN IA KS KY LA ME MD MA MN MS MO MT NE NV NH NM ND OK OR SC SD UT VT WV WI WY DC) to `protocols/state-base-cards.md` — same 8-cell template A–H; B adds a `public` (open-records statute) cell; C keeps the code-map small-claims cap and marks fee/lawyer/de novo ⚪ unless verified; E fills flags with ✅/🟡/⚪; F gives largest city + municipal code and marks the city overlay ⚪ (only the 15 largest cities have overlays). SDP → SBL v2.2. Verifier expects **51** cards.
 - **v0.6.3** — Rule Status Register adds **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees — LIVE, effective 2025-05-12, covers only live-event tickets and short-term lodging; eCFR current to 2026-09-22) and **FTC Rental Housing Fee Practices ANPRM** (PENDING, 91 FR 12325, 2026-03-13, comments closed 2026-04-13 — does not amend Part 464); `tag-subtopics` deceptive-pricing gap notes the scope. **50-question regression** on the patched pack: 50/50 structure, **46 card hits** (Q04 → US-61, Q12 → US-62), 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, 362 lookups; archived in `tests/`.
 - **v0.6.2** — full QA pass (decision · execution · operational · output · accuracy · structure): old 15 cards rewritten to the template (**Five slots shell** with 5 bullets + **Three actions, in order** with 3 steps); all state-specific numbers removed from `criteria/` (worked examples now live only in `protocols/state-base-cards.md`); US-02 tag `federal only` → `procedure`; state base cards gain cells **G** and **H**; SKILL gains the nine-field **Output format**; stale references fixed (Stage −1, SDP, README, tests README, tag index, RSR sweep, code-map note, Chinese notes); `verify_repo.py` now checks three actions, five slots, topic tags and G/H cells.
 - **v0.6.1** — added **`protocols/next-step-protocol.md`** (Stage 3 gap playbook: out-of-scope branch · D1–D4 triage · executable test · five slots for gaps · six-line gap block · stop rules · **rule of 3** against card inflation); SKILL Stage 3 rewritten to point to it; SDP §5 gains a `gap` exit; tests README adds the executable-next-step scoring bar.

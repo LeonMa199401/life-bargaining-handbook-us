@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.7.0 — 2026-12-16 · 51-jurisdiction state base cards complete
+- **Added the remaining 36 standard state base cards** to `protocols/state-base-cards.md` (AL AK AR CO CT DE HI ID IN IA KS KY LA ME MD MA MN MS MO MT NE NV NH NM ND OK OR SC SD UT VT WV WI WY DC), same 8-cell template A–H as the 15 detailed cards.
+- **B Code Map**: employment/housing/consumer/procedure/privacy copied from the verified `code-maps/code-map-51.md` v1.1; added **`public`** (state open-records statute + cite) for every state.
+- **C**: small-claims cap from the Code Map; filing fee / lawyer / appeal de novo recorded only where verified this round (✅/🟡), otherwise ⚪.
+- **D/E/F**: AG, labor, civil-rights agency, regulator, self-help; flags (rent_control, ARL, wage_floor, FEPA, mini_WARN, noncompete, privacy); largest city + municipal code, city overlay marked ⚪ (only the 15 largest cities have verified overlays).
+- **SDP → SBL v2.2**; head says all 51 jurisdictions built (15 detailed + 36 standard). `verify_repo.py` now expects **51** cards and checks A–H cells on every card. SKILL / README / docs / RSR sweep text updated.
+
 ## v0.6.3 — 2026-12-16 · 16 CFR Part 464 into RSR + 50-question regression
 - **RSR**: added **FTC Rule on Unfair or Deceptive Fees (16 CFR Part 464)** — LIVE, effective 2025-05-12 (90 FR 2166, 2025-01-10); covers only **live-event tickets and short-term lodging** (total price incl. mandatory fees; not airfare, car rental, restaurant surcharges, ordinary long-term rent); eCFR current to 2026-09-22 ✅. Added **FTC Rental Housing Fee Practices ANPRM** — PENDING (91 FR 12325, 2026-03-13; comments closed 2026-04-13; expressly does **not** amend Part 464). `tag-subtopics` deceptive-pricing gap now states the Part 464 scope.
 - **50-question regression** (same questions, online standard, 10 sessions × 5) on v0.6.2 + RSR patch: 50/50 structured; **46 card hits** (Q04 → US-61, Q12 → US-62 — both were gaps in v0.5.0) + 1 jurisdiction boundary (Q47) + 1 out-of-scope (Q48) + 1 red line (Q49) + 1 safety gate (Q50); dead-rule traps 3/3 (Q14, Q26, Q32); 0 borrowed state numbers; 0 invented citations (spot check); 362 lookups (avg 7.2). Q17/Q18/Q20 correctly apply Part 464's scope limit.

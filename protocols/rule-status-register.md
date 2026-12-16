@@ -67,7 +67,7 @@
 
 1. **federalregister.gov**：搜 `FTC`、`DOL`、`EEOC`、`CFPB` 近 90 天 final rules / withdrawals
 2. **机构新闻页**：FTC · DOL WHD · EEOC · CFPB 的 "enforcement" / "rule" 栏目
-3. **州层**：15 个有底座卡的州（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN）立法会/AG 的 consumer & labor 新法页；其余 36 州按 Code Map 抽查
+3. **州层**：51 法域底座卡（`protocols/state-base-cards.md`）——优先扫 15 个人口州（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN）的立法会/AG 新法页，其余 36 法域按 Code Map 抽查
 4. **法院**：联邦上诉法院 / 州最高法院近 90 天涉行政规则判决
 
 **产出**：更新 §3 表的状态列＋`最后核于`；新增条目记入；死了的写"VACATED，替代路径：…"。
