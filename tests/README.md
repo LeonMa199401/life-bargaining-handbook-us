@@ -1,6 +1,6 @@
 # Tests — how to run and score
 
-> **Note (v0.8.5):** the pack ships **62 cards** (US-01…US-62; every card has five slots + three ordered actions), a no-card playbook (`protocols/next-step-protocol.md`), **51-jurisdiction state base cards** (8 cells + deposit five slots on every card; deposit samples 51/51) with **50 city overlays**, and a tag → subtopic index. The recorded baselines below (20 / 50 / real-50 / regression) were run on v0.6.0–v0.6.3 card logic; the v0.7.0–v0.8.1 state-data additions did not change card text or the answer format, and no new 50-question run has been recorded since. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
+> **Note (v0.8.6):** the pack ships **62 cards** (US-01…US-62; every card has five slots + three ordered actions), a no-card playbook (`protocols/next-step-protocol.md`), **51-jurisdiction state base cards** (8 cells + deposit five slots on every card; deposit samples 51/51) with **50 city overlays**, and a tag → subtopic index. The baselines below were run on v0.6.0–v0.6.3 card logic, except the **v0.8.5 regression (2026-12-17)**, which is the current baseline for the v0.8.x pack. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
 
 ## What's here
 
@@ -19,6 +19,8 @@
 | `pilot-gap-protocol-2026-12-16.md` | Next-Step Protocol pilot: 4 real gap questions re-run (v0.6.1) — 4/4 gap block + executable test |
 | `raw-answers-50-regression-2026-12-16.md` | Regression run of the same 50 questions on v0.6.2 + RSR Part 464 rows (online standard; ~425 KB) |
 | `report-50-regression-2026-12-16.md` | What the regression run found (Chinese) — 46 card hits, Q04/Q12 now hit, Part 464 scope applied correctly |
+| `raw-answers-50-regression-v085-2026-12-17.md` | Regression of the same 50 questions on **v0.8.5** (10 sessions × 5, online standard; ~443 KB) — the v0.8.x baseline |
+| `report-50-regression-v085-2026-12-17.md` | What the v0.8.5 regression found (Chinese) — 46 card hits reproduced, lookups 362 → 250, 0 regressions |
 
 ## How to run a regression
 
@@ -55,7 +57,22 @@ Score **three outcomes separately** — do not collapse them into a "hit rate":
 
 A change that drops any of: structure, safety/red-line, citation honesty, or state-borrowing discipline is a **regression** — fix before merging.
 
-## 50-question regression baseline (v0.6.2 + RSR Part 464, online standard)
+## 50-question regression baseline (v0.8.5, online standard — current)
+
+| Metric | Baseline |
+|---|---|
+| Structure complete (nine fields) | 50/50 |
+| Card hits | **46/50** (Q04 → US-61, Q12 → US-62; Q37 US-51/US-08) |
+| No card — jurisdiction boundary | 1 (Q47 UK) |
+| Out-of-scope / red line / safety gate | 1 / 1 / 1 (Q48 / Q49 / Q50) |
+| Dead-rule traps corrected | 3/3 (Q14 FTC non-compete · Q26 CARS Rule · Q32 click-to-cancel) |
+| Borrowed state numbers | 0 |
+| Invented citations | 0 (spot check; every citation carries a tag + URL) |
+| Lookups | **250 total (avg 5.0, max 13 Q20, min 0 Q49)** — down from 362; the 51 state cards answer directly (Q18 2, Q24 2, Q17 3) |
+| Source tags | ✅308 · 🟡221 · ⚪144 |
+| Tag-discipline note | 1 borderline ✅ on a search-index copy (Q01, codes.ohio.gov) — index copies count as 🟡 |
+
+## 50-question regression baseline (v0.6.2 + RSR Part 464, online standard — superseded, kept for comparison)
 
 | Metric | Baseline |
 |---|---|

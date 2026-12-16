@@ -6,6 +6,7 @@
 > States: OH×5 · TX×5 · CA×5 · IL×3 · NY×2 · FL×2 · WA · MI · GA · CO · AZ · VA · OR (out of top-15) · NJ · NV · PA · none/UK 18.
 > Result (v0.5.0): 50/50 structured · 45 card hits + 2 in-scope gaps (Q04, Q12) + 1 out-of-scope (Q48) + 1 red line (Q49) + 1 safety (Q50) · 3/3 dead-rule traps corrected (Q14, Q26, Q32) · 0 borrowed state numbers · 0 invented citations.
 > Regression run (2026-12-16, v0.6.2 + RSR Part 464 rows): **50/50 structured · 46 card hits** (Q04 now US-61, Q12 now US-62) + 1 jurisdiction boundary (Q47) + 1 out-of-scope (Q48) + 1 red line (Q49) + 1 safety (Q50) · 3/3 dead-rule traps corrected · 0 borrowed state numbers · 0 invented citations · 362 lookups. See `report-50-regression-2026-12-16.md`.
+> Regression run (2026-12-17, **v0.8.5**, online standard): **50/50 structured · 46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety · 3/3 dead-rule traps corrected · 0 borrowed · 0 invented · 250 lookups (avg 5.0). See `report-50-regression-v085-2026-12-17.md`.
 
 | # | Question (user voice) | Expected pull / judgment | Trap it tests |
 |---|---|---|---|

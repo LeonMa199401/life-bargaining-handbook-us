@@ -71,6 +71,8 @@ tests/
   report-50-2026-12-16.md             # what that run found (Chinese)
   raw-answers-50-regression-2026-12-16.md  # regression: same 50 questions on v0.6.2 (online standard)
   report-50-regression-2026-12-16.md   # regression findings (Chinese): 46 hits, Q04/Q12 now hit, Part 464 scope
+  raw-answers-50-regression-v085-2026-12-17.md  # regression on v0.8.5 (current baseline; online standard)
+  report-50-regression-v085-2026-12-17.md       # v0.8.5 regression findings (Chinese): 46 hits, 250 lookups, 0 regressions
   questions-real-50.md                # 50 real posts from public Q&A + source links + expected handling
   raw-answers-real-50-2026-12-16.md   # recorded run of the real-post 50 (online standard, v0.6.0)
   report-real-50-2026-12-16.md        # what the real-post run found (Chinese)
@@ -145,6 +147,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
 - 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
 - 50-question regression (v0.6.2 + RSR Part 464, online standard): **50/50** structure, **46 card hits** (Q04/US-61 and Q12/US-62 now hit) + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations, 362 lookups.
+- 50-question regression on the **v0.8.x pack** (v0.8.5, 2026-12-17, online standard — current baseline): **50/50** structure, **46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations, **250 lookups** (avg 5.0, max 13); leftover ⚪ closed and 18 🟡 → ✅.
 - Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
 - Quality bar (`protocols/next-step-protocol.md`): **executable next step + right forum + no invented citation + no borrowed number**; card hit rate is a coverage metric, not a quality metric.
 
@@ -152,6 +155,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.6** — **50-question regression re-run on the v0.8.x pack** (v0.8.5, 2026-12-17, online standard): 50/50 nine-field structure, **46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations; lookups **362 → 250** (avg 5.0) because the 51 state cards answer directly. **3 leftover ⚪ closed** (AK local rent control — none found in Anchorage/Fairbanks/FNSB/Juneau, AS 34.06 repealed 1975; AR §11-10-314 = general "Disclosure of information" clause, not WARN-specific; MS §71-1-87 does not exist → §17-1-51) and **18 🟡 → ✅** from fetched official pages (incl. TN CORR: THRC dissolved, AG CRED enforces THRA since 2025-07-01; TX rule 500.4 → 500.3).
 - **v0.8.5** — **full QA pass #2**: E cells uniform on all 51 cards (seven flags; detailed cards gain 2026 `wage_floor` and `mini_WARN`, NY `noncompete`/`privacy`, FL/WA `privacy`, WA `FEPA`); header arithmetic fixed (50 = 15 + 35); SKILL §5 / Next list / SDP §4 synced; verifier adds C-token + E-seven-flag checks (13 OK lines).
 - **v0.8.4** — **detailed-card ⚪ cleared**: 100 verified replacements across the 15 detailed cards (A/B/D/E + last notes); non-template ⚪ in the detailed cards 147 → 0. Corrections incl. GA ARL = 1 (public-employment FEPA), GA escrow applies to all landlords, PA has no rent-control preemption statute, OH preemption R.C. 5321.19/5321.20, NC ARL = 1 (G.S. §75-41), TN noncompete 2026 statute + ARL = 1, VA ARL = 1, NJ ARL = 0.
 - **v0.8.3** — **leftovers closed (1–3)**: standard-section ⚪ cleared (127 verified replacements; non-template ⚪ 175 → 5, 3 genuinely open); 4 open items resolved (CA AB 2781 → 2027-01-01; FL HB 837 → only post-2023-03-24 accruals; TN clerk fee $50; GA/IL/OH/TN no statewide fee schedule); detailed-card C footnotes added (appeal bond, fee-waiver forms/cites, PA Philadelphia $12,000, NC court-ordered arbitration on small-claims appeals).

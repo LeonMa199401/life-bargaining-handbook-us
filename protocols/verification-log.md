@@ -67,6 +67,19 @@
 
 ---
 
+## 〇之七、2026-12-17 收口（v0.8.5 → v0.8.6）：v0.8.x 50 题回归基线 · 3 条说明性 ⚪ 闭合 · 18 处 🟡→✅
+
+> 笔记在工作区 `_regress_v085/`（10 会话原文）、`_leftovers2/`（left3 · upMI_VA · upPA_NC · upTX_TN）。
+> - **50 题回归（v0.8.5，联网标准）**：50/50 九字段 · 46 卡命中（Q04→US-61、Q12→US-62）· 1 英国边界 · 1 范围外 · 1 红线 · 1 安全闸 · 3/3 死规则纠对 · 0 借数 · 0 编造；检索 **250 次**（均 5.0，最高 13＝Q20，最低 0＝Q49；v0.6.2 为 362）。标签 ✅308 · 🟡221 · ⚪144。原文 `tests/raw-answers-50-regression-v085-2026-12-17.md`，报告 `tests/report-50-regression-v085-2026-12-17.md`。
+> - **AK**：AS 34.03 全章无控租/优先条款；AS 34.06 控租章 1975 已废；AS 29 章目无——州法沉默，非授权；Anchorage、Fairbanks（市＋FNSB）、Juneau 法典目录级未见控租/正当理由驱逐条例（🟡 目录级）。
+> - **AR**：§11-10-314 标题「Disclosure of information」（劳动力服务法第 3 分章），(a)(1) 局长自雇主取得信息须保密、享政府特权、豁免 FOIA——非 WARN 专条；ADWS 据此拒发 WARN 通知；AR 无州 mini-WARN。
+> - **MS**：§71-1-87 不存在（Title 71 ch.1 止于 §71-1-55，§71-1-51 已废止）；正确条文 §17-1-51（2013 Laws ch. 445 §1）。二手引 §71-1-87 系笔误。
+> - **🟡→✅ 18 处**（只在真取到官方页时升）：PA 7（PHRC、L&I、PHRC 180 天、SB 546 状态、押金期限 §250.512(a)、差额 2×、费城无市最低工资）· TX 8（$54＝§133.151(a-1)+§135.103(a)；上诉 bond Rule 506.1/506.3；SOL §16.004/§16.003(a)；arb ch.171；mini_WARN 0；律师规则内容）· TN 2（mini_WARN 1；FEPA→**CORR：THRC 已由 114 届议会解散，2025-07-01 起由州 AG CRED 执行 THRA**）＋ TN D 行 2（TDLWD ✅、THRC 解散 CORR）· MI 2（MDCR 管辖 ✅、Detroit Fair Chance ✅）· NC 1（AG 消费者司）。
+> - **TX CORR**：2026-01-01 Part V 重编，Representation 由 500.4 → **500.3(a)(2)、(b)(1)**（内容 ✅ 官方 benchbook；新编号仅见检索快照 🟡）。
+> - **未升（仍 🟡）**：VA 官方域不解析；NC ncleg/nccourts 403；TN wapp/tnsos 403/拦截；MI legislature 超时；PA attorneygeneral/pacourts 403；TX txcourts 403。当前全库 🟡 共 565。
+
+---
+
 ## 一、2025–2026 年变动的规则（最容易被旧资料写错）
 
 | 规则 | 现状 | 依据 |
