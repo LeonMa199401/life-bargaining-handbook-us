@@ -1,11 +1,14 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.8.7
-status: sample-62-online
-display_name: 人生博弈斗争手册（美国版·样板）
-display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
-description_zh: 同一套方法论、针对美国法律环境重新长出来；联网标准：一州一张底座卡＋通用定位算法＋五槽＋规则状态表，判据不写死五十州数值。
-description_en: Same method, new caseload. Online standard — one base card per state, one universal rule locator, five slots, rule status register; no hard-coded 50-state numbers.
+description: A plain-English bargaining and rights-defense handbook for people in the United States — landlord kept your deposit, paycheck or overtime short, surprise out-of-network bill, non-compete or arbitration clause, debt collector, robocalls, auto-renewing subscription, platform holding your funds, benefits cut. Gives the next three actions in order for your state and city, with the statute, deadline and forum, or a gap block when there is no card. Not legal advice.
+license: MIT
+metadata:
+  version: "0.8.8"
+  status: sample-62-online
+  display_name: 人生博弈斗争手册（美国版·样板）
+  display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
+  description_zh: 同一套方法论、针对美国法律环境重新长出来；联网标准：一州一张底座卡＋通用定位算法＋五槽＋规则状态表，判据不写死五十州数值。
+  description_en: Same method, new caseload. Online standard — one base card per state, one universal rule locator, five slots, rule status register; no hard-coded 50-state numbers.
 ---
 
 # Life Bargaining Handbook — U.S. Edition (Sample)
@@ -238,6 +241,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.8.8** — **portable skill: installs on Claude Code · Codex · Gemini CLI · Grok Build**: `SKILL.md` frontmatter now conforms to the open Agent Skills standard (`name` + `description`, version/metadata moved under `metadata:`); added root `AGENTS.md` (Codex, Grok Build), `GEMINI.md` (Gemini CLI), `CLAUDE.md` (Claude Code), project-scope pointer skills in `.claude/skills/life-bargaining-handbook-us/` and `.agents/skills/life-bargaining-handbook-us/`, and `scripts/install.py` (links or copies the repo into `~/.claude/skills`, `~/.agents/skills`, `~/.gemini/skills` for the four agents). README gains an **Install on your agent** table; `docs/README-zh.md` is a Chinese translation of the front page. No rule, card or state number changed; verifier adds a frontmatter + adapters check.
 - **v0.8.7** — **U.S.-facing front page + GitHub launch**: `README.md` rewritten for an American reader — opens with the problems people actually bring (deposit withheld, short paycheck, out-of-network bill, "as-is" used car, non-compete, debt collector, robocalls, auto-renewals, platform funds held, benefits cut), shows a recorded nine-field answer (Q18 Tampa deposit), lists what the pack refuses to do, and states plainly which layers are English and which working notes are bilingual. No rule, card or state number changed.
 - **v0.8.6** — **50-question regression on the v0.8.x pack + last leftovers closed**: re-ran the full 50-question realistic-voice suite (10 sessions × 5, online standard) on v0.8.5 — **50/50 nine-field structure · 46 card hits · 1 UK boundary · 1 out-of-scope · 1 red line · 1 safety · 3/3 dead-rule traps corrected · 0 borrowed state numbers · 0 invented citations**; lookups **362 → 250** (avg 7.2 → 5.0) because the 51 state cards now answer directly (Q18 Tampa deposit 2 lookups, Q24 Portland 2, Q17 Denver 3). Archived: `tests/raw-answers-50-regression-v085-2026-12-17.md` + `tests/report-50-regression-v085-2026-12-17.md`. **3 open notes closed**: AK — AS 34.03 / AS 29 silent (the only rent-control chapter, AS 34.06, was repealed in 1975) and no rent-control / just-cause ordinance found in the Anchorage, Fairbanks (city + FNSB) or Juneau codes; AR — §11-10-314 is the Division of Workforce Services Law's general "Disclosure of information" clause (confidential, government privilege, FOIA-exempt), not a WARN-specific provision, relied on by ADWS to withhold WARN notices; MS — §71-1-87 does not exist (Title 71 ch. 1 ends at §71-1-55, and §71-1-51 is repealed); the preemption statute is §17-1-51. **18 🟡 → ✅ upgrades** where the official page was actually fetched (PA · TX · TN · MI · NC), incl. **TN (CORR): the Tennessee Human Rights Commission was dissolved by the 114th General Assembly — since 2025-07-01 the Attorney General's Civil Rights Enforcement Division (CRED) enforces the THRA**; TX small-claims representation rule renumbered 500.4 → 500.3 (2026-01-01). Remaining 🟡 sit on hosts that still block direct fetch (VA domains unresolved; NC ncleg/nccourts; TN wapp/tnsos; MI legislature time-outs).
 - **v0.8.5** — **full QA pass #2 (after the ⚪ clean-up)**: **E cells made uniform across all 51 cards** — every E line now carries the seven flags defined in SDP §1 (`rent_control · ARL · wage_floor · FEPA · mini_WARN · noncompete · privacy`); the 15 detailed cards gained `wage_floor` (2026 rates: CA $16.90 · NY $17.00/$16.00 · TX $7.25 · FL $15.00 · WA $17.13 · GA $5.15 state / $7.25 FLSA · PA $7.25 · IL $15.00 · OH $11.00 · NC $7.25 · MI $13.73 · NJ $15.92 · VA $12.77 · AZ $15.15 · TN none → FLSA $7.25) and `mini_WARN` (1: CA · NY · WA · IL · OH · NJ · TN; 0: TX · FL · GA · PA · NC · MI · VA · AZ), plus NY `noncompete` (common-law rule; S3100A vetoed 2023, S9759 stalled 2026) and `privacy No` for NY/FL/WA (FL FDBR is big-platform-only; WA MHMDA is health-only) and WA `FEPA` (WLAD/WSHRC). **QA fixes**: state-card header arithmetic corrected (50 cities = 15 + 35, not + 36); SKILL §5 no longer says "unverified cells remain ⚪"; `Next` list rewritten (no ⚪ campaign left — next is the 50-question regression on v0.8.x, quarterly sweep, GitHub remote); SDP §4 drops "留 ⚪" wording and records E 7 flags 51/51; verifier adds **C-token + E-seven-flag checks** (51/51 each).

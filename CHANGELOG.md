@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.8.8 — 2026-12-17 · portable skill: installs on Claude Code, Codex, Gemini CLI, Grok Build + Chinese README
+- **`SKILL.md` frontmatter made spec-compliant** for the open Agent Skills standard: top-level `name` (kebab-case) + `description` (English, ≤1024 chars) + `license`; the old custom keys (`version`, `status`, `display_name`, `description_zh/en`) moved under `metadata:`. (Before this, tools that require a `description:` field would silently skip the skill — it only had `description_en` / `description_zh`.)
+- **Adapters added so every agent sees the skill**: root `AGENTS.md` (OpenAI Codex, Grok Build, and other AGENTS.md tools — read SKILL.md first + the hard rules + file map), `GEMINI.md` (Gemini CLI context file), `CLAUDE.md` (Claude Code project memory), pointer skills at `.claude/skills/life-bargaining-handbook-us/SKILL.md` (Claude Code / Grok Build, project scope) and `.agents/skills/life-bargaining-handbook-us/SKILL.md` (Codex / Gemini CLI, project scope).
+- **`scripts/install.py`**: `python scripts/install.py` links this repo into `~/.claude/skills/`, `~/.agents/skills/`, `~/.gemini/skills/` (symlink by default, `--copy` to copy, `--target claude|codex|gemini|grok|all`, `--dry-run`). The repo root is already the skill folder, so a plain `git clone <url> ~/.claude/skills/life-bargaining-handbook-us` also works.
+- **README**: new "Install on your agent" table (Claude Code · Codex · Gemini CLI · Grok Build · generic), repo map updated. **`docs/README-zh.md`**: full Chinese translation of the front page.
+- Verifier adds: SKILL.md frontmatter (`name` + `description` ≤1024) and adapter files present. No rule, card or state number changed.
+
 ## v0.8.7 — 2026-12-17 · U.S.-facing README + GitHub launch
 - `README.md` front page rewritten for an American audience: opens with the real problems (deposit held for "dirty carpet", short paycheck, out-of-network bill, "as-is" car, non-compete, debt collector, robocalls, auto-renewals, platform funds held, benefits cut), maps each to what the pack hands back, shows a recorded nine-field answer excerpt (Tampa deposit, Q18), states the six things that set it apart, and states what it will not do.
 - Repo map, tests and status sections trimmed for a public visitor (full history stays in this file); provenance kept at the bottom. No rule, card, state number or test changed. README declares that the method, cards, answer format and transcripts are English while some working notes are bilingual.

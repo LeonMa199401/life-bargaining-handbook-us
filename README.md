@@ -57,7 +57,18 @@ Every answer comes in the same nine fields: **Tag · Jurisdiction · Locate · F
 
 ## How to use it
 
-**As an agent skill** — put this folder where your agent loads skills from (or point it at `SKILL.md`). The reading order is in `SKILL.md` §5: `SKILL.md` → the matching card in `criteria/us-criteria-62.md` → the state base card in `protocols/state-base-cards.md` → `code-maps/code-map-51.md` → `protocols/rule-status-register.md`. Then ask your question the way you would ask a friend.
+**Install on your agent (one clone)** — the repo root *is* the skill folder: `SKILL.md` sits at its root and `criteria/`, `protocols/`, `code-maps/` sit beside it, which is the layout Claude Code, Codex and Gemini CLI all discover. No plugin, no API key.
+
+| Agent | One-time install | Notes |
+|---|---|---|
+| **Claude Code** | `git clone https://github.com/LeonMa199401/life-bargaining-handbook-us ~/.claude/skills/life-bargaining-handbook-us` | user-wide; for one project clone into `<project>/.claude/skills/` instead. Ships `CLAUDE.md` and a project pointer skill in `.claude/skills/` |
+| **OpenAI Codex** (CLI / IDE / app) | `git clone https://github.com/LeonMa199401/life-bargaining-handbook-us ~/.agents/skills/life-bargaining-handbook-us` | Codex discovers skill folders under `~/.agents/skills/` (a `SKILL.md` at each folder root); project scope is `.agents/skills/`; `AGENTS.md` is auto-loaded when you open the repo; invoke with `$` or `/skills` |
+| **Gemini CLI** | `gemini skills install https://github.com/LeonMa199401/life-bargaining-handbook-us` | enable `experimental.skills` first; `/skills list` shows `life-bargaining-handbook-us`. Manual: clone into `~/.gemini/skills/`. `GEMINI.md` covers context-file mode |
+| **Grok Build** (xAI) | `git clone https://github.com/LeonMa199401/life-bargaining-handbook-us ~/.claude/skills/life-bargaining-handbook-us` | Grok Build reads Claude Code skills and `AGENTS.md`; one-off session: `grok --rules "$(cat SKILL.md)"` |
+| anything else | `python scripts/install.py` | links the repo into every skills folder above (`--copy` to copy, `--target claude\|codex\|gemini\|grok`, `--dry-run`) |
+
+Then just ask in plain language — *"my landlord in Tampa kept $900 of my $2,000 deposit and sent no list"* — and the skill answers in the nine-field format. Check it is loaded with your agent's skills list (`/skills` in Codex and Gemini CLI).
+
 
 **As a human** — read `SKILL.md` for the method; find your state's row in `code-maps/code-map-51.md`, follow it to the official code site, and use `protocols/state-data-protocol.md` §2 to fill the five slots. Record a lookup in a form the repo can check, or open an issue.
 
@@ -91,6 +102,11 @@ What lives in the repo is the part that does **not** rot:
 ## Repo map
 
 ```
+AGENTS.md                             # auto-loaded by Codex / Grok Build (and other AGENTS.md tools): read SKILL.md first
+CLAUDE.md                             # Claude Code project memory: pointer to SKILL.md
+GEMINI.md                             # Gemini CLI context file: pointer to SKILL.md
+.claude/skills/life-bargaining-handbook-us/SKILL.md   # project-scope pointer skill — Claude Code / Grok Build
+.agents/skills/life-bargaining-handbook-us/SKILL.md   # project-scope pointer skill — Codex / Gemini CLI
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
   state-data-protocol.md              # SBL v2.4: base card, locator, five slots, code entry table, exits
@@ -124,7 +140,9 @@ tests/
   pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
   pilot-gap-protocol-2026-12-16.md     # no-card protocol pilot: 4 real gap questions re-run (v0.6.1)
 docs/sample-notes-zh.md               # companion notes on the edition's design
-scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
+docs/README-zh.md                      # Chinese translation of this page
+scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license, skill frontmatter + adapters
+scripts/install.py                    # install the repo as a skill (Claude Code / Codex / Gemini CLI / Grok Build)
 .github/workflows/verify.yml          # CI: run scripts/verify_repo.py on push / PR
 LICENSE                               # MIT
 CHANGELOG.md
@@ -169,7 +187,7 @@ State-specific numbers, limits or dates into `criteria/`, `SKILL.md` or the READ
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a deposit five-slot line each), **C line carries filing/lawyer/appeal/SOL/arb_law and E line carries the seven flags on all 51 cards**, F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a deposit five-slot line each), **C line carries filing/lawyer/appeal/SOL/arb_law and E line carries the seven flags on all 51 cards**, F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, **SKILL.md frontmatter (`name` + `description`) and the per-agent adapters (AGENTS.md, GEMINI.md, CLAUDE.md, `.claude/skills/…`, `.agents/skills/…`)**, LICENSE present.
 
 ### PR checklist
 
@@ -182,6 +200,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.8** — **portable skill**: `SKILL.md` frontmatter now conforms to the open Agent Skills standard (`name` + `description`, extras under `metadata:`); root `AGENTS.md` / `GEMINI.md` / `CLAUDE.md` + project pointer skills in `.claude/skills/` and `.agents/skills/` + `scripts/install.py` so the repo installs on **Claude Code, Codex, Gemini CLI and Grok Build**; `docs/README-zh.md` added (Chinese translation).
 - **v0.8.7** — **U.S.-facing README**: the front page now opens with the problems Americans actually bring (deposit, paycheck, rent, surprise bills, debt, subscriptions, platforms, benefits), shows a recorded answer, and states what the pack refuses to do. GitHub launch.
 - **v0.8.6** — **50-question regression on the v0.8.x pack** (v0.8.5, 2026-12-17): 50/50 structure, **46 card hits**, 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, **250 lookups**; 3 leftover ⚪ closed (AK, AR, MS); 18 🟡 → ✅ from fetched official pages (incl. TN: THRC dissolved, AG CRED enforces THRA since 2025-07-01; TX rule 500.4 → 500.3).
 - **v0.8.5** — full QA pass #2: E cells uniform on all 51 cards (seven flags; 2026 `wage_floor` and `mini_WARN` on the detailed cards).

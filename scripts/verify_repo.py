@@ -49,7 +49,7 @@ for f in md:
         continue  # verbatim records; paths are historic by design
     t = read(f)
     for m in ref_re.findall(t):
-        m = m.strip(".,;:)`")
+        m = m.strip("`").rstrip(".,;:)`")
         if "/" in m:
             if not os.path.exists(os.path.join(ROOT, m)):
                 errors.append("broken ref in %s: %s" % (f, m))
@@ -69,7 +69,7 @@ ok.append("no pre-repo filenames (outside archived tests)")
 
 # --- 3. version consistency ----------------------------------------------
 skill = read("SKILL.md")
-m = re.search(r"^version:\s*([\d.]+)", skill, re.M)
+m = re.search(r"(?m)^\s+version:\s*[\"']?([\d.]+)", skill) or re.search(r"(?m)^version:\s*[\"']?([\d.]+)", skill)
 if not m:
     errors.append("SKILL.md: no version in frontmatter")
 else:
@@ -235,6 +235,35 @@ if missing_tags:
     errors.append("tag-subtopics: missing tag sections: %s" % ", ".join(missing_tags))
 else:
     ok.append("tag-subtopics: 7 tag sections present")
+
+# --- 9. Agent Skills frontmatter + per-agent adapters ---------------------
+fm = re.match(r"---\n(.*?)\n---\n", skill, re.S)
+if not fm:
+    errors.append("SKILL.md: missing YAML frontmatter")
+else:
+    head = fm.group(1)
+    mn = re.search(r"(?m)^name:\s*([a-z0-9-]+)\s*$", head)
+    md_ = re.search(r"(?m)^description:\s*(.+)$", head)
+    if not mn or mn.group(1) != "life-bargaining-handbook-us":
+        errors.append("SKILL.md: frontmatter name missing / not kebab-case life-bargaining-handbook-us")
+    if not md_ or len(md_.group(1).strip()) < 20 or len(md_.group(1).strip()) > 1024:
+        errors.append("SKILL.md: frontmatter description missing or outside 20-1024 chars")
+    if mn and md_:
+        ok.append("SKILL.md frontmatter: name + description (%d chars)" % len(md_.group(1).strip()))
+adapters = ["AGENTS.md", "GEMINI.md", "CLAUDE.md",
+            ".claude/skills/life-bargaining-handbook-us/SKILL.md",
+            ".agents/skills/life-bargaining-handbook-us/SKILL.md", "scripts/install.py"]
+miss_a = [a for a in adapters if not os.path.exists(os.path.join(ROOT, a))]
+if miss_a:
+    errors.append("agent adapters missing: " + ", ".join(miss_a))
+else:
+    for a in adapters[3:5]:
+        at = read(a)
+        if "name: life-bargaining-handbook-us" not in at or "description:" not in at:
+            errors.append("%s: pointer skill lacks name/description frontmatter" % a)
+        if "SKILL.md" not in at:
+            errors.append("%s: pointer skill does not point to SKILL.md" % a)
+    ok.append("agent adapters present: AGENTS.md / GEMINI.md / CLAUDE.md + 2 pointer skills + scripts/install.py")
 
 # --- report --------------------------------------------------------------
 for x in ok:
