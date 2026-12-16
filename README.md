@@ -15,7 +15,7 @@ What lives in the repo is the part that does **not** rot:
 | Layer | What it is | Changes | Where |
 |---|---|---|---|
 | **Method** | entry, locator, five slots, red lines | years | `SKILL.md` + `protocols/` |
-| **Issue cards** (criteria shells) | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + 3 actions + when it fails | quarters | `criteria/us-criteria-15.md` |
+| **Issue cards** (criteria shells, **60**) | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + 3 actions + when it fails | quarters | `criteria/us-criteria-60.md` |
 | **Rule status** | is this rule still alive? | quarterly sweep | `protocols/rule-status-register.md` |
 | **State data** | days, caps, multipliers, deposit rules | any time | **retrieved at run time** — `protocols/state-data-protocol.md` + `code-maps/code-map-51.md` |
 
@@ -49,10 +49,12 @@ What lives in the repo is the part that does **not** rot:
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
   state-data-protocol.md              # SBL v2.0: base card, locator, five slots, code entry table, exits
+  state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16)
+  tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
   rule-status-register.md             # LIVE/VACATED/WITHDRAWN; when to re-check; quarterly sweep
   verification-log.md                 # every number's source & date (Chinese)
 criteria/
-  us-criteria-15.md                   # US-01 … US-15: issue cards (shells, no state numbers)
+  us-criteria-60.md                   # US-01 … US-60: 60 issue cards (shells, no state numbers)
   _TEMPLATE_issue-card.md             # how to add a card — includes 3 regression questions
 code-maps/
   code-map-51.md                      # topic → code/chapter for 51 jurisdictions (verified 2026-12-16)
@@ -77,8 +79,8 @@ CHANGELOG.md
 **As an agent skill** — place this folder where your agent loads skills from (or point the agent at `SKILL.md`). The reading order is in `SKILL.md` §5, in short:
 
 1. `SKILL.md` — stages, red lines, source tags.
-2. `criteria/us-criteria-15.md` — pull the matching card (shell).
-3. `protocols/state-data-protocol.md` — load/get the state base card, run the locator, fill the five slots.
+2. `criteria/us-criteria-60.md` — pull the matching card (shell); `protocols/tag-subtopics.md` maps tag → sub-topic → search words.
+3. `protocols/state-data-protocol.md` — load/get the state base card (`protocols/state-base-cards.md` for the top 15), run the locator, fill the five slots.
 4. `code-maps/code-map-51.md` — topic → which code / chapter.
 5. `protocols/rule-status-register.md` — before citing any federal rule.
 
@@ -94,7 +96,7 @@ CHANGELOG.md
 
 1. Copy `criteria/_TEMPLATE_issue-card.md`.
 2. Fill every field: **Topic tag** · **Federal anchor** (+ source tag) · **Rule** (logic only) · **Why** · **Five-slot shell** · **Three actions, in order** · **When it fails** · **Sources** · **3 regression questions** (one normal, one that should fall outside the card, one edge case).
-3. Append to `criteria/us-criteria-15.md` as the next `## US-NN · …` (or a separate file referenced from it).
+3. Append to `criteria/us-criteria-60.md` as the next `## US-NN · …` (or a separate file referenced from it).
 4. Rules: **no state-specific numbers in a card**; no `✅` unless you read the primary text; tags stay honest; if lookup contradicts the pack, log `CONFLICT | card · field | stored | found | source | date`.
 
 ### 2) Add or fix a code-map row
@@ -114,7 +116,7 @@ State-specific numbers, limits or dates into `criteria/` or the README. A number
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 15 cards with Rule/Why/When it fails/Sources + five slots, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 60 cards with Rule/Why/When it fails/Sources + five slots, 15 state base cards, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -135,7 +137,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
-- **v0.4.1** — LICENSE + `scripts/verify_repo.py` + CI workflow. Content = v0.3.3: 15 cards · 51-row verified code map · SBL v2.0 · Rule Status Register.
+- **v0.5.0** — 60 issue cards (US-01…US-60) · top-15 state base cards · tag → subtopic index. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 
 ## License

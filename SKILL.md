@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.4.1
+version: 0.5.0
 status: sample-15-online-v3
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -105,7 +105,7 @@ Before reasoning from scratch, **check whether the question is decided by a stat
 
 ---
 
-## 4. The 15 starter criteria
+## 4. The issue cards (60)
 
 | ID | Scenario | Core move | Tag (Code Map) |
 |---|---|---|---|
@@ -125,7 +125,9 @@ Before reasoning from scratch, **check whether the question is decided by a stat
 | US-14 | Non-compete | No federal ban — state law governs | employment |
 | US-15 | Data privacy | CCPA/CPRA for California; state laws vary | privacy |
 
-*Open `criteria/us-criteria-15.md` for the full text of each (four parts + parameter slot).*
+**US-16 … US-60 (45 more, added v0.5.0)** — employment 16–25 (final pay · UI · FMLA · ADA · harassment · workers' comp · retaliation · deductions/tips · misclassification · background checks) · consumer 26–37 (TCPA · debt suit · identity theft · Reg E · student loans · timeshare · lemon · undelivered goods · FCBA · credit repair · hospital aid · insurance) · housing 38–46 (eviction · repairs · retaliation · entry · rent increase · lockout · screening · roommates · foreclosure) · platform 47–51 (breach · gig deactivation · NCII/doxxing · deepfake · marketplace) · public 52–56 (FOIA · fair hearing · SSDI · police · voting) · extras 57–60 (OSHA · voucher discrimination · payday · court fines).
+
+*Open `criteria/us-criteria-60.md` for the full text of each (Rule → Why → Five slots → Three actions → When it fails → Sources). Potential micro-topics without a card yet are marked `gap` in `protocols/tag-subtopics.md`.*
 
 ---
 
@@ -146,6 +148,10 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 
 **Hard rules**: one state one number (never borrow) · every number carries checked date + source · sanity-check ranges · **cannot retrieve → ⚪ + the three actions + lookup entry** · conflict → answer on the current value + log CONFLICT + fix next version.
 **New issues add a criterion (five-slot shell + topic tag) — the state base card does not change.**
+
+**Also in this layer:**
+- `protocols/state-base-cards.md` — full 8-cell base cards for the **top 15 states** (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN), checked 2026-12-16; other 36 → code map + runtime lookup.
+- `protocols/tag-subtopics.md` — **tag → sub-topic index** (search words, likely chapter, and the card — or `gap`). Use after Stage −1, before Code Map.
 
 ---
 
@@ -195,7 +201,7 @@ Four layers, four speeds of change:
 | Layer | What it is | Changes | In this pack |
 |---|---|---|---|
 | **Method** | entry, locator, five slots, red lines | years | this file + SDP |
-| **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-15.md` |
+| **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-60.md` |
 | **Rule status** | is this rule alive? | per sweep | `protocols/rule-status-register.md` |
 | **State data** | numbers: days, caps, multipliers, deposit rules | any time | retrieved per `protocols/state-data-protocol.md` |
 
@@ -203,6 +209,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.5.0** — **60 issue cards** (US-16…US-60 added: employment, consumer, housing, platform, public), **top-15 state base cards** (`protocols/state-base-cards.md`), **tag → subtopic index** (`protocols/tag-subtopics.md`); SDP §4 now points to the cards file.
 - **v0.4.1** — added `LICENSE` (MIT), `scripts/verify_repo.py` (refs, versions, cards, code map, license) and `.github/workflows/verify.yml`; README updated (repo map, license, CI).
 - **v0.4.0** — GitHub-ready packaging: repo layout (`protocols/`, `criteria/`, `code-maps/`, `tests/`), English `README.md`, Issue Card template, 20-question test moved into `tests/`. Content = v0.3.3.
 - **v0.3.3** — `code-maps/code-map-51.md` v1.1: all 51 jurisdictions verified (2026-12-16, 4 batches); corrections incl. privacy: AR/NV → No, LA/OK/VT → enacted-not-in-force; small-claims limits (KS $10,000; WV $20,000; UT $20,000; RI $5,000 …). Added §9 Design note (four layers, four speeds; why criteria remain).

@@ -46,6 +46,8 @@ H stale_after=6m
 
 ## 2. 通用定位算法（Locator）— 任何问题 · 五步 · 15 秒
 
+> **Tag → 子主题词表见 `protocols/tag-subtopics.md`**（7 个 Tag × 子主题 → 搜什么词 → 哪张卡 / `gap`）。**15 人口州完整底座卡见 `protocols/state-base-cards.md`**（§4 指向）。
+
 **Step 1 · Tag** — 给问题打 1—2 个主题标签：
 `employment｜housing｜consumer｜privacy｜platform｜procedure｜public`
 （没有贴切标签 → 打最近的一个；**不新立类**）
@@ -101,60 +103,13 @@ H stale_after=6m
 
 ---
 
-## 4. 五州底座卡（worked cards · 2026-12-16 核过）＋ GA 表外示例
+## 4. 州底座卡（15 人口州 → `protocols/state-base-cards.md`）
 
-> ✅ = 读过官方原文/官方页；🟡 = 官方指南或二手汇编；⚪ = 未核。**其余 45 法域的 Code Map 已核（`code-maps/code-map-51.md` v1.1），底座卡其余格按 §1 模板填（未填＝⚪）。**
-
-### CA — 核于 2026-12-16（leginfo + 官方指南）
-- **A** leginfo.legislature.ca.gov ｜ 州 AG oag.ca.gov ｜ 法院 courts.ca.gov
-- **B Code Map** employment → Labor Code（+ IWC wage orders）｜ housing → Civ. Code §1940 et seq. · **§1950.5**（押金）· §4000 et seq.（Davis-Stirling HOA）｜ consumer → Bus. & Prof. §17200（UCL）· §17600 et seq.（ARL）｜ privacy → Civ. Code §1798.100 et seq.（CCPA/CPRA）｜ procedure → Code Civ. Proc. §116.110 et seq.（small claims）
-- **C** small_claims **$12,500 个人 / $6,250 其他** ✅（CCP §116.221 / §116.220）· filing ≈ $30–$75 ⚪ · lawyer: 不可（小额庭）⚪ · appeal de novo ⚪
-- **D** AG consumer ｜ Labor Commissioner（DIR）｜ Civil Rights Dept（CRD）｜ CPPA ｜ selfhelp.courts.ca.gov
-- **E** ARL **1** ✅（B&P §17600）· noncompete **void** ✅（B&P §16600）· privacy **1** ✅（CCPA）· rent_control = 全州 AB 1482 + 城市 ⚪ · FEPA（FEHA）1 ⚪
-- **押金五槽**：期限 **21 个日历日**（**腾退之日起**）✅（§1950.5(h)(1)，2025 AB 414 修，2026-01-01 生效）· 恶意扣留 **最高 2× + 实际损失** ✅（(m)）· 分项明细单＋单据/工时/时薪＋照片 ✅（(h)、(g)）· 正常磨损不可扣 ✅（(e)(2)）· 小额 ≤$125 可免单据（(h)(4)）✅
-
-### NY — 核于 2026-12-16（nysenate）
-- **A** nysenate.gov/laws ｜ 州 AG ag.ny.gov ｜ 法院 nycourts.gov
-- **B Code Map** employment → Labor Law ｜ housing → **GOL §7-108** · RPAPL ｜ consumer → GBL §349–350 ｜ privacy → SHIELD Act（GBL §899-aa，仅泄露）｜ procedure → CPLR · NYC Civil Court
-- **C** small_claims $10,000（NYC Civil Court）🟡 · filing fee 🟡 · lawyer ⚪
-- **D** AG ｜ Dept of Labor ｜ DHR（人权局）｜ 法院自助
-- **E** ARL 1 ⚪ · FEPA（NY Human Rights Law）1 ⚪ · rent_control = 纽约市 rent stabilization ⚪ · 综合隐私法 ⚪
-- **押金五槽**：期限 **14 天** ✅（§7-108(1)(e)）· 逾期 → **丧失扣留权** ✅ · 恶意最高 **2×** ✅（(1)(g)）· 押金上限 **1 个月租** ✅（(1-a)(a)）· 不可扣正常磨损/前租客损坏 ✅（(1)(b)）
-
-### TX — 核于 2026-12-16（Texas State Law Library 指引，引条文原文；法典站本轮打不开）
-- **A** statutes.capitol.texas.gov ｜ 州 AG texasattorneygeneral.gov ｜ 法院 txcourts.gov
-- **B Code Map** employment → Lab. Code Ch. 21（TCHRA）｜ housing → Prop. Code Title 8 · **§92.101–.109**（押金）｜ consumer → Bus. & Com. Code Ch. 17（DTPA）｜ privacy → Bus. & Com. Code Ch. 541（TDPSA）｜ procedure → Justice Court（Tex. R. Civ. P. 500–507）
-- **C** small_claims **$20,000** ✅（Gov't Code §27.031(a)(1)，2025-09-01）
-- **D** AG ｜ Texas Workforce Commission ｜ 法院自助
-- **E** FEPA（TCHRA）1 ⚪ · noncompete 合理即有效（§15.50）⚪ · rent_control 无（州抢占）⚪ · ARL ⚪ · privacy 1 ⚪
-- **押金五槽**：期限 **30 天** ✅（§92.103(a)）· **书面新地址**才启动义务 ✅（§92.107）· 明细单 ✅（§92.104(c)）· 正常磨损不可扣 ✅（§92.104(b)）· 恶意 **$100 ＋ 3× ＋ 律师费** ✅（§92.109(a)）；逾期推定恶意 ✅（(d)）；2025-09-01 起可 email ✅（§92.113）
-
-### FL — 核于 2026-12-16（leg.state.fl.us 原文）
-- **A** leg.state.fl.us ｜ 州 AG myfloridalegal.com ｜ 法院 flcourts.gov
-- **B Code Map** employment → Fla. Stat. Title XXXI（Ch. 440–448）｜ housing → Ch. 83 Part II · **§83.49** ｜ consumer → Ch. 501（FDUTPA）｜ privacy → Ch. 501.171（FIPA，泄露）｜ procedure → Fla. Sm. Cl. R.
-- **C** small_claims **$8,000** ✅（多家法院书记官页；Fla. Sm. Cl. R.）· filing $55–$300 按标的 🟡
-- **D** AG ｜ FCHR ｜ 州劳工局 ｜ 法院自助
-- **E** FEPA（FCHR, Ch. 760）1 ⚪ · rent_control 无（州抢占）⚪ · noncompete（Ch. 542.335）⚪ · ARL ⚪
-- **押金五槽**：不扣押 → **15 天**内退；要扣押 → **30 天**内书面通知（须载明法定文句）✅（§83.49(3)(a)）· 租客 **15 天**内书面异议 ✅（(3)(b)）· 逾期未通知 → **丧失扣押权** ✅（(3)(a)）· 正常损耗 ⚪
-
-### WA — 核于 2026-12-16（app.leg.wa.gov 原文）
-- **A** app.leg.wa.gov/RCW ｜ 州 AG atg.wa.gov ｜ 法院 courts.wa.gov
-- **B Code Map** employment → RCW Title 49 ｜ housing → **RCW 59.18**（押金 59.18.260/.280；租金 59.18.700–.720）｜ consumer → RCW 19.86（CPA）｜ privacy → RCW 19.255 · 19.373 ⚪ ｜ procedure → RCW 12.40
-- **C** small_claims **$10,000 个人 / $5,000 其他** ✅（RCW 12.40.010）· filing **$35** ✅（RCW 12.40.020）
-- **D** AG ｜ Dept of Labor & Industries ｜ WSHRC ｜ 法院自助
-- **E** rent_control **全州租金上限 1** ✅（RCW 59.18.700，2025-05-07 起：前 12 月不得涨；每 12 月 ≤ min(7%+CPI, 10%)；90 天通知 ⚪）· WLAD（RCW 49.60）1 ⚪ · noncompete（RCW 49.62）限制 ⚪ · ARL ⚪
-- **押金五槽**：期限 **30 天** ✅（RCW 59.18.280(1)）· 明细单＋收据/工时/时薪 ✅（(1)(b)）· 正常磨损/无单据地毯/清单未记不可扣 ✅（(1)(c)）· 逾期 → **全额退还** ✅；故意最高 **2×** ＋ 律师费 ✅（(2)）· 须签入住清单（RCW 59.18.260）✅
-
-### GA — 试点州（表外州示例 · 2026-12-16 核）
-- **A** georgiacommons.org（O.C.G.A. 官方文本）｜ 州 AG law.georgia.gov ｜ 法院 georgiacourts.gov
-- **B Code Map** employment → Title 34（LABOR AND INDUSTRIAL RELATIONS，Ch. 34-9 工伤等）⚪ ｜ housing → **Title 44 · Ch. 7 · Art. 2（§44-7-30–.37，押金）** ✅ ｜ consumer → Title 10（COMMERCE AND TRADE，FBPA §10-1-390 et seq.）⚪ ｜ privacy → **无综合隐私法 ⚪** ｜ procedure → Magistrate Court（§15-10-2）
-- **C** small_claims **$15,000**（Magistrate Court）🟡 · 2026 SB 405 拟提 $50,000 — **已提出、非现行法** ⚪
-- **D** 州 AG ｜ 州劳工部 ⚪ ｜ 法院自助
-- **E** FEPA ⚪ · rent_control 无（州抢占）⚪ · noncompete 合理即有效 ⚪ · ARL ⚪ · privacy 无综合法 ⚪
-- **押金五槽**：期限 **30 天**（房东取得房屋占有之日起）✅（§44-7-34(a)）· 书面说明「确切理由」＋ 明细清单，一等邮件寄至最后已知地址 ✅ · 正常磨损不可扣 ✅ · **无法定倍数罚则**（条文无罚则条款）⚪ — 不要按别州 2×/3× 默算
-- 注：押金条只对「10 套以上/委托管理」房东另有 escrow 要求（§§44-7-30–33）⚪
-
----
+**完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN（人口前 15，核于 2026-12-16）。
+- 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限等） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control） · F 城市叠加 ⚪ · G 联邦地板（统一） · H 核验元。
+- 其余 36 法域：`code-maps/code-map-51.md` v1.1（51 行全核）定位法典 → `§2` Locator → `§3` 五槽。
+- 已验证押金五槽（样例，核于 2026-12-16）：CA 21 日 （腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）。
+- **数值仍以运行时复核为准**（SDP §5）。
 
 ---
 

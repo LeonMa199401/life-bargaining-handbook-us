@@ -84,13 +84,13 @@ else:
         ok.append("versions aligned: %s" % ver)
 
 # --- 4. criteria: 15 cards, each a shell with required parts -------------
-crit = read("criteria/us-criteria-15.md")
+crit = read("criteria/us-criteria-60.md")
 parts = re.split(r"(?m)^## (US-\d\d) ", crit)
 cards = {}
 for i in range(1, len(parts) - 1, 2):
     cards[parts[i]] = parts[i + 1]
-if len(cards) != 15:
-    errors.append("criteria: expected 15 US-NN cards, found %d" % len(cards))
+if len(cards) != 60:
+    errors.append("criteria: expected 60 US-NN cards, found %d" % len(cards))
 required = ("**Rule**", "**Why**", "**When it fails**", "**Sources**")
 for cid, body in cards.items():
     for r in required:
@@ -101,7 +101,7 @@ for cid, body in cards.items():
     if not re.search(r"[✅🟢🟡⚪]", body):
         errors.append("criteria %s: no source tag" % cid)
 if not errors:
-    ok.append("criteria: 15 cards with Rule/Why/When it fails/Sources + five slots")
+    ok.append("criteria: %d cards with Rule/Why/When it fails/Sources + five slots" % len(cards))
 
 # --- 5. code map: 51 rows, 8 columns -------------------------------------
 cm = read("code-maps/code-map-51.md")
@@ -143,6 +143,21 @@ else:
     if "not yet set" in read("README.md").lower():
         errors.append("README still says license not set")
     ok.append("LICENSE present (MIT)")
+
+# --- 8. top-15 state base cards + tag subtopics --------------------------
+sbc = read("protocols/state-base-cards.md")
+st = re.findall(r"(?m)^### ([A-Z]{2}) ", sbc)
+if len(st) != 15 or len(set(st)) != 15:
+    errors.append("state-base-cards: expected 15 state cards, found %d (%s)" % (len(st), ",".join(st)))
+else:
+    ok.append("state-base-cards: 15 states (%s)" % " ".join(st))
+ts = read("protocols/tag-subtopics.md")
+tags = ["employment", "housing", "consumer", "privacy", "platform", "procedure", "public"]
+missing_tags = [x for x in tags if not re.search(r"(?m)^## \d+\. " + x + r"[（ ]", ts)]
+if missing_tags:
+    errors.append("tag-subtopics: missing tag sections: %s" % ", ".join(missing_tags))
+else:
+    ok.append("tag-subtopics: 7 tag sections present")
 
 # --- report --------------------------------------------------------------
 for x in ok:

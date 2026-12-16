@@ -2,7 +2,7 @@
 
 > A card is a **shell**, not an answer: it says *what to look up* and *what to do in what order*.
 > **No state-specific numbers** (no "21 days", no "$12,500" — those are retrieved at run time via `protocols/state-data-protocol.md`).
-> Copy this file, fill every field, append to `criteria/us-criteria-15.md` as `## US-NN · <short name>`, then open a PR.
+> Copy this file, fill every field, append to `criteria/us-criteria-60.md` as `## US-NN · <short name>`, then open a PR.
 
 ---
 

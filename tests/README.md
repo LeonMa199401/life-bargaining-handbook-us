@@ -1,5 +1,7 @@
 # Tests — how to run and score
 
+> **Note (v0.5.0):** the pack now ships **60 cards** (US-01…US-60) + top-15 state base cards + a tag → subtopic index. The 20-question suite in `questions-20.md` is the original baseline; where a newly added card is the better pull (e.g. US-38 eviction, US-16 final pay), accept it.
+
 ## What's here
 
 | File | What it is |

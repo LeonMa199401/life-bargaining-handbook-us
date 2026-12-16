@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.0 — 2026-12-16 · 60 issue cards + top-15 state base cards + tag → subtopic index
+- **Issue cards: 15 → 60.** New: US-16…US-25 (employment: final pay, UI, FMLA, ADA, harassment, workers' comp, retaliation, deductions, misclassification, background checks); US-26…US-37 (consumer: TCPA, debt suit, identity theft, Reg E, student loans, timeshare, lemon, undelivered goods, FCBA, credit repair, hospital aid, insurance); US-38…US-46 (housing: eviction, repairs, retaliation, entry, rent increase, lockout, screening, roommates, foreclosure); US-47…US-51 (platform: breach, gig deactivation, NCII/doxxing, deepfake, marketplace); US-52…US-56 (public: FOIA, fair hearing, SSDI, police, voting); US-57…US-60 (OSHA, voucher discrimination, payday loans, court fines).
+- **State base cards:** `protocols/state-base-cards.md` — 8-cell cards for the **top 15 states** (CA·TX·FL·NY·PA·IL·OH·GA·NC·MI·NJ·VA·WA·AZ·TN); SDP §4 now points there; other 36 → code map + runtime lookup.
+- **Tag → subtopic index:** `protocols/tag-subtopics.md` — 7 tags × sub-topics → search words, chapter hint, card ID or `gap`.
+- Renamed the criteria file to `criteria/us-criteria-60.md`; all references updated. `scripts/verify_repo.py` now checks 60 cards, 15 base cards, 7-tag index.
+
 ## v0.4.1 — 2026-12-16 · License + CI checks
 - Added `LICENSE` (MIT, 2026 Leon) and updated README license section.
 - Added `scripts/verify_repo.py`: markdown reference resolution (archived tests exempt), no pre-repo filenames, version alignment (`SKILL.md` / `README.md` / `CHANGELOG.md`), 15 criteria cards with required sections + source tags, 51 × 8 code-map rows, five-slot vocabulary, rule-status vocabulary, LICENSE.
@@ -28,7 +34,7 @@
 ## v0.3.0 — 2026-12-16 · One base per state, one locator (SBL v2.0)
 - Replaced the per-class lookup templates (SD-1…SD-10) with:
   - **State Base Card** (8 cells, same for every question) + **universal locator** (Tag → Code Map → section → five slots) + **five slots** (coverage · clock · amount · procedure · exception).
-- `criteria/us-criteria-15.md`: every card became a five-slot shell + topic tag.
+- `criteria/us-criteria-60.md`: every card became a five-slot shell + topic tag.
 
 ## v0.2.0 — 2026-12-16 · Online standard
 - Added Stage −1 Jurisdiction step; `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, exits); `protocols/rule-status-register.md` (LIVE/VACATED/WITHDRAWN; quarterly sweep).
