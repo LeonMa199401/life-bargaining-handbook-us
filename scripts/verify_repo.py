@@ -184,6 +184,32 @@ else:
         errors.append("city-overlays: expected >= 50 city sections, found %d" % ncity)
     else:
         ok.append("city-overlays: %d city sections" % ncity)
+    # every non-DC card's F-cell city must match its overlay heading
+    cmap = {c: n for n, c in re.findall(r"(?m)^### (.+?) [(]([A-Z]{2})[)]", cov)}
+    fm = 0
+    for code, body in zip(st, bl):
+        if code == "DC":
+            continue
+        if "**F 城市**：" not in body:
+            errors.append("state-base-cards: %s has no F-cell line" % code)
+            continue
+        rest = body.split("**F 城市**：", 1)[1]
+        cname = re.split(r"[（(]|\s*—", rest)[0].strip()
+        if cmap.get(code) != cname:
+            errors.append("state-base-cards: %s F city '%s' != overlay heading '%s'" % (code, cname, cmap.get(code)))
+        else:
+            fm += 1
+    if fm:
+        ok.append("state-base-cards: F-cell city matches overlay heading in %d cards" % fm)
+# SBL version aligned: SDP header == SKILL == README
+m_sdp = re.search(r"SBL\) v([\d.]+)", sdp)
+if m_sdp:
+    sbl = "SBL v" + m_sdp.group(1)
+    for nm, tx in (("SKILL.md", skill), ("README.md", read("README.md"))):
+        if sbl not in tx:
+            errors.append("SBL version mismatch: %s does not mention %s" % (nm, sbl))
+    if "SBL v" + m_sdp.group(1) in skill and "SBL v" + m_sdp.group(1) in read("README.md"):
+        ok.append("SBL version aligned: %s" % sbl)
 ts = read("protocols/tag-subtopics.md")
 tags = ["employment", "housing", "consumer", "privacy", "platform", "procedure", "public"]
 missing_tags = [x for x in tags if not re.search(r"(?m)^## \d+\. " + x + r"[（ ]", ts)]

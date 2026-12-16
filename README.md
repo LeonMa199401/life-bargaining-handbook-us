@@ -36,7 +36,7 @@ What lives in the repo is the part that does **not** rot:
 - **Stage 0 · Safety gate** — violence, self-harm or immediate danger → safety first, everything else waits.
 - **Stage 1 · Three qualifying questions** — what is your right based on · structural or operational · who is the counterparty.
 - **Stage 2 · Pull a rule (two gates + tag)** — subject gate × counterparty gate → a card from `criteria/`.
-- **Stage 3 · If no rule** — run the **Next-Step Protocol** (`protocols/next-step-protocol.md`): out-of-scope check → D1–D4 triage (clock · doorstep risk · who holds the money · forum) → fill the five slots anyway → six-line gap block with an **executable next step**. **Never invent a citation.**
+- **Stage 3 · If no rule** — run the **Next-Step Protocol** (`protocols/next-step-protocol.md`): out-of-scope check → D1–D4 triage (clock · doorstep risk · who holds the money · forum) → fill the five slots anyway → gap block (six lines + one) with an **executable next step**. **Never invent a citation.**
 - **Before relying on a federal rule** — check `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN / PENDING).
 
 **Source tags** — `✅` read the primary text · `🟢` case · `🟡` official guide or multi-source secondary · `⚪` unverified / lookup failed. Never upgrade `⚪` to `✅`. Every number carries a checked date.
@@ -123,11 +123,11 @@ Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / 
 
 ### 4) Do **not** PR
 
-State-specific numbers, limits or dates into `criteria/` or the README. A number belongs only in `code-maps/` if verified with a date — otherwise it stays out and is retrieved at run time.
+State-specific numbers, limits or dates into `criteria/`, `SKILL.md` or the README. A state number belongs only in `protocols/state-base-cards.md` (with citation and checked date); the code map carries only the small-claims cap. Otherwise it is retrieved at run time.
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H), 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a `押金五槽` line each), F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -152,6 +152,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.2** — **full QA pass** (decision · execution · operational · output · accuracy · structure): Gate A lists all 7 tags; SKILL loses state numbers; 15 detailed cards' C cells filled to the same granularity as the 36 standard cards (fee · lawyer · appeal · SOL · arb_law); NY/IN/KY/OR F-cell tokens aligned with overlay headings; H-cell wording fixed; code-map v1.2 references synced; verifier adds F-cell ↔ overlay and SBL-version checks.
 - **v0.8.1** — **close-out pass**: deposit five-slot lines for the last 9 detailed cards → **51/51 cards**; **SOL + arb_law** filled for all 36 standard cards; 4 conflicts resolved on current official texts (VT cap $10,000 · WV fee $50–$70 = statute tiers + $20 · DC judicial review 14 days under Rule 73 · MT $30 = $20 + $10 tech surcharge). SDP → SBL v2.4.
 - **v0.8.0** — **standard-card fill-in pass**: 36 standard cards gain a **deposit five-slot line** (42/51 cards now carry deposit samples); **C column** (filing fee / lawyer / appeal de novo) and **E column** negative findings (mini_WARN / rent_control / ARL) re-verified per state; **city overlays extended to 50 cities** (largest city of every jurisdiction except DC); corrections logged (AL 60 days · CO HB25-1249 · ID cap $15,000 · OK 45 days · SD 21 days · SC fee $105 from 2027 · WI $124/$131.50 · MA/MN mini-WARN 0 · MD ARL §14-1328). SDP → SBL v2.3.
 - **v0.7.0** — **51-jurisdiction state base cards complete** (added the remaining 36 standard cards: same 8-cell A–H template; `public` open-records cell added to B; unverified cells marked ⚪; city overlays remain the 15 largest cities). SDP → SBL v2.2.

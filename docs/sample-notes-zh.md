@@ -1,4 +1,4 @@
-# 人生博弈斗争手册 · 美国版（v0.8.1）— 中文说明
+# 人生博弈斗争手册 · 美国版（v0.8.2）— 中文说明
 
 > 不是翻译，是「同一套方法、换一套法源」＋「联网标准」。
 > 更新：2026-12-16 ｜ 规模：62 条判据壳 ＋ 51 法域底座卡（15 人口州详版＋36 标准版；押金五槽样例 51/51；最大城市叠加层 50 城）＋ 51 法域 Code Map ＋ 规则状态表 ＋ 无卡路径规程
@@ -13,13 +13,13 @@
 | `criteria/us-criteria-62.md` | 62 条判据全文：Rule → Why → Five slots shell（5 槽）→ Three actions, in order（3 步）→ When it fails → Sources；**卡内不写州数值** |
 | `criteria/_TEMPLATE_issue-card.md` | 新卡模板（含 3 道回归题与提交前自检） |
 | `protocols/state-data-protocol.md` | **SBL v2.4**：一州一张底座卡（8 格 A–H）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 51 法域入口表 · 四个出口（取不到 / 冲突 / 无检索 / 缓存） |
-| `protocols/state-base-cards.md` | **51 法域底座卡**：15 个人口州详版（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN；6 州附押金五槽样例）＋ 其余 36 法域标准版（8 格满；**押金五槽 51/51、C 列含 SOL/arb_law、E 列阴性项均已补核**）；核于 2026-12-16 |
-| `protocols/city-overlays-2026-12-16.md` | **50 城**叠加条例（F 格）：15 人口州最大城市 ＋ 36 标准版法域最大城市（DC 市=州） |
+| `protocols/state-base-cards.md` | **51 法域底座卡**：15 个人口州详版（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN；6 州附押金五槽样例）＋ 其余 36 法域标准版（8 格满；**押金五槽 51/51、C 列含 SOL/arb_law、E 列阴性项均已补核**）；15 张详版卡的 C 列已于 v0.8.2 补齐到同一颗粒度；核于 2026-12-16 |
+| `protocols/city-overlays-2026-12-16.md` | **50 城**叠加条例（F 格）：15 人口州最大城市 ＋ 35 个标准版法域最大城市（DC 市=州，不另设） |
 | `protocols/tag-subtopics.md` | 7 个 Tag → 子主题 → 检索词 → 卡 ID / gap |
 | `protocols/next-step-protocol.md` | **Stage 3 无卡路径**：范围外分流 → D1–D4 分诊 → 可执行测试 → 五槽照填 → 六行 gap 块 → 停止规则 → rule of 3 反立卡膨胀 |
 | `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING／SUNSET；触发复核；季度扫 |
 | `protocols/verification-log.md` | 首批 15 条判据逐条数字出处（中文）；2025–2026 规则变动清单 |
-| `code-maps/code-map-51.md` | 51 法域 × 主题 → 法典/章（v1.1，全核于 2026-12-16）；原始核验在 `verification-2026-12-16/` |
+| `code-maps/code-map-51.md` | 51 法域 × 主题 → 法典/章（v1.2，全核于 2026-12-16）；原始核验在 `verification-2026-12-16/` |
 | `tests/` | 20 题基线（无检索）· 50 题口吻（联网）· 50 题回归（v0.6.2）· 50 条真实帖（联网）· 押金试点 · 无卡规程试点；逐题原文与报告 |
 
 ---

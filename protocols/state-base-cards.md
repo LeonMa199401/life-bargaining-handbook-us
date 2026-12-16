@@ -11,67 +11,67 @@
 ### CA — 核于 2026-12-16（leginfo + 官方指南）
 - **A** leginfo.legislature.ca.gov ｜ 州 AG oag.ca.gov ｜ 法院 courts.ca.gov
 - **B Code Map** employment → Labor Code（+ IWC wage orders）｜ housing → Civ. Code §1940 et seq. · **§1950.5**（押金）· §4000 et seq.（Davis-Stirling HOA）｜ consumer → Bus. & Prof. §17200（UCL）· §17600 et seq.（ARL）｜ privacy → Civ. Code §1798.100 et seq.（CCPA/CPRA）｜ procedure → Code Civ. Proc. §116.110 et seq.（small claims）
-- **C** small_claims **$12,500 个人 / $6,250 其他** ✅（CCP §116.221 / §116.220）· filing ≈ $30–$75 ⚪ · lawyer: 不可（小额庭）⚪ · appeal de novo ⚪
+- **C** small_claims **$12,500 个人 / $6,250 其他** ✅（CCP §116.221 / §116.220）· filing fee **$30**（≤$1,500）／**$50**（>$1,500–$5,000）／**$75**（>$5,000）／**$100**（12 个月内全州第 13 件起）✅（CCP §116.230(b)–(c)；⚠ AB 2781（2026）拟改阈值，生效日 ⚪）· lawyer 原则禁止出庭（法定例外：律师本人为当事人、全律师成员实体；庭外咨询/作证/上诉阶段可）✅（CCP §116.530）· appeal de novo **有**：被告（或原告就反诉）向县 superior court 上诉，30 日内提交 notice，**new hearing** 重新审理、无陪审团、无 discovery，律师可参加 ✅（CCP §116.710、.750、.770）· SOL 书面合同 **4 年**（CCP §337(a)）✅ · 人身伤害 **2 年**（§335.1）✅ · 口头 2 年 · arb_law **1** ✅（CCP §§1280–1294.4，California Arbitration Act，非 UAA 范本）
 - **D** AG consumer ｜ Labor Commissioner（DIR）｜ Civil Rights Dept（CRD）｜ CPPA ｜ selfhelp.courts.ca.gov
 - **E** ARL **1** ✅（B&P §17600）· noncompete **void** ✅（B&P §16600）· privacy **1** ✅（CCPA）· rent_control = 全州 AB 1482 + 城市 ⚪ · FEPA（FEHA）1 ⚪
 - **押金五槽**：期限 **21 个日历日**（**腾退之日起**）✅（§1950.5(h)(1)，2025 AB 414 修，2026-01-01 生效）· 恶意扣留 **最高 2× + 实际损失** ✅（(m)）· 分项明细单＋单据/工时/时薪＋照片 ✅（(h)、(g)）· 正常磨损不可扣 ✅（(e)(2)）· 小额 ≤$125 可免单据（(h)(4)）✅
 - **F 城市**：Los Angeles — 最低工资 **$18.42/h**（2026-07-01）✅ · 带薪病假 48h/年（LAMC §187.04）✅ · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NY — 核于 2026-12-16（nysenate）
 - **A** nysenate.gov/laws ｜ 州 AG ag.ny.gov ｜ 法院 nycourts.gov
 - **B Code Map** employment → Labor Law ｜ housing → **GOL §7-108** · RPAPL ｜ consumer → GBL §349–350 ｜ privacy → SHIELD Act（GBL §899-aa，仅泄露）｜ procedure → CPLR · NYC Civil Court
-- **C** small_claims $10,000（NYC Civil Court）🟡 · filing fee 🟡 · lawyer ⚪
+- **C** small_claims **$10,000**（NYC Civil Court）🟡 · filing fee **$15**（≤$1,000）／**$20**（>$1,000）✅（NYC Civil Court Act §1803(a)；镇/村法院 $10/$15，UJCA §1803(a)）· lawyer 可（不强制；双方均有律师时可能移送普通民事庭）✅（nycourts.gov）· appeal 非 de novo、属**卷宗复审**：判决/送达后 30 日内提交上诉通知（邮寄 +5 日），NYC 由 Appellate Term 仅审记录、不采新证据 🟡（CCA §1703(b)；UJCA §1703(b)）· SOL 书面合同 **6 年**（CPLR 213(2)）✅ · 人身伤害 **3 年**（CPLR 214(5)）✅ · 口头 6 年 · arb_law **1** ✅（CPLR Art. 75 §§7501 起）
 - **D** AG ｜ Dept of Labor ｜ DHR（人权局）｜ 法院自助
 - **E** ARL 1 ⚪ · FEPA（NY Human Rights Law）1 ⚪ · rent_control = 纽约市 rent stabilization ⚪ · 综合隐私法 ⚪
 - **押金五槽**：期限 **14 天** ✅（§7-108(1)(e)）· 逾期 → **丧失扣留权** ✅ · 恶意最高 **2×** ✅（(1)(g)）· 押金上限 **1 个月租** ✅（(1-a)(a)）· 不可扣正常磨损/前租客损坏 ✅（(1)(b)）
-- **F 城市**：NYC — 稳定租金 2026–27 **0%**（RGB Order 58，2026-10-01 起）✅ · Click-to-Cancel（DCWP，2026-10-01）✅ · 最低工资 $17.00 属州法（非市令）✅
+- **F 城市**：New York City — 稳定租金 2026–27 **0%**（RGB Order 58，2026-10-01 起）✅ · Click-to-Cancel（DCWP，2026-10-01）✅ · 最低工资 $17.00 属州法（非市令）✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### TX — 核于 2026-12-16（Texas State Law Library 指引，引条文原文；法典站本轮打不开）
 - **A** statutes.capitol.texas.gov ｜ 州 AG texasattorneygeneral.gov ｜ 法院 txcourts.gov
 - **B Code Map** employment → Lab. Code Ch. 21（TCHRA）｜ housing → Prop. Code Title 8 · **§92.101–.109**（押金）｜ consumer → Bus. & Com. Code Ch. 17（DTPA）｜ privacy → Bus. & Com. Code Ch. 541（TDPSA）｜ procedure → Justice Court（Tex. R. Civ. P. 500–507）
-- **C** small_claims **$20,000** ✅（Gov't Code §27.031(a)(1)，2025-09-01）
+- **C** small_claims **$20,000** ✅（Gov't Code §27.031(a)(1)，2025-09-01）· filing fee **$54**（州 $21＋地方 $33）🟡（Loc. Gov't Code §133.151(a-1)、§135.103(a)；OCA 表与 Tarrant 县 2026 表同）＋陪审团 $22＋送达费按县（Tarrant 2026 每被告 $90）· lawyer 可；公司可由非律师雇员/高管/合伙人代理 ✅/🟡（Tex. R. Civ. P. 500.4(a)(3)、(b)(3)）· appeal de novo **有**：向 county court 上诉、全案重审，判决后 **21 日**内提交 bond/现金保证金/无力支付宣誓（原告 bond $500；被告 2×判决额）🟡（Rule 506.1、506.3）· SOL 书面合同 **4 年**（CPRC §16.004）🟡 · 人身伤害 **2 年**（§16.003(a)）🟡 · 口头 4 年（实务，条文未单列）· arb_law **1** 🟡（CPRC ch. 171，Texas Arbitration Act）
 - **D** AG ｜ Texas Workforce Commission ｜ 法院自助
 - **E** FEPA（TCHRA）1 ⚪ · noncompete 合理即有效（§15.50）⚪ · rent_control 无（州抢占）⚪ · ARL ⚪ · privacy 1 ⚪
 - **押金五槽**：期限 **30 天** ✅（§92.103(a)）· **书面新地址**才启动义务 ✅（§92.107）· 明细单 ✅（§92.104(c)）· 正常磨损不可扣 ✅（§92.104(b)）· 恶意 **$100 ＋ 3× ＋ 律师费** ✅（§92.109(a)）；逾期推定恶意 ✅（(d)）；2025-09-01 起可 email ✅（§92.113）
 - **F 城市**：Houston — 无市最低工资（Tex. Lab. Code §62.0515 州抢占）✅ · 短租登记 Ord. 2025-322（2026-01-01 起执法）✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### FL — 核于 2026-12-16（leg.state.fl.us 原文）
 - **A** leg.state.fl.us ｜ 州 AG myfloridalegal.com ｜ 法院 flcourts.gov
 - **B Code Map** employment → Fla. Stat. Title XXXI（Ch. 440–448）｜ housing → Ch. 83 Part II · **§83.49** ｜ consumer → Ch. 501（FDUTPA）｜ privacy → Ch. 501.171（FIPA，泄露）｜ procedure → Fla. Sm. Cl. R.
-- **C** small_claims **$8,000** ✅（多家法院书记官页；Fla. Sm. Cl. R.）· filing $55–$300 按标的 🟡
+- **C** small_claims **$8,000** ✅（多家法院书记官页；Fla. Sm. Cl. R.）· filing fee **$55**（<$100）／**$80**（$100–$500）／**$175**（$500.01–$2,500）／**$300**（$2,500.01–$8,000），传票 $10/被告，送达另计 🟡（书记官实收表；§34.041 法定上限 $50/$75/$170/$295＋$4）· lawyer 可（本人或律师出庭；双方有律师可书面免初次庭前会议）🟡（Fla. Sm. Cl. R. 7.090）· appeal **非 de novo**：按 Fla. R. App. P. 复审，判决后 30 日内提交上诉通知；2021 起由 District Court of Appeal 审理 🟡（Sm. Cl. R. 7.230；Rule 9.110(b)；§26.012(1)）· SOL 书面合同 **5 年**（§95.11(2)(b)）✅ · 人身伤害 **2 年**（§95.11(5)(a)，2023 侵权改革；旧 4 年制对 2023-03-24 前诉因仍适用 ⚪）· 口头 4 年 ✅ · arb_law **1** ✅（Fla. Stat. ch. 682，Florida Arbitration Code）
 - **D** AG ｜ FCHR ｜ 州劳工局 ｜ 法院自助
 - **E** FEPA（FCHR, Ch. 760）1 ⚪ · rent_control 无（州抢占）⚪ · noncompete（Ch. 542.335；+ 2025 CHOICE Act ss. 542.41–.45，高薪者 4 年上限）✅ · ARL ⚪
 - **押金五槽**：不扣押 → **15 天**内退；要扣押 → **30 天**内书面通知（须载明法定文句）✅（§83.49(3)(a)）· 租客 **15 天**内书面异议 ✅（(3)(b)）· 逾期未通知 → **丧失扣押权** ✅（(3)(a)）· 正常损耗 ⚪
 - **F 城市**：Miami — 无市/县最低工资（Fla. Stat. §218.077 抢占）✅ · 租客条例被 §83.425 抢占（Miami-Dade 租客权利法案不再执行 🟡）· 县人权委员会仍收住房投诉（含收入来源；365 天）✅（是否被抢占 ⚪）
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### WA — 核于 2026-12-16（app.leg.wa.gov 原文）
 - **A** app.leg.wa.gov/RCW ｜ 州 AG atg.wa.gov ｜ 法院 courts.wa.gov
 - **B Code Map** employment → RCW Title 49 ｜ housing → **RCW 59.18**（押金 59.18.260/.280；租金 59.18.700–.720）｜ consumer → RCW 19.86（CPA）｜ privacy → RCW 19.255 · 19.373 ⚪ ｜ procedure → RCW 12.40
-- **C** small_claims **$10,000 个人 / $5,000 其他** ✅（RCW 12.40.010）· filing **$35** ✅（RCW 12.40.020）
+- **C** small_claims **$10,000 个人 / $5,000 其他** ✅（RCW 12.40.010）· filing fee **$35**＋县争议解决中心附加费（最高 $15）→ 实收 $35 或 $50 ✅（RCW 12.40.020；7.75.035）· lawyer 原则禁止参与（须听案官员同意；企业仅在 §12.40.025 情形例外）✅（RCW 12.40.080(1)）· appeal 向县 superior court 上诉：30 日内提交通知＋bond；**de novo upon the record**（依原审卷宗重审、不另取新证）；争议额 ≤$250 不得上诉 ✅（RCW 12.36.010、.020、.055；12.40.120）· SOL 书面合同 **6 年**（RCW 4.16.040(1)）✅ · 人身伤害 **3 年**（RCW 4.16.080(2)）✅ · 口头 3 年 ✅ · arb_law **1** ✅（RCW ch. 7.04A，Uniform Arbitration Act，2005）
 - **D** AG ｜ Dept of Labor & Industries ｜ WSHRC ｜ 法院自助
 - **E** rent_control **全州租金上限 1** ✅（RCW 59.18.700，2025-05-07 起：前 12 月不得涨；每 12 月 ≤ min(7%+CPI, 10%)；90 天通知 ⚪）· WLAD（RCW 49.60）1 ⚪ · noncompete（RCW 49.62）限制 ⚪ · ARL ⚪
 - **押金五槽**：期限 **30 天** ✅（RCW 59.18.280(1)）· 明细单＋收据/工时/时薪 ✅（(1)(b)）· 正常磨损/无单据地毯/清单未记不可扣 ✅（(1)(c)）· 逾期 → **全额退还** ✅；故意最高 **2×** ＋ 律师费 ✅（(2)）· 须签入住清单（RCW 59.18.260）✅
 - **F 城市**：Seattle — 最低工资 **$21.30/h**（2026-01-01；2027-01-01 $22.14）🟡 · 涨租 ≥10% 的搬迁补助 EDRA（SMC ch. 22.212）🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### GA — 试点州（表外州示例 · 2026-12-16 核）
 - **A** georgiacommons.org（O.C.G.A. 官方文本）｜ 州 AG law.georgia.gov ｜ 法院 georgiacourts.gov
 - **B Code Map** employment → Title 34（LABOR AND INDUSTRIAL RELATIONS，Ch. 34-9 工伤等）⚪ ｜ housing → **Title 44 · Ch. 7 · Art. 2（§44-7-30–.37，押金）** ✅ ｜ consumer → Title 10（COMMERCE AND TRADE，FBPA §10-1-390 et seq.）⚪ ｜ privacy → **无综合隐私法 ⚪** ｜ procedure → Magistrate Court（§15-10-2）
-- **C** small_claims **$15,000**（Magistrate Court）🟡 · 2026 SB 405 拟提 $50,000 — **已提出、非现行法** ⚪
+- **C** small_claims **$15,000**（Magistrate Court）🟡 · 2026 SB 405 拟提 $50,000 — **已提出、非现行法** ⚪ · filing fee 各县自定：Fulton **$60**（首被告）＋$8/增列被告，DeKalb **$104**＋$35/被告，送达另计 ✅（两县书记官/法院页）· lawyer 可（自费聘律师；法人可由 officer/全职雇员为 designated agent）✅/🟡（Fulton 页；Unif. Magis. Ct. R. 31）· appeal de novo **有**：向 State/Superior Court 提交 petition for review，判决后 **30 日**内、重新审理；缺席判决只能 petition for review 🟡（O.C.G.A. §15-10-41(b)、§5-3-7(b)）· SOL 书面合同 **6 年**（§9-3-24）🟡 · 人身伤害 **2 年**（§9-3-33）🟡 · 口头 4 年 · arb_law **1** 🟡（O.C.G.A. §§9-9-1–18，Georgia Arbitration Code）
 - **D** 州 AG ｜ 州劳工部 ⚪ ｜ 法院自助
 - **E** FEPA ⚪ · rent_control 无（州抢占）⚪ · noncompete 合理即有效 ⚪ · ARL ⚪ · privacy 无综合法 ⚪
 - **押金五槽**：期限 **30 天**（房东取得房屋占有之日起）✅（§44-7-34(a)）· 书面说明「确切理由」＋ 明细清单，一等邮件寄至最后已知地址 ✅ · 正常磨损不可扣 ✅ · **无法定倍数罚则**（条文无罚则条款）⚪ — 不要按别州 2×/3× 默算
@@ -81,121 +81,121 @@
 - **F 城市**：Atlanta — 住房法典供暖标准（9/15–5/1 ≥68°F；夜 63°F，§21(f)）✅ · Ord. 26-O-1600（2027-01-01 起投诉须实名）✅ · 无市最低工资（州抢占）🟡 · 勿依赖 2020 收入来源条例 🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### PA — 核于 2026-12-16（palegis.us / pacourts / batch3）
 - **A** palegis.us（官方 statutes；legis.state.pa.us 重定向）｜ 州 AG attorneygeneral.gov ⚪ ｜ 法院 pacourts.us
 - **B Code Map** employment → **43 P.S.**（§§333.101 最低工资；§§260.1 WPCL 工资支付；PHRA §§951）｜ housing → **68 P.S.** §§250.101–602（LL-T Act 1951；押金 §250.512）｜ consumer → **73 P.S.** §§201-1–201-9.2（UTPCPL）｜ privacy → **No**（仅泄露 73 P.S. §§2301 ⚪）｜ procedure → Magisterial District Courts（42 Pa.C.S. §1515）
-- **C** small_claims **$12,000**（MDJ，42 Pa.C.S. §1515）✅ · Phila. Municipal Court ⚪ · fee ⚪
+- **C** small_claims **$12,000**（MDJ，42 Pa.C.S. §1515）✅ · Phila. Municipal Court ⚪ · filing fee MDJ 按请求额 **$68.50**（≤$500）／**$91**（–$2,000）／**$114**（–$4,000）／**$171**（–$12,000）✅（204 Pa. Code §29.402(a)，2026-01-01 起）· lawyer 可；个人可自行/聘律师/书面授权代表；公司可由律师/officer/partner/授权雇员出庭 ✅（Pa.R.Civ.P.M.D.J. 207(A)）· appeal de novo **有**：金钱判决登记后 **30 日**内向 Court of Common Pleas prothonotary 提交 notice of appeal、全案重审（住宅返还占有一般 10 日）✅（Rule 1002.A、1007.A）· SOL 书面合同 **4 年**（42 Pa.C.S. §5525(a)(8)）✅ · 人身伤害 **2 年**（§5524(2)）✅ · 口头 4 年 · arb_law **1** ✅（42 Pa.C.S. ch. 73：UAA §§7301–7320 ＋ 2019 起 RUAA §§7321.1 起）
 - **D** AG 消费者 ⚪ ｜ 州劳工部 ⚪ ｜ PHRC（人权，PHRA）⚪ ｜ 法院自助 ⚪
 - **E** privacy **无综合法** ✅ · FEPA（PHRA）1 ⚪ · noncompete ⚪ · ARL ⚪ · rent_control ⚪
 - **押金五槽**：期限 **30 天**（租约终止或交还并接受，孰先）🟡（68 P.S. §250.512(a)）· 起算 终止/交还并接受孰先；租客须**书面**新地址（未告知→房东免责）· 明细 书面损害清单（无收据要求）· 正常磨损 条文无 "normal wear and tear"；可扣欠租、实际损害、违约 · 罚则 逾期未给清单→**丧失扣留权**；逾期未付差额→**差额 2×** 🟡（(b)(c)）· 上限 首年 **2 个月**、续租 **1 个月**租金 ✅（§250.511a）
 - **F 城市**：Philadelphia — 市合同最低工资 **$17.63/h**（2026-07-01 起，ch. 17-1300）✅ · Fair Workweek 可预测排班（ch. 9-4600，250+ 员工）✅ · 无全市最低工资（州抢占）🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### IL — 核于 2026-12-16（ilga.gov / Batch1）
 - **A** ilga.gov ｜ 州 AG illinoisattorneygeneral.gov ⚪ ｜ 法院 illinoiscourts.gov ⚪
 - **B Code Map** employment → **820 ILCS 105**（最低工资）· **820 ILCS 115**（Wage Payment）｜ housing → **765 ILCS 705**（LL-T Act）· **765 ILCS 710**（押金返还）· 驱逐 735 ILCS 5/9-101 ｜ consumer → **815 ILCS 505**（ICFA）｜ privacy → **No**（BIPA 740 ILCS 14／PIPA 815 ILCS 530 仅部门/泄露）｜ procedure → Circuit Court 小额（Ill. S. Ct. R. 281–289）
-- **C** small_claims **$10,000** ✅ · fee ⚪ · lawyer ⚪
+- **C** small_claims **$10,000** ✅ · filing fee 各县分档：Cook **$287**（≤$2,500）／**$379**（>$2,500）；Will **$139**／**$314** 🟡（两县书记官表；送达/电子提交另计）· lawyer 个人可自行或聘律师；**公司原告须律师**、公司被告可由管理人员出庭 🟡（Ill. S. Ct. R. 282(b)）· appeal **非 de novo**：向 Illinois Appellate Court 上诉（记录审），最终判决后 **30 日**内提交 notice of appeal 🟡（Ill. S. Ct. R. 303(a)(1)）· SOL 书面合同 **10 年**（735 ILCS 5/13-206）🟡 · 人身伤害 **2 年**（5/13-202）🟡 · 口头 5 年 🟡 · arb_law **1** 🟡（710 ILCS 5/1 起，UAA）
 - **D** AG 消费者 ⚪ ｜ IDOL ⚪ ｜ IDHR ⚪ ｜ 法院自助 ⚪
 - **E** privacy **无综合法** ✅ · FEPA（IHRA 775 ILCS 5）⚪ · noncompete（Freedom to Work）有限 ⚪ · ARL ⚪ · Chicago RLTO 叠加 ⚪ · rent_control ⚪
 - **押金五槽**：期限 扣押→**30 天**内交付明细＋收据（腾空日与占有终止日孰晚）；未给清单→**45 天**内全额退还 🟡（765 ILCS 710/1(a)）· 起算 腾空/占有终止孰晚；45 天自腾空日起 · 明细 逐项损害＋估/实际费用＋已付款收据（可发经验证电邮）· 正常磨损 约定金额须为「超出正常磨损」且合理 · 罚则 拒给或恶意清单且逾期不退→**应付押金 2×**＋讼费＋合理律师费 🟡（(c)）· 上限 州法无上限（地方条例另计）
 - **F 城市**：Chicago — 最低工资 **$17.05/h**（2026-07-01，4+ 员工）✅ · RLTO：押金利息 0.01%（2026）＋30 天明细＋45 天退还 ✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### OH — 核于 2026-12-16（codes.ohio.gov / Batch3）
 - **A** codes.ohio.gov ｜ 州 AG ohioattorneygeneral.gov ⚪ ｜ 法院 supremecourt.ohio.gov ⚪
 - **B Code Map** employment → **ORC Title XLI**（ch. 4111 最低工资；ch. 4112 民权）｜ housing → **ch. 5321**（押金 §5321.16）｜ consumer → **ch. 1345**（CSPA）｜ privacy → **No**（仅泄露 ch. 1349.19）｜ procedure → 市/县法院小额 **ch. 1925**（§1925.02）
-- **C** small_claims **$6,000** ✅（2025 SB 237，2025-04-09 起）· fee ⚪
+- **C** small_claims **$6,000** ✅（2025 SB 237，2025-04-09 起）· filing fee 各法院自定：Hamilton **$42**（认证邮件）／**$49**（法警），追加被告 +$8/+$15；Franklin（Columbus）基础 **$66**＋送达（2026-08-01 起 +$6）🟡 · lawyer 可；公司可由律师或 officer/受薪雇员代理（非律师不得盘问/辩论）🟡（ORC 1925.04(A)、1925.17）· appeal **非 de novo**：向 Ohio Court of Appeals 上诉（记录审），最终判决后 **30 日**内；magistrate 决定须先 14 日内提 objections 🟡（Ohio App.R. 4(A)(1)；Civ.R. 53(D)(3)(b)(i)）· SOL 书面合同 **6 年**（ORC 2305.06）🟡 · 人身伤害 **2 年**（ORC 2305.10(A)）🟡 · 口头 4 年 🟡 · arb_law **1** 🟡（ORC ch. 2711 §§2711.01–.16）
 - **D** AG 消费者 ⚪ ｜ 州劳工 ⚪ ｜ OCRC ⚪
 - **E** privacy **无综合法** ✅ · FEPA（ORC 4112）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪ · **city**：Columbus 收入来源反歧视 §4551.03（住房券，2021）🟡
 - **押金五槽**：期限 **30 天**（租约终止且交还占有后）🟡（ORC 5321.16(B)）· 起算 终止＋交还占有；租客须**书面**转发/新地址（否则不得主张 (C) 款）· 明细 书面通知逐项列明（无收据要求）· 正常磨损 条文未用 "normal wear and tear"；仅欠租、违反 5321.05 或租约所致损害 · 罚则 未遵守→不当扣留部分**双倍**＋合理律师费 🟡（(C)；Vardeman）· 上限 无上限；超 **$50 或 1 月租（取高）** 部分满 6 个月按 **5%** 年息 🟡（(A)）
 - **F 城市**：Columbus — 收入来源反歧视 §4551.03 🟡 · 招聘薪资透明 §2335.03(C)（2027-01-01 起执法）✅ · 无市最低工资 🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NC — 核于 2026-12-16（ncleg.gov / Batch3）
 - **A** ncleg.gov ｜ 州 AG ncdoj.gov ⚪ ｜ 法院 nccourts.gov ⚪
 - **B Code Map** employment → **ch. 95**（§95-25.1 工资工时；§95-240 报复）｜ housing → **ch. 42**（§§42-38–44 租赁协议法；§§42-50–56 押金法）｜ consumer → **§75-1.1**（UDTPA）｜ privacy → **No**（仅身份盗用保护法 §75-60）｜ procedure → 地区法院小额（§7A-210–220）
-- **C** small_claims **$10,000** ✅ · fee ⚪
+- **C** small_claims **$10,000** ✅（G.S. 7A-210(1)；⚑ 各县可由地方规则设在 $5,000–$10,000，须查本地限额 🟡）· filing fee **$96**（Magistrate 民事申请费）＋ sheriff 送达每项 **$30** 🟡（N.C. Judicial Branch 小额页；G.S. 7A-305、7A-311）· lawyer 可、不强制 ✅/🟡（G.S. 7A-222(c)、7A-216）· appeal de novo **有**：向 District Court 请求 trial de novo；庭上口头声明或判决后 **10 日**内书面 notice，费用 20 日内缴清（summary ejectment 10 日）否则驳回 🟡（G.S. 7A-228(a)–(b)）· SOL 书面合同 **3 年**（§1-52(1)；盖封文书 10 年 §1-47(2)）🟡 · 人身伤害 **3 年**（§1-52(5)）🟡 · 口头 3 年 🟡 · arb_law **1** 🟡（G.S. §§1-569.1–.31，RUAA）
 - **D** AG 消费者 ⚪ ｜ NCDOL ⚪ ｜ OAH ⚪
 - **E** privacy **无综合法** ✅ · FEPA ⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
 - **押金五槽**：期限 **30 天**（租期终止且交还占有后）🟡（G.S. 42-52）；30 天内算不清→临时结算，**60 天**内终局 · 起算 终止＋交还；不以转发地址为条件（地址不明→留存 6 个月）· 明细 书面逐项列明损害（无收据要求）· 正常磨损 明文不可扣 normal wear and tear；扣款限 G.S. 42-51 封闭清单 · 罚则 **无法定倍数**；故意不遵守→丧失扣留权＋损害＋律师费 🟡（42-55）· 上限 周租 **2 周**／月租 **1.5 个月**／长于月租 **2 个月**租金 🟡（42-51(b)）
 - **F 城市**：Charlotte — Fair Housing 条例（ch. 12 art. III）✅ · SOIP 收入来源保护（市/县支持住房）✅ · 无市最低工资/带薪假（N.C.G.S. §95-25.1(d) 抢占）✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MI — 核于 2026-12-16（legislature.mi.gov / Batch2）
 - **A** legislature.mi.gov ｜ 州 AG michigan.gov/ag ⚪ ｜ 法院 courts.michigan.gov ⚪
 - **B Code Map** employment → **MCL 408.411**（最低工资，WOWA）· **408.471**（工资与福利支付）｜ housing → **MCL 554.601–.616**（押金 §554.603）· Truth in Renting 554.631 ｜ consumer → **MCL 445.901**（MCPA）｜ privacy → **No** ｜ procedure → 地区法院 Small Claims Division（MCL 600.8401）
-- **C** small_claims **$7,000** ✅（2024-01-01 起）· fee ⚪
+- **C** small_claims **$7,000** ✅（2024-01-01 起）· filing fee **$30**（≤$600）／**$50**（$600.01–$1,750）／**$70**（$1,750.01–$7,000）✅（MCL 600.8420(1) ＋ §600.1986(1)(d) $5 电子归档费；SCAO 2025-04 表）· lawyer **不可**（MCL 600.8408(1)；开庭前任一方可要求地区法官审理或移转普通民事庭，从而获得律师/陪审/上诉权）✅ · appeal **有限**：仅 magistrate 审理时，判决后 **7 日**内向地区法院小额庭上诉、trial de novo；地区法官判决终局不可上诉 ✅（MCL 600.8427）· SOL 书面合同 **6 年**（MCL 600.5807(9)）✅ · 人身伤害 **3 年**（§600.5805(2)）✅ · 口头 6 年 ✅ · arb_law **1** ✅（MCL 691.1681 起，UAA，2012 PA 371）
 - **D** AG 消费者 ⚪ ｜ LARA ⚪ ｜ MDCR ⚪
 - **E** privacy **无综合法** ✅ · FEPA（Elliott-Larsen 37.2101）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
 - **押金五槽**：期限 扣押→**30 天**内邮寄 notice of damages；未办→视为无损害、立即全退；**45 天**内须起诉追偿 🟡（MCL 554.609(1)、.610、.613(1)）· 起算 占有终止后 30 天；租客须 **4 天**内书面给转发地址（§554.611）· 明细 逐项损害＋估计维修费＋拟扣额；**2026 PA 102** 起可电子退还（通知后 10 天内到账）· 正常磨损 仅可扣非「正常居住过程」的实际损害、欠租、欠费 · 罚则 未完全遵守→放弃全部损害索赔＋**扣留押金 2×** 🟡（§554.613(2)）· 上限 **1.5 个月**租金 🟡（§554.602）
 - **F 城市**：Detroit — 驱逐**免费律师权**（≤200% FPL，36th District Court）✅ · Fair Chance 租房（§§26-5-1–20）🟡 · 无市最低工资 🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NJ — 核于 2026-12-16（njleg.state.nj.us / Batch3）
 - **A** njleg.state.nj.us ｜ 州 AG nj.gov/oag ⚪ ｜ 法院 njcourts.gov
 - **B Code Map** employment → **Title 34**（§34:11-4 工资支付；§34:11-56a 最低工资）；LAD **§10:5-1** ｜ housing → **§46:8-1 起**；押金 **§46:8-19 到 -26**（退还 §46:8-21.1）｜ consumer → **§56:8-1**（CFA）｜ privacy → **NJDPA 2023**（§56:8-166.4 起，2025-01-15 生效）｜ procedure → Superior Court Special Civil Part（R. 6:1-2）
-- **C** small_claims **$5,000** ✅（法院规则）· fee ⚪
+- **C** small_claims **$5,000** ✅（法院规则 N.J. Ct. R. 6:1-2(a)(2)）· filing fee **$35**（首被告）＋**$5**/增列被告，送达另计 ✅（njcourts 小额 FAQ；≠ Special Civil 的 $50）· lawyer 可（无禁止；R. 1:21-1(c) 明示豁免小额庭）✅（NJ DCA 小额简介；R. 6:11）· appeal **非 de novo**：向 Superior Court, Appellate Division 上诉，决定后 **45 日**内提交 Notice of Appeal、记录审（须 transcript）；费 $250＋$300 ✅（N.J. Ct. R. 2:4-1(a)；njcourts 小额上诉页）· SOL 书面合同 **6 年**（N.J.S.A. 2A:14-1(a)）✅ · 人身伤害 **2 年**（§2A:14-2(a)）✅ · 口头 6 年 ✅ · arb_law **1** ✅（N.J.S.A. 2A:23B-1 起，RUAA 蓝本，2003）
 - **D** AG（Division of Consumer Affairs）⚪ ｜ NJLWD ⚪ ｜ DCR ⚪
 - **E** privacy **1** ✅（NJDPA）· FEPA（LAD）1 ⚪ · noncompete ⚪ · ARL ⚪ · rent_control 城市（旧例）⚪
 - **押金五槽**：期限 **30 天**（租约终止后）🟡（N.J.S.A. 46:8-21.1）；火灾/洪水等 5 个工作日、家暴安全终止 15 个工作日 · 起算 租约终止；不以转发地址为条件 · 明细 利息/收益及扣除逐项列明（无收据要求）· 正常磨损 条文未用 normal wear and tear；仅可扣合同/租约约定费用 · 罚则 租客胜诉→**2×**＋全额诉讼费＋合理律师费（无需恶意）🟡 · 上限 **1.5 个月**租金；此后年增 ≤10% 🟡（46:8-21.2）· 注 自住且 ≤2 个出租单元豁免
 - **F 城市**：Newark — 租金管制：年涨 ≤ CPI 且 **≤4%**，30 天书面通知 ✅ · Office of Tenant Legal Services 免费驱逐代理（≤200% FPL）✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### VA — 核于 2026-12-16（law.lis.virginia.gov / Batch4）
 - **A** law.lis.virginia.gov ｜ 州 AG oag.state.va.us ⚪ ｜ 法院 vacourts.gov
 - **B Code Map** employment → **Title 40.1**（§40.1-28.8 最低工资；§40.1-29 工资支付）｜ housing → **Title 55.1 ch. 12**（VRLTA；押金 **§55.1-1226**）｜ consumer → **Title 59.1 ch. 17**（VCPA 1977 §59.1-196）｜ privacy → **VCDPA 2021**（§59.1-571，2023-01-01 生效）｜ procedure → Gen. Dist. Ct. 小额（§§16.1-122.1–.7）
-- **C** small_claims **$5,000** ✅ · fee ⚪
+- **C** small_claims **$5,000** ✅ · filing fee 分项合计：**$36** civil warrant 书记官费（§16.1-69.48:2）＋$10 法律援助基金费（在项目县市，§17.1-278）＋地方维护/图书馆费合计 ≤$4＋sheriff 送达 **$12/被告**（§17.1-272）→ 通常 **约 $46–$50**＋$12/被告 ✅ · lawyer **原则不可**；公司/合伙/LLC 可由 owner/officer/member/雇员代表；被告可在法官决定前随时移转 General District Court 并聘律师 ✅（§16.1-122.4(A)–(B)）· appeal de novo **有**：判决后 **10 日**内向 Circuit Court 上诉、全案重审；争议额须 >$20；须提供担保并缴 writ tax/费用 ✅（§16.1-106(A)–(B)）· SOL 书面合同 **5 年**（§8.01-246(A)(2)）✅ · 人身伤害 **2 年**（§8.01-243(A)）✅ · 口头 3 年 ✅ · arb_law **1** ✅（Va. Code §§8.01-581.01 起，UAA）
 - **D** AG 消费者 ⚪ ｜ DOLI ⚪ ｜ HRD ⚪
 - **E** privacy **1** ✅（VCDPA）· FEPA（VHRA，§2.2-3900）⚪ · noncompete 低薪禁（2020）⚪ · ARL ⚪ · rent_control 州抢占 ⚪
 - **押金五槽**：期限 **45 天**（租期终止日或腾空日孰晚）🟡（Va. Code §55.1-1226(A)）；损害需第三方承包→可再延 **15 天**（(E)）· 起算 终止/腾空孰晚；不以转发地址为条件 · 明细 书面逐项＋附应付款；保存 2 年扣除记录供查阅（(F)）· 正常磨损 明文扣除 reasonable wear and tear（(A)(ii)）· 罚则 willful 违规→返还＋实际损害＋律师费（**无法定倍数**）🟡（(E)）· 上限 **2 个月**周期性租金 🟡（(A)）· 注 2026 SB349（拟降为 1 个月/30 天）未成法
 - **F 城市**：Virginia Beach — 无市最低工资（Dillon Rule；州率 2026 $12.77）🟡 · 短租年度分区许可（$500、$1M 保险）✅/🟡 · 人权委员会仅咨询不调查 ✅
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### AZ — 核于 2026-12-16（azleg.gov / Batch1）
 - **A** azleg.gov（A.R.S.）｜ 州 AG azag.gov ⚪ ｜ 法院 azcourts.gov ⚪
 - **B Code Map** employment → **Title 23**（ch. 2；发薪日 §23-351；最低工资 §23-363）｜ housing → **Title 33 ch. 10**（RLTA；押金 **§33-1321**）｜ consumer → **§44-1521–1534**（ACFA）｜ privacy → **No**（2026 SB 1815 未过）｜ procedure → Justice Court（§22-503）
-- **C** small_claims **$5,000** ✅（2025 SB 1022）· fee ⚪
+- **C** small_claims **$5,000** ✅（2025 SB 1022；⚑ azcourts 部分自助页仍书 $3,500，以 A.R.S. §22-503 为准 🟡）· filing fee 州基础 **$30**（§22-281）＋县附加费 → 全包例 Maricopa **$58** ✅（azcourts 费用表；Maricopa 官方表）· lawyer **原则不可出庭**（§22-512(B)(7)；双方可书面同意或律师本人 pro se；§22-512(D),(F)）；开庭 ≥10 日前可申请移转 justice court 民事庭保留律师/陪审/上诉权（§22-504(A)）✅ · appeal **无**：小额裁决终局（§22-519）✅ · SOL 书面合同 **6 年**（§12-548(A)(1)）✅ · 人身伤害 **2 年**（§12-542(1)）✅ · 口头 3 年 ✅ · arb_law **1** ✅（§12-3001 起 RUAA 2010；被排除争议仍适用旧 UAA §12-1501 起）
 - **D** AG 消费者 ⚪ ｜ ICA ⚪
 - **E** privacy **无综合法** ✅ · FEPA（ACRA §41-1401）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
 - **押金五槽**：期限 **14 天**（不含周末/法定假日；租期终止＋交还＋租客要求后）✅（A.R.S. §33-1321(D)）· 起算 三要件：终止＋交还＋demand · 明细 逐项扣除清单＋应付款，一等邮件寄最后已知地址 · 正常磨损 条文未用 normal wear and tear；仅欠租/租约或本章费用/违反 §33-1341 损害（(B)）· 罚则 未遵守 (D)→应得财产＋**不当扣留额 2×** ✅（(E)）· 上限 **1.5 个月**租金 ✅（(A)）；收到清单 60 天不异议→视为认可（(D)）
 - **F 城市**：Phoenix — 出租房制冷：空调 ≤82°F / 蒸发冷 ≤86°F（§39-5(B)）✅ · Fair Housing 含收入来源（§18-11，2023）🟡 · 无市最低工资 🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### TN — 核于 2026-12-16（wapp.capitol.tn.gov / Batch4）
 - **A** wapp.capitol.tn.gov ｜ 州 AG tn.gov/attorneygeneral ⚪ ｜ 法院 tncourts.gov
 - **B Code Map** employment → **Title 50 ch. 2 pt.1**（Wage Regulation Act）｜ housing → **§66-28-101**（URLTA）；押金 **§66-28-301** ｜ consumer → **§47-18-101**（TCPA 1977）｜ privacy → **TIPA 2023**（§47-18-3301 起，2025-07-01 生效）｜ procedure → General Sessions Court（§16-15-501）
-- **C** small_claims **$25,000** ✅（民事上限，TCA §16-15-501）· fee ⚪
+- **C** small_claims **$25,000** ✅（民事上限，TCA §16-15-501）· filing fee 各县自定、无全州统一额：Davidson **$145.75**（clerk $50＋sheriff $52＋诉讼税 $43.75；2026-07-12 起，增列被告 +$52）；Franklin **$240.50**（2026-01-01 起）✅（两县书记官 2026 表）——须向受理县书记官确认 · lawyer 可 ✅（T.C.A. §16-15-901(a)–(b)）· appeal de novo **有**：判决后 **10 日**内向县 Circuit Court 上诉、全案重审（含损害赔偿）✅（§27-5-108(a)(1),(c)；§16-15-729）· SOL 书面合同 **6 年**（§28-3-109(a)(3)）✅ · 人身伤害 **1 年**（§28-3-104(a)(1)(A)；同行为有刑事指控时 2 年）✅ · 口头 6 年 ✅ · arb_law **1** ✅（§29-5-301 起，UAA，2023 修订）
 - **D** AG 消费者 ⚪ ｜ TDLWD ⚪ ｜ THRC ⚪
 - **E** privacy **1** ✅（TIPA）· FEPA（THRA §4-21-101）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
 - **押金五槽**：期限 **无法定退还天数**（§66-28-301 无「X 日退还」）；退款项→发通知，**60 天**无回应可保留；腾空后 **30 天**或新租客入住后 **7 天**（孰早）内须发现额外损害 🟡（66-28-301(b)(f)(g)）· 起算 占有终止；检查在腾空日或后 4 日内 · 明细 共同检查综合清单（签字＝准确性决定性证据）· 正常磨损 条文未用该词；可追合同损害＋额外物理损害 · 罚则 **无法定倍数**；未独立账户且未给清单→无权扣留（(c)）· 上限 无上限 · 注 URLTA 仅覆盖 2010 人口 >75,000 的县（§66-28-102(a)）
 - **F 城市**：Nashville — 出租房业主登记（Metro Codes，$10；未登记 $50/周/单元）✅ · Metro Human Relations Commission 收住房歧视投诉 🟡 · 无市最低工资/带薪假（州抢占）🟡
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ---
 
 ## 其余 36 法域（标准版 · 2026-12-16）
 
-> 同上 15 张的同一模板：A 入口 · B Code Map（employment/housing/consumer/procedure/privacy 取自 `code-maps/code-map-51.md` v1.1；新增 public 公开记录法）· C 程序底座（2026-12-16 二轮补核：filing fee / lawyer / appeal de novo 逐州写入并带 ✅/🟡/⚪；小额上限有变化者已 CORR）· D 机构 · E 开关（mini_WARN / rent_control / ARL 等阴性项二轮补核）· **押金五槽**（每卡一行：期限·起算·明细·正常磨损·罚则·上限）· F 城市叠加（36 法域最大城市已建，`protocols/city-overlays-2026-12-16.md`）· G 联邦地板 · H 核验元。二轮研究笔记：`_state_cards_batch2/（batchA–F，工作区，不在仓库内）`。
+> 同上 15 张的同一模板：A 入口 · B Code Map（employment/housing/consumer/procedure/privacy 取自 `code-maps/code-map-51.md` v1.2；新增 public 公开记录法）· C 程序底座（2026-12-16 二轮补核：filing fee / lawyer / appeal de novo 逐州写入并带 ✅/🟡/⚪；小额上限有变化者已 CORR）· D 机构 · E 开关（mini_WARN / rent_control / ARL 等阴性项二轮补核）· **押金五槽**（每卡一行：期限·起算·明细·正常磨损·罚则·上限）· F 城市叠加（36 法域最大城市已建，`protocols/city-overlays-2026-12-16.md`）· G 联邦地板 · H 核验元。二轮研究笔记：`_state_cards_batch2/（batchA–F，工作区，不在仓库内）`。
 
 ### AL — 核于 2026-12-16（alaleg.gov §35-9A-201 原文 ＋ alacourt.gov 小额指南 ＋ batchA）
 - **A** alaleg.gov（ALISON / Code of Alabama）｜ 州 AG alabamaag.gov ✅ ｜ 法院 alacourt.gov（AOC；司法系统页 judicial.alabama.gov）🟡
@@ -207,7 +207,7 @@
 - **F 城市**：Huntsville — 短租须经 Zoning Administration 批准并领市 business license（"under six months, 179 days or less"；分区按 motels）✅（huntsvilleal.gov/?p=57849）· 无地方租赁叠加：Ala. Code §35-9A-121 州优先 ✅ · 租金管制被 §11-80-8.1 禁止 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### AK — 核于 2026-12-16（Justia 2025 §34.03.070 全文 ＋ courts.alaska.gov ＋ muni.org ＋ batchA；akleg.gov 未渲染）
 - **A** akleg.gov ｜ 州 AG law.alaska.gov（Dept. of Law）🟡 ｜ 法院 courts.alaska.gov 🟡
@@ -219,7 +219,7 @@
 - **F 城市**：Anchorage — 短租须登记：所有 STR 须于 **2026-07-30** 前登记（AMC ch. 10.90；门户 2026-05-01 开放）✅（muni.org）· 紧急搬迁援助 AO 2025-93(S)：房东须于 vacate 令后 **7 天**内付 **2× 月租**＋退押金 ✅/🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### AR — 核于 2026-12-16（Justia 2025 §§18-16-303–306、§4-86-112 ＋ arkansascourts.org / AOC ＋ batchA）
 - **A** arkleg.state.ar.us ｜ 州 AG arkansasag.gov 🟡 ｜ 法院 arcourts.gov 🟡
@@ -231,7 +231,7 @@
 - **F 城市**：Little Rock — 短租 STR-1/STR-2（ch. 36 art. XIV，Ord. 22,274，6-20-23）：STR-1 须 special use permit、年检费 $100/卧室最高 $500；STR-2 限 PZD、年检费 $500 ✅（Municode）· 市不得限租金/申请费/押金（§14-16-601，Act 459 of 2025）🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### CO — 核于 2026-12-16（HB25-1249 enrolled ＋ §38-12-103 等 public.law ＋ coloradojudicial.gov ＋ denvergov.org ＋ batchA）
 - **A** leg.colorado.gov ｜ 州 AG coag.gov ✅ ｜ 法院 courts.colorado.gov 🟡
@@ -243,7 +243,7 @@
 - **F 城市**：Denver — 最低工资 **$19.29/h**（2026-01-01；tipped $16.27）✅（denvergov.org）· 带薪病假 1h/30h 至 48h/年（与州法同口径）✅ · 不得控租（C.R.S. §38-12-301）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### CT — 核于 2026-12-16（cga.ct.gov 2025 ch.831 快照 ＋ jud.ct.gov ✅ ＋ portal.ct.gov ＋ batchA）
 - **A** cga.ct.gov ｜ 州 AG portal.ct.gov/AG 🟡（本轮 fetch 失败）｜ 法院 jud.ct.gov ✅
@@ -255,7 +255,7 @@
 - **F 城市**：Bridgeport — 公平租金委员会（ch. 2.94；可压「苛刻不合理」租金、命令降租或缴 escrow）✅（portal.ct.gov DOH 条例文本；bridgeportct.gov）· 无市最低工资/带薪假/STR 条例 ⚪ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### DE — 核于 2026-12-16（delcode.delaware.gov §5514 原文 ＋ courts.delaware.gov ＋ wilmingtonde.gov ＋ batchA）
 - **A** delcode.delaware.gov ｜ 州 AG attorneygeneral.delaware.gov 🟡 ｜ 法院 courts.delaware.gov 🟡（本轮 fetch 被拒）
@@ -267,7 +267,7 @@
 - **F 城市**：Wilmington — 出租房须登记、领证、受检（ch. 34-45；年领 Residential Property Rental License；2/5 年一检；非 New Castle County 业主须聘市持牌 property manager）✅（wilmingtonde.gov）· 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### HI — 核于 2026-12-16（capitol.hawaii.gov / courts.ehawaii.gov / labor.hawaii.gov / Batch B）
 - **A** capitol.hawaii.gov ｜ 州 AG ag.hawaii.gov ｜ 法院 courts.ehawaii.gov（courts.state.hi.us）
@@ -279,7 +279,7 @@
 - **F 城市**：Honolulu — 短租须向 DPP 注册（仅度假区/指定公寓区；须载注册号及 TMK；NUC 每年续期）✅ · 售房须披露短租资格（Ord. 22-6）✅ · 无市租金管制／最低工资条例 🟡/⚪ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### ID — 核于 2026-12-16（legislature.idaho.gov / isc.idaho.gov / courtselfhelp.idaho.gov / Batch B）
 - **A** legislature.idaho.gov ｜ 州 AG ag.idaho.gov ｜ 法院 isc.idaho.gov（自助 courtselfhelp.idaho.gov）
@@ -291,7 +291,7 @@
 - **F 城市**：Boise — 收入来源歧视禁令（业主自管 ≤2 套等除外；不适用于要求参与住房券等可选联邦计划的收入来源）✅ · 申请费须透明、合理并给收据（Boise City Code ch. 16）✅ · 拆建不续租须全额退押金（Ord. 35-23）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### IN — 核于 2026-12-16（in.gov / courts.in.gov / iga.in.gov / Batch B）
 - **A** iga.in.gov ｜ 州 AG in.gov/attorneygeneral ｜ 法院 courts.in.gov（自助 in.gov/courts/selfservice）
@@ -300,10 +300,10 @@
 - **D** AG Consumer Protection Division ✅ ｜ Indiana Dept of Labor ⚪ ｜ ICRC（in.gov/icrc；IC 22-9-1、IC 22-9.5）✅ ｜ IURC/保险 ⚪ ｜ 法院自助 in.gov/courts/selfservice ✅
 - **E** rent_control 无（**州抢占**：IC 32-31-1-20(b)–(c)：不得管制私人住宅租金，亦禁管制筛查、押金、申请、条款、披露、房东费用，违者 void；例外：政府资助减租物业）✅ · ARL **0**（无一般自动续约／持续服务法；2011 SB 300 未通过；现行 IC 24-5-27 实为在押犯通话服务）✅/🟡 · wage_floor $7.25/h（同联邦；IC 22-2-2-4）🟡 · FEPA **1**（IC 22-9-1；ICRC）✅ · mini_WARN **无**（仅联邦 WARN，州 DWD 代收通知；⚪ 无官方明文）🟡 · noncompete 原则可执行（合理）🟡；医师 void（IC 25-22.5-5.5-2.3，2025-07-01 起）🟡 · privacy **1** ✅（INCDPA，IC 24-15，2026-01-01 生效）
 - **押金五槽**：期限 终止＋交付占有后 **≤45 天**送达明细通知；占有终止后 **≤45 天**邮寄损害明细＋差额支票 ✅（§-12(a)、-14）· 起算 须租户**书面给邮寄地址** ✅ · 明细 欠租、损害、欠缴公用事业费；列每项估计修复费 ✅ · 正常磨损 仅可扣非 ordinary wear and tear 的实际损害 ✅（§-13）· 罚则 **无倍数**：全押金＋律师费（§12(b)）；未给损害通知＝视为无损害（§15）；扣留部分＋律师费及费用（§16）✅ · 上限 **未规定** ✅
-- **F 城市**：Indianapolis/Marion County — 出租物业须向市登记（excluded cities 豁免）✅ · 租户权利告知书 10 天内交付，未提供每单元 $500 罚 🟡；报复 60 天内推定，罚 $2,500 首犯／$7,500 再犯（Rev. Code ch. 582）✅ · 短租年度许可，首次一次性 $150、续期免费（ch. 852，2025-01-01 生效）✅ · 无市租金管制（IC 32-31-1-20 抢占）✅ · 详 protocols/city-overlays-2026-12-16.md
+- **F 城市**：Indianapolis（Indianapolis/Marion County） — 出租物业须向市登记（excluded cities 豁免）✅ · 租户权利告知书 10 天内交付，未提供每单元 $500 罚 🟡；报复 60 天内推定，罚 $2,500 首犯／$7,500 再犯（Rev. Code ch. 582）✅ · 短租年度许可，首次一次性 $150、续期免费（ch. 852，2025-01-01 生效）✅ · 无市租金管制（IC 32-31-1-20 抢占）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### IA — 核于 2026-12-16（legis.iowa.gov / iowacourts.gov / workforce.iowa.gov / Batch B）
 - **A** legis.iowa.gov ｜ 州 AG iowaattorneygeneral.gov ｜ 法院 iowacourts.gov
@@ -315,7 +315,7 @@
 - **F 城市**：Des Moines — 出租须持市租赁许可并按单元申请（入住前 ≥60 天，检查合格方发；许可 3.5／2.5／1.5 年或 9 个月，§60-30–60-35）✅ · 违规 30 天内纠正，逾期暂停许可并移送住房上诉委员会（§60-33）✅ · 无市租金管制（§364.3(9)），市亦不得要求接受住房券（§364.3(16)）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### KS — 核于 2026-12-16（ksrevisor.org / kscourts.gov / kslegislature.gov / Batch B）
 - **A** ksrevisor.org（ksrevisor.gov）｜ 州 AG ag.ks.gov ｜ 法院 kscourts.gov（自助 self-help.kscourts.gov）
@@ -327,7 +327,7 @@
 - **F 城市**：Wichita — 短租须持市许可（每单元；展示许可、广告载许可号、$250,000 责任险、30 分钟内响应；许可 1 年到期；City Code ch. 3.40）✅ · 短租住客违规为轻罪，罚金 ≤$500 及/或 ≤6 个月监禁（§3.40.055）✅ · 无市租金管制（K.S.A. 12-16,120 抢占）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### KY — 核于 2026-12-16（kycourts.gov / corpuslaw.us KRS 镜像 / louisvilleky.gov / Batch B）
 - **A** legislature.ky.gov ｜ 州 AG ag.ky.gov ｜ 法院 kycourts.gov（自助 Self-Help Portal）
@@ -336,10 +336,10 @@
 - **D** AG Consumer Protection Division（ag.ky.gov）✅ ｜ Kentucky Labor Cabinet ⚪ ｜ KCHR（kchr.ky.gov；KRS ch. 344）✅ ｜ 保险/公用事业 ⚪ ｜ 法院自助 kycourts.gov ✅
 - **E** rent_control 无州级上限；未见授权地方控租之州法，Louisville Metro 无控租条例 🟡；无明示排除条文 ⚪（原引 KRS 65.875 本轮未复核）· ARL **1**（KRS 365.400–365.408；2023 Ky. Acts ch. 81 / SB 30，2024-01-01 生效；§365.402 披露＋肯定同意＋便捷取消；§365.404 豁免公用事业、保险、银行等）✅ · wage_floor $7.25/h ✅；Louisville Metro 最低工资条例 2016 年被州最高法院否定（2016-SC-000371-TG）✅ · FEPA **1**（KRS ch. 344；KCHR）✅ · mini_WARN **0** 🟡（未找到州级闭厂/裁员预告法，仅联邦 WARN；⚪ 无官方明文）· noncompete 合理即有效（无一般制定法；KRS 216.724 仅医护派遣临时工）🟡 · privacy **1** ✅（KCDPA，KRS 367.3611，2026-01-01 生效）
 - **押金五槽**：期限 **无固定返还日**：§383.580(6) 欠末月租未要求→**30 天**后可抵债；(7) 有应退款→通知寄最后地址，**60 天**无回应→可取走保留 ✅（⚠ 二手"30 天"说不符条文）· 起算 占有终止 ✅（(3)）· 明细 入住前 (2)＋终止时 (3) 两份签署损害清单 ✅ · 正常磨损 **无定义** ⚪；扣款限于列明损害 ✅ · 罚则 **无倍数**；未存专户**且**未给两份清单才丧失扣留权（(4)）；仅可就异议项诉地区法院（(5)）✅ · 上限 **无上限** ✅
-- **F 城市**：Louisville/Jefferson County — 短租须年度注册，非主要居所（住宅/办公-住宅区）及 Old Louisville、Limerick 须 CUP（距另一 CUP 短租 ≥600 英尺；最长住 29 天）✅ · 出租登记 ch. 119：按区划 $25–$250，未登记每单元每日罚至 $100 ✅ · 公平住房含收入来源（不含联邦住房援助）、无家可归、定罪/逮捕史（LMHRC）✅ · 无 Metro 最低工资／租金管制（2016 年州最高法院否定市最低工资条例）✅ · 详 protocols/city-overlays-2026-12-16.md
+- **F 城市**：Louisville（Louisville/Jefferson County） — 短租须年度注册，非主要居所（住宅/办公-住宅区）及 Old Louisville、Limerick 须 CUP（距另一 CUP 短租 ≥600 英尺；最长住 29 天）✅ · 出租登记 ch. 119：按区划 $25–$250，未登记每单元每日罚至 $100 ✅ · 公平住房含收入来源（不含联邦住房援助）、无家可归、定罪/逮捕史（LMHRC）✅ · 无 Metro 最低工资／租金管制（2016 年州最高法院否定市最低工资条例）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### LA — 核于 2026-12-16（legis.la.gov / ag.louisiana.gov / laworks.net / humanrights.la.gov / DOL 最低工资表 ＋ Batch C）
 - **A** legis.la.gov ｜ 州 AG ag.louisiana.gov ｜ 法院 louisianacourts.org（lasc.org）
@@ -351,7 +351,7 @@
 - **F 城市**：New Orleans — 短租须非商业 STR 许可（自然人、全城至多 1 个、入住期间须住同地块卧室、至多 3 房/6 客）✅（CZO §21.8.C.18）· 全市出租须取 Healthy Homes 合规证书（每 2 年续）✅（nola.gov）· 无市租金管制令 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### ME — 核于 2026-12-16（courts.maine.gov / legislature.maine.gov / maine.gov/ag / maine.gov/labor / maine.gov/mhrc / DOL 最低工资表 ＋ Batch C）
 - **A** legislature.maine.gov ｜ 州 AG maine.gov/ag ｜ 法院 courts.maine.gov
@@ -363,7 +363,7 @@
 - **F 城市**：Portland — 最低工资 **$16.75/h**（服务雇员 $8.38/h，2026-01-01）✅（City Code ch. 33）· 租金管制 2021-01-01 生效，2026 允许涨 **2.2%** 🟡 · 非自住 STR 2026 上限 **293 套** 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MD — 核于 2026-12-16（mgaleg.maryland.gov / marylandattorneygeneral.gov / mdcourts.gov / labor.maryland.gov / mccr.maryland.gov / DOL 最低工资表 ＋ Batch C）
 - **A** mgaleg.maryland.gov ｜ 州 AG marylandattorneygeneral.gov（oag.maryland.gov）｜ 法院 mdcourts.gov
@@ -375,7 +375,7 @@
 - **F 城市**：Baltimore — 短租须住房专员许可（仅限永久居所、停发新 unhosted 许可；**$200** 初发及续期、2 年有效）✅（City Code Art. 15 §48-6/48-7）· 出租单元须 Art. 13 租赁许可、非自住另须登记 🟡 · 无市租金管制令 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MA — 核于 2026-12-16（malegislature.gov / mass.gov/ago / mass.gov/courts / mass.gov/mcad / DOL 最低工资表 ＋ Batch C）
 - **A** malegislature.gov ｜ 州 AG mass.gov/ago ｜ 法院 mass.gov/courts
@@ -387,7 +387,7 @@
 - **F 城市**：Boston — 短租仅限自住主要居所（住满 ≥9 个月）：Limited Share **$25/年**、Home Share／Owner-Adjacent **$200/年**（<28 日）✅（BCC ch. 9-14）· HSNA §10-11：解除/不续租通知须同时送市住房稳定办公室，不续租须提前 ≥30 日 ✅ · 无租金管制（c. 40P）🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MN — 核于 2026-12-16（revisor.mn.gov / mncourts.gov / ag.state.mn.us / dli.mn.gov / mn.gov/deed / DOL 最低工资表 ＋ Batch C）
 - **A** revisor.mn.gov ｜ 州 AG ag.state.mn.us ｜ 法院 mncourts.gov
@@ -399,7 +399,7 @@
 - **F 城市**：Minneapolis — 最低工资 **$16.37/h**（2026-01-01；2027-01-01 起 $17.02）✅ · 带薪病假及安全假 ≥1h/30h 工时，年上限可设 48h、总 80h ✅ · 无生效租金稳定条例 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MS — 核于 2026-12-16（ago.ms.gov / courts.ms.gov / mdes.ms.gov / mspb.ms.gov / billstatus.ls.state.ms.us / DOL 最低工资表 ＋ Batch C）
 - **A** legislature.ms.gov ｜ 州 AG ago.ms.gov（ago.state.ms.us）｜ 法院 courts.ms.gov
@@ -411,7 +411,7 @@
 - **F 城市**：Jackson — 全市出租住房须登记并取合规证书（ch. 26 art. XII §§26-521–526；证书 1 年、届满前 ≥30 日续期；须本地代理人）✅（Municode 检索快照）· STR 无独立许可、并入出租登记 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MO — 核于 2026-12-16（revisor.mo.gov · labor.mo.gov · ago.mo.gov · courts.mo.gov）
 - **A** revisor.mo.gov ｜ 州 AG ago.mo.gov ｜ 法院 courts.mo.gov
@@ -423,7 +423,7 @@
 - **F 城市**：Kansas City — 租金管制／收入来源拒租禁令／押金上限／筛查限制均被州 §441.043 抢占 ✅；无市最低工资（§290.528 抢占；州 $15.00/h）✅；驱逐案 Right to Counsel（2022-06-01 起，Ord. 211067）✅；短租须年度登记（§56-803(6)；7.5% 税）✅ · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### MT — 核于 2026-12-16（legmt.gov/MCA · dojmt.gov · dli.mt.gov · courts.mt.gov）
 - **A** legmt.gov（MCA：mca.legmt.gov）｜ 州 AG dojmt.gov ｜ 法院 courts.mt.gov
@@ -435,7 +435,7 @@
 - **F 城市**：Billings — 短租须市县规划 STR permit（**$300**）＋市营业执照（**$55**），均年度续期；须 24 小时本地联系人 ✅；地方房东-租客监管被 §7-1-111(13) 抢占；租金管制被 SB 105 (2023) 抢占 🟡 · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NE — 核于 2026-12-16（nebraskalegislature.gov · ago.nebraska.gov · dol.nebraska.gov · nebraskajudicial.gov）
 - **A** nebraskalegislature.gov ｜ 州 AG ago.nebraska.gov ｜ 法院 nebraskajudicial.gov（supremecourt.nebraska.gov 重定向）
@@ -447,7 +447,7 @@
 - **F 城市**：Omaha — 出租住宅须登记（§§48-201–209，Ord. 41767）；年度/十年检查，每单元 **$125**；提前 ≥14 日通知 ✅；租金管制被 §13-331 (2025) 抢占 ✅；其他市条例 ⚪ · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NV — 核于 2026-12-16（leg.state.nv.us · ag.nv.gov · nvcourts.gov · detr.nv.gov）
 - **A** leg.state.nv.us ｜ 州 AG ag.nv.gov ｜ 法院 nvcourts.gov
@@ -459,7 +459,7 @@
 - **F 城市**：Las Vegas — 短租限业主主要住所 1–2 间房、<31 日、距另一 STR ≥660 英尺，须市营业执照＋$500,000 责任险（LVMC ch. 6.75）✅；apartment house（≥4 单元）须营业执照＋房东培训，4–10 单元年费 $75（ch. 6.09）✅；无租金管制条例 🟡 · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NH — 核于 2026-12-16（gc.nh.gov · doj.nh.gov · dol.nh.gov · courts.nh.gov · humanrights.nh.gov）
 - **A** gc.nh.gov ｜ 州 AG doj.nh.gov ｜ 法院 courts.nh.gov
@@ -471,7 +471,7 @@
 - **F 城市**：Manchester — 未核实到任何市叠加条例（最低工资/带薪假/租金管制/收入来源/短租等均无）⚪；出租关系依州法（RSA ch. 540、540-A）· 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### NM — 核于 2026-12-16（nmdoj.gov · dws.nm.gov · nmcourts.gov · nmlegis.gov 经 code map）
 - **A** nmlegis.gov ｜ 州 AG nmdoj.gov ｜ 法院 nmcourts.gov
@@ -483,7 +483,7 @@
 - **F 城市**：Albuquerque — 市最低工资 $11.85/h（2026-01-01；州 $12.00 优先），2027-01-01 $13.00；O-26-33 拟三年升至 $15 🟡；可居住性执法 O-26-24（72 小时消除；12 个月内第 3 次违规起 $500；$500/日；>7 日付临时安置）✅；带薪病假（50+ 员工，40h/年）✅ · 详 `protocols/city-overlays-2026-12-16.md`
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### ND — 核于 2026-12-16（ndlegis.gov cencode §47-16-07.1 / ch. 51-37 / ch. 27-08.1 原文 · ndcourts.gov 检索快照 · attorneygeneral.nd.gov · nd.gov/labor）
 - **A** ndlegis.gov ｜ 州 AG attorneygeneral.nd.gov ｜ 法院 ndcourts.gov
@@ -495,7 +495,7 @@
 - **F 城市**：Fargo — 州抢占不得限租（§47-16-02.1 ✅）· 市住宿税：Art. 3-14（Ord. 5465, 2025）对同一人 <30 连续晚住宿总收入征 **3%**，另加 Art. 3-13 现行 3%（合计 6% 🟡）✅（Municode §§3-1401–3-1403）· 无专门 STR 许可；B&B 须 conditional use permit 🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### OK — 核于 2026-12-16（oklahoma.gov OREC 房东租客法 2025-12 版 §115 · oscn.net 检索快照 · oklahoma.gov/oag · oklahoma.gov/labor · oid.ok.gov）
 - **A** oklegislature.gov ｜ 州 AG oag.ok.gov（oklahoma.gov/oag）｜ 法院 oscn.net（Oklahoma State Courts Network）
@@ -507,7 +507,7 @@
 - **F 城市**：Oklahoma City — 短租须年度 **Home Sharing license**（2025-02-15 新规 Ord. 27742：同时 ≤**16** 人、每月 ≤**10** 晚，否则须 Board of Adjustment special exception；年费 $110.40／$120.00）✅（okc.gov；City Code §13-510；§13-516 🟡）· 无市最低工资/带薪假（40 O.S. §160 州抢占）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### OR — 核于 2026-12-16（oregon.public.law / oregonlaws ORS 90.300 · ORS 46.405–46.570 原文 · oregon.gov/boli · doj.state.or.us · courts.oregon.gov）
 - **A** oregonlegislature.gov ｜ 州 AG doj.state.or.us ｜ 法院 courts.oregon.gov
@@ -516,10 +516,10 @@
 - **D** AG consumer（DOJ Consumer Protection；doj.state.or.us）✅ ｜ labor BOLI（oregon.gov/boli）✅ ｜ civil rights BOLI 民权部（ORS ch. 659A）🟡 ｜ regulator 保险／金融 DFR（insurance.oregon.gov）✅ ｜ self-help courts.oregon.gov ✅
 - **E** rent_control **全州上限 1＋州抢占地方** ✅（ORS 90.323/.90.324：首年不得涨；其后 ≥90 日书面通知、任意 12 个月不超一次；年涨幅 ≤ min(10%, 7%+CPI)＝DAS 定 2026 上限 **9.5%**、2027 上限 **10%**；>30 位设施仅 6%；本轮复核：上限＝法定天花板与公式之较小者（年度百分比本轮未重算），豁免首次使用许可不足 15 年之单元及特定政府管制/认证可负担住房，超限或首年涨租者赔 **3 个月租金＋实际损害**（§90.323(6)）；地方：ORS 91.225(1)–(7) "a city or county shall not enact any ordinance or resolution which controls the rent"（窄例外：补贴住房协议、公寓转换通知期、灾后临时管制），Owen v. City of Portland, 368 Or 661 (2021) 认定不优先 Portland 搬迁补助）· ARL **1**（CORR：原标 ⚪“无独立成文法”有误）✅（ORS 646A.295，2011 c.509 §3：履行前在同意请求处醒目且邻近展示条款；未获明示同意不得扣卡；须给可保留确认书；须提供省费、及时、易用取消机制；重大变更须醒目通知＋取消信息；未经同意寄出商品为无条件赠与；豁免公用事业/保险/银行/服务合同/消费金融/直播卫星等；定义 ORS 646A.293）· wage_floor **$16.80 Portland metro / $15.55 标准 / $14.55 非城市**（2026-07-01 起）✅（BOLI）· FEPA **1**（ORS ch. 659A；BOLI）🟡 · mini_WARN **0** 🟡（无州级雇员预告法；ORS 285A.516 ✅ 仅指定 HECC 为联邦 WARN 通知之州接收机构，州 HECC 页将 60 日通知述为联邦要求）· noncompete **void 除严格例外** ✅（ORS 653.295：须提前 ≥2 周书面告知、受保护利益、解雇后 30 天内交付签署文本、薪资超门槛——2026 年 **$119,541**；期限 ≤12 个月）· privacy **1** ✅（OCPA，ORS 646A.570）
 - **押金五槽**：期限 **31 日**（非 30 日）✅（ORS 90.300(12)–(13)，2023 c.296 §4）· 起算 租赁终止且交还占有；入住后书面附约可电子退还 ✅ · 明细 书面结算须具体载明请求依据，押金与预付租金**分开**结算，可电邮（符合 ORS 90.155(1)(d)）✅（(12),(14)）· 正常磨损 "not including ordinary wear and tear"；人工按合理时薪（含房东本人）；地毯清洗仅限入住前机洗/更换且租约书面约定 ✅（(7)）· 罚则 未依(13)返还或恶意扣留 → **2×** ✅（(16)；法院无裁量减额，Beckett v. Olson）· 上限 **未规定**；首年不得新设/提高，满一年后新增/提高分 ≥3 个月付 ✅（(1)–(8)）
-- **F 城市**：Portland（OR）— 无因/合资格理由终止须 ≥**90 日**书面通知＋搬迁补助（单间/SRO $2,900；一居 $3,300；两居 $4,200；三居+ $4,500，终止日前 ≥45 日付）✅（PCC 30.01.085，Ord. 191973，2025-01-01 生效）· 押金叠加 PCC 30.01.087（状况报告、人工费 >$200 须举证等）✅ · 详 protocols/city-overlays-2026-12-16.md
+- **F 城市**：Portland（OR） — 无因/合资格理由终止须 ≥**90 日**书面通知＋搬迁补助（单间/SRO $2,900；一居 $3,300；两居 $4,200；三居+ $4,500，终止日前 ≥45 日付）✅（PCC 30.01.085，Ord. 191973，2025-01-01 生效）· 押金叠加 PCC 30.01.087（状况报告、人工费 >$200 须举证等）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### RI — 核于 2026-12-16（webserver.rilegislature.gov §34-18-19 原文 · courts.ri.gov 小额规则/费用页 · riag.ri.gov · dlt.ri.gov · richr.ri.gov）
 - **A** rilegislature.gov ｜ 州 AG riag.ri.gov ｜ 法院 courts.ri.gov
@@ -531,7 +531,7 @@
 - **F 城市**：Providence — 整套住宅短租须年度 Temporary Use Permit（市页 $50，须州 STR 登记号）；R-1/R-1A/R-3/R-4 区须业主自住 ✅（providenceri.gov）· 禁止算法定价/价格协调（Code ch. 13 Art. X §§13-69–70；2025-05-01 一审全票通过）🟡 · 租金稳定条例 2026-04-16 通过、次日否决，未生效 ✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### SC — 核于 2026-12-16（scstatehouse.gov t27c040 §27-40-410 / t18c007 原文 · Act 155 of 2026 · scag.gov · consumer.sc.gov · llr.sc.gov · schac.sc.gov）
 - **A** scstatehouse.gov ｜ 州 AG scag.gov ｜ 法院 sccourts.org
@@ -543,7 +543,7 @@
 - **F 城市**：Charleston — 短租须年度市 STR 许可＋营业执照；须为主住所（4% 税率课税）、符合 Category I/II/III 之一、另加 ≥1 个路外车位；最多 **4 名成人**过夜；Livability Court 三次有罪 → 吊销，24 个月内不得重设 ✅（charleston-sc.gov STR FAQ）· 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### SD — 核于 2026-12-16（sdlegislature.gov §43-32-24 / §43-32-6.1 / SL 2026 ch. 179 / §6-1-13 原文 · ujs.sd.gov 小额指南 PDF · atg.sd.gov · dlr.sd.gov）
 - **A** sdlegislature.gov ｜ 州 AG atg.sd.gov ｜ 法院 ujs.sd.gov
@@ -555,7 +555,7 @@
 - **F 城市**：Sioux Falls — 自 2024-01-01 起所有长/短租住宅须取市 residential rental permit（每街道地址一证，$50，一次性 2 小时培训）；短租另须州销售税执照＋州卫生署住宿执照 ✅（siouxfalls.gov）· 短租运营：每卧室 ≤3 人、须州登记 vacation home、每客卧 1 车位 🟡（Code §159.303）· 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### UT — 核于 2026-12-16（le.utah.gov 原文＋utcourts.gov＋attorneygeneral.utah.gov＋dol.gov 合并工资表）
 - **A** le.utah.gov ｜ 州 AG attorneygeneral.utah.gov ｜ 法院 utcourts.gov
@@ -567,7 +567,7 @@
 - **F 城市**：Salt Lake City — 所有住宅出租须持营业执照；自愿 Landlord/Tenant 计划基础费 **$193**＋每单元 **$342**，参加者每单元 **$35** ✅（slc.gov FAQ）· STR 须持牌、限指定分区、最少连住 **2 晚**、每年 **≤200 晚**（2026-07-01 生效）✅／🟡 · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### VT — 核于 2026-12-16（legislature.vermont.gov 原文＋vermontjudiciary.org PDF＋labor.vermont.gov＋dol.gov；AG/法院主站直连被 WAF 拦，经检索索引读官方页）
 - **A** legislature.vermont.gov ｜ 州 AG ago.vermont.gov 🟡 ｜ 法院 vermontjudiciary.org 🟡
@@ -579,7 +579,7 @@
 - **F 城市**：Burlington — 涨租须提前 **90 天**书面通知（不设涨幅上限）🟡（BCO §18-29a(c)；vtlawhelp ✅）· 无书面租约无因终止：居住 <2 年 **90 天**／≥2 年 **120 天** 🟡 · 正当理由驱逐宪章修正未获州议会批准（H.462 无成法）✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### WV — 核于 2026-12-16（code.wvlegislature.gov 原文＋courtswv.gov＋ago.wv.gov＋dol.gov 合并工资表）
 - **A** wvlegislature.gov ｜ 州 AG ago.wv.gov ｜ 法院 courtswv.gov
@@ -591,7 +591,7 @@
 - **F 城市**：Charleston — 每住宅出租单元须向 City Collector 登记并持 residential rental license（**免费**）✅（charlestonwv.gov FAQ）· 无证出租罚款 **≥$500／单元**、每存续一月为独立违规 ✅（Municode §18-1184、§18-1185）· 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### WI — 核于 2026-12-16（docs.legis.wisconsin.gov 原文＋wicourts.gov＋doj.state.wi.us＋dol.gov 合并工资表）
 - **A** docs.legis.wisconsin.gov ｜ 州 AG doj.state.wi.us ｜ 法院 wicourts.gov
@@ -603,7 +603,7 @@
 - **F 城市**：Milwaukee — 最低供暖 **67°F**（室外 ≥−10°F 时离地 3 英尺；公共住房／Section 8 为 68°F）✅（city.milwaukee.gov/noheat）· 押金／检查等地方附加规定被 §66.0104(2) 先占 ✅ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### WY — 核于 2026-12-16（wyoleg.gov 原文＋ag.wyo.gov＋courts.state.wy.us＋dws.wyo.gov＋dol.gov 合并工资表）
 - **A** wyoleg.gov ｜ 州 AG ag.wyo.gov ｜ 法院 courts.state.wy.us
@@ -615,7 +615,7 @@
 - **F 城市**：Cheyenne — B&B 须向市书记官持牌、展示于客用登记区，费用 **$65** ✅（cheyennecity.org 收费表；🟡 §5.28.030）· STR 专用许可：来源冲突、官方未确认 ⚪ · 详 protocols/city-overlays-2026-12-16.md
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）
 
 ### DC — 核于 2026-12-16（dc.gov/foia＋oag.dc.gov＋dccourts.gov＋ohr.dc.gov＋dol.gov 合并工资表）
 - **A** code.dccouncil.gov ｜ OAG oag.dc.gov ｜ 法院 dccourts.gov
@@ -627,4 +627,4 @@
 - **F 城市**：DC — 市法＝DC Code；城市叠加见本卡 B/C/E
 
 - **G 联邦地板**：FLSA · FCRA · FDCPA · WARN · FAA · NSA（统一；州法不得低于联邦，平台/仲裁类联邦优先）
-- **H 核验元**：checked 2026-12-16 · 各格自带 ✅/🟡/⚪ · stale_after 6 个月（复核 2027-06-16）
+- **H 核验元**：checked 2026-12-16 · 等级以各格标出的 ✅/🟡/⚪ 为准（未标者按 ⚪ 用）· stale_after 6 个月（复核 2027-06-16）

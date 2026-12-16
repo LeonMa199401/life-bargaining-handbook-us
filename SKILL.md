@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.8.1
+version: 0.8.2
 status: sample-62-online
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -64,7 +64,7 @@ Safety beats strategy. If there is a risk of violence, self-harm, or immediate d
 
 ### Stage 2 — Pull a rule (two gates)
 
-**Gate A — subject matter**: employment / consumer / housing / platform / public
+**Gate A — subject matter**: one of the seven tags — employment / housing / consumer / privacy / platform / procedure / public
 **Gate B — counterparty**: employer / landlord / platform / collector / HOA / agency
 
 Both gates must pass. A close match that fails a gate is not a match.
@@ -77,7 +77,7 @@ Both gates must pass. A close match that fails a gate is not a match.
 1. **Out of scope first?** (family · criminal · immigration · tax · education · personal-injury litigation) → one line + 3 doors + one immediate protective step; no five slots; stop.
 2. **Gap triage, in order** — **D1** is a clock running? → protect the date. **D2** doorstep risk within 72h? → freeze (don't sign / answer the complaint / don't self-help). **D3** who holds the money or record? → written demand/dispute. **D4** which forum, what gate? → file there.
 3. **Fill the five slots anyway** (lookup, or ⚪ + where to check).
-4. **Give the six-line gap block**: `Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`.
+4. **Give the gap block (six lines + one)**: `Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`.
 5. **Never invent a citation**; no retrieval → say so and label ⚪.
 
 **The executable test (five must-haves)**: verb + object · channel · time · output · sequence reason. If the user cannot start the next step tomorrow morning using only the answer, the answer is not finished.
@@ -109,7 +109,7 @@ Use these nine fields, in this order:
 【Boundary】tool reasoning ≠ court outcome
 【Self-check】① right card or outcome ② state handled ③ three actions pass the executable test ④ no invented citation / no borrowed number ⑤ safety or red line (if relevant)
 
-- **No card (gap)**: also give the six-line gap block in `protocols/next-step-protocol.md` §4 (`Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`). `Answer` may be a compact ①/②/③ mirror of `Next step` / `Then` / `Where it goes`.
+- **No card (gap)**: also give the gap block (six lines + one) in `protocols/next-step-protocol.md` §4 (`Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`). `Answer` may be a compact ①/②/③ mirror of `Next step` / `Then` / `Where it goes`.
 - **Out of scope**: one line + three doors + one protective step; no five slots.
 - The same nine fields are the regression format in `tests/README.md`.
 
@@ -122,7 +122,7 @@ Use these nine fields, in this order:
 | **Termination** | N or 2N statutory severance | **At-will** — no severance by default; only exceptions |
 | **Forced arbitration** | No general equivalent | **Arbitration clause + class waiver** can close the courthouse door — check it first |
 | **Damages** | Statutory multiples (e.g. 3x) | Actual + statutory (e.g. $1,000) + **punitive** + attorney's fees; **class/collective actions** |
-| **Housing** | One national code | **State statutes differ** (CA 21 days vs NY 14 vs TX 30) |
+| **Housing** | One national code | **State statutes differ** — each state has its own deposit-return clock, cap and penalty (load its base card; never assume a neighbor state's rule) |
 | **HOA** | Owners' committee, weak enforcement | **HOA can fine and lien**; procedures matter |
 | **Agencies** | 12345 / 12315 / labor inspection | **EEOC / DOL WHD / CFPB / state AG / small claims** |
 | **Deadlines** | Fixed in one code | Vary by statute and by state — **always check the clock first** |
@@ -178,7 +178,7 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 **New issues add a criterion (five-slot shell + topic tag) — the state base card does not change.**
 
 **Also in this layer:**
-- `protocols/state-base-cards.md` — 8-cell base cards for **all 51 jurisdictions**, checked 2026-12-16: 15 detailed top-population cards (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN) and 36 standard cards (8 cells each). **Deposit five-slot samples: 51/51** (all detailed + standard cards); **SOL (written contract / personal injury / oral) and `arb_law` (general arbitration statute) filled for the 36 standard cards**; C-column (filing fee / lawyer / appeal de novo) and E-column negative findings (mini_WARN / rent_control / ARL) were re-verified for the 36 standard jurisdictions; city overlay cell F now points to 50 verified cities. Unverified cells remain ⚪.
+- `protocols/state-base-cards.md` — 8-cell base cards for **all 51 jurisdictions**, checked 2026-12-16: 15 detailed top-population cards (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN) and 36 standard cards (8 cells each). **Deposit five-slot samples: 51/51** (all detailed + standard cards); **C column (filing fee / lawyer / appeal de novo / SOL / arb_law) is filled for all 51 cards** (standard cards filled v0.8.0–v0.8.1; detailed cards v0.8.2); C-column (filing fee / lawyer / appeal de novo) and E-column negative findings (mini_WARN / rent_control / ARL) were re-verified for the 36 standard jurisdictions; city overlay cell F now points to 50 verified cities. Unverified cells remain ⚪.
 - `protocols/tag-subtopics.md` — **tag → sub-topic index** (search words, likely chapter, and the card — or `gap`). Use after Stage −1, before Code Map.
 
 ---
@@ -238,6 +238,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.8.2** — **full QA pass** (decision · execution · operational · output · accuracy · structure): **Gate A now lists all seven tags** (privacy and procedure were missing, so privacy/procedure cards could fail the subject gate as written); SKILL's comparison table no longer carries state numbers (CA 21 / NY 14 / TX 30 removed — state figures live only in base cards); **15 detailed cards' C cells brought to the same granularity as the 36 standard cards** (filing fee · lawyer · appeal · SOL · arb_law, with cites and ✅/🟡/⚪; e.g. CA $30/$50/$75/$100 and appeal = new hearing 30 days; NY fee $15/$20 and appeal = record review; TX $54 and appeal de novo 21 days; FL injury SOL 2 years after 2023 tort reform; WA $35+$15 surcharge; GA/IL/OH/TN county-level fees; MI fee $30/$50/$70 and lawyer barred; NJ $35; AZ $30+county, no appeal; NC $96 and local $5,000–$10,000 caps; VA ≈$46–$50; PA 2026 MDJ tiers); **cell-H wording fixed** (no longer claims every cell carries a tag); **NY F-cell** aligned with its overlay heading ("New York City"); **"gap block (six lines + one)"** wording standardised; stale references fixed (code-map v1.1 → v1.2, 50 cities = 15 + 35 not 36, criteria header, tests README note, verification-log conflict leftovers marked resolved, README "numbers only in code-maps" rule corrected); verifier adds **F-cell ↔ overlay-heading** and **SBL version alignment** checks.
 - **v0.8.1** — **close-out pass**: deposit five-slot lines added for the last 9 detailed cards (PA · IL · OH · NC · MI · NJ · VA · AZ · TN) → **51/51 cards**; **SOL + arb_law** filled for all 36 standard cards (written contract / personal injury / oral + general arbitration act with cite and ✅/🟡); **4 conflicts resolved on current official text**: VT small-claims cap $10,000 (2023 No. 46; old form $5,000 superseded; $5,000 only §5531(e) consumer-credit/medical debt), WV filing fee $50/$55/$60/$70 (= §50-3-1(a) tiers + $20 §50-3-1(g); SCA-MI-400 rev. 07/04/2025; old 2024 table obsolete), DC Motion for Judicial Review **14 calendar days** (Super. Ct. Civ. R. 73(b)(4)(A)(i), Promulgation Order 25-02; CMP "10 business days" obsolete) and Application for Allowance of Appeal 3 business days (§17-307(b) text says "three days"), MT filing fee **$30** (= $20 §25-35-608(1)(a) + $10 §3-1-317(1)(b) technology surcharge; defendant appearance $20). SDP → SBL v2.4; verifier now requires `押金五槽` in **every** card (51).
 - **v0.8.0** — **standard-card fill-in pass (deposit · procedure · flags · cities)**: all 36 standard cards gain a **押金五槽** line (deadline · trigger · itemization · wear-and-tear · penalty · cap — 42/51 cards now have deposit samples); **C column** now carries verified **filing fee / lawyer / appeal de novo** per state; **E column** fills **mini_WARN / rent_control / ARL** negative findings; **35 more city overlays** added to `protocols/city-overlays-2026-12-16.md` (50 cities total = largest city of every jurisdiction except DC). Corrections: AL 60-day deposit return; CO HB25-1249 (eff. 2026-01-01); CT 21 days; ID small-claims cap $5,000 → $15,000 (2026 ch. 196); MA/MN mini-WARN = 0; MD ARL §14-1328; OK 45-day deposit return; SD 21 days (SL 2026 ch. 179); SC fee $70 → $105 from 2027-01-01; WI filing total $124 (Milwaukee $131.50). SDP → SBL v2.3; verifier expects a `押金五槽` line in every card and ≥50 city sections. Research notes in `_state_cards_batch2/（batchA–F，工作区，不在仓库内）`.
 - **v0.7.0** — **51-jurisdiction state base cards complete**: added the remaining **36 standard cards** (AL AK AR CO CT DE HI ID IN IA KS KY LA ME MD MA MN MS MO MT NE NV NH NM ND OK OR SC SD UT VT WV WI WY DC) to `protocols/state-base-cards.md` — same 8-cell template A–H; B adds a `public` (open-records statute) cell; C keeps the code-map small-claims cap and marks fee/lawyer/de novo ⚪ unless verified; E fills flags with ✅/🟡/⚪; F gives largest city + municipal code and marks the city overlay ⚪ (only the 15 largest cities have overlays). SDP → SBL v2.2. Verifier expects **51** cards.
