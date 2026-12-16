@@ -6,6 +6,8 @@ This is a free, open-source **bargaining and rights-defense skill for Americans*
 
 **Not legal advice.** It is a protocol: the law is retrieved, the moves are concrete.
 
+> **Under the hood it is a bargaining manual.** Every answer is a decision — what your right rests on · what you can actually collect · who the counterparty is and where they are weak · what it costs to try · when to stop.
+
 > Never teaches illegal conduct, violence or coercion. Never decides for the user: it gives a judgment, three actions in order, what it rests on, when it fails, and what to verify.
 
 ---
@@ -25,6 +27,40 @@ This is a free, open-source **bargaining and rights-defense skill for Americans*
 | SNAP cut off over a missed interview you never got notice for; disability claim denied; FOIA request ignored; police misconduct | the fair-hearing deadline, reconsideration in 60 days and the ALJ route, the FOIA appeal and OGIS, the civilian-review and public-records request |
 
 That is the shape of it: **paycheck, deposit, rent, debt, subscriptions, insurance, platform, benefits** — the places where an ordinary American gets out-papered by an institution that does this every day.
+
+---
+
+## It is a bargaining manual, not a legal encyclopedia
+
+A right on paper is worth nothing until you know what it is worth **to the person holding your money** — and what that person is afraid of. So every answer is a decision, and every decision runs the same four questions:
+
+1. **What is your right resting on?** — contract, statute, custom, or nothing. If it is "nothing," the answer says so and gives the general path instead of a comforting story.
+2. **What can you actually collect?** — who can pay, where the money is, what a court or agency can order, and what it costs in fees and months to get there. A $900 claim with a 2× statutory penalty and fee-shifting is a different weapon from a $900 claim with neither.
+3. **Who is the counterparty — and where are they weak?** — the landlord who needs the unit re-rented and fears a forfeiture order; the employer who needs a clean personnel file; the collector who must verify or stop; the platform that cares about chargebacks, app-store complaints and card-network disputes. The pack maps what they gain, what they fear, and the weak spot.
+4. **What does it cost to try — and when do you stop?** — expected recovery against time and risk; fast (small claims, agency complaint, chargeback) versus slow (litigation); and the stop rules below.
+
+### The move order is always the same: protect → demand → forum
+
+1. **Protect the clock and the doorstep.** Put the date on the calendar — it is the only asset that expires; do not sign the release, do not swap the locks, do not let a court paper go unanswered.
+2. **Put it in writing to whoever holds the money or the record.** A dated demand, dispute or objection, by the channel that leaves proof (email + certified mail), using the words the statute or the rulebook actually uses.
+3. **Go to the forum that has a gate.** Agency complaint, small claims, court clerk, or arbitration if the contract says so — with its dollar cap, filing fee, deadline and appeal route named.
+
+### Where the leverage actually is
+
+| Your fight | Their weak spot | Your first leverage move | Where it goes |
+|---|---|---|---|
+| Deposit kept, no itemized notice | The landlord's statutory clock — miss it and the claim is forfeited; your objection deadline starts on his notice | Today: dated demand (email + certified mail) naming the notice defect; calendar the objection | Small claims + the state's multiplier and fee-shifting |
+| Fired after pregnancy disclosure or a safety complaint | The charge deadline and the clean file | Written reason request and a dated memo today; file the charge before the 180/300-day wall; open the unemployment claim | EEOC (or state FEPA) / OSHA §11(c) / state whistleblower law |
+| Collector calls about a card you never had | They must verify the debt or stop collecting | Written dispute within 30 days — collection freezes until they verify | FDCPA claim / CFPB / state AG |
+| Subscription keeps charging after you cancelled | The state automatic-renewal law's consent and cancellation rules | Written cancel + a card chargeback notice before the statement deadline | State AG / small claims |
+| Platform holds your $3,000 | The contract, the chargeback window, the app-store complaint record | Export the evidence today; written appeal quoting their own terms; card dispute in parallel | Contract claim / small claims (your state's cap) |
+| Insurer says the surgery is "not medically necessary" | The ERISA clock and the external-review right | Internal appeal with the doctor's letter — then external review | Plan administrator → state insurance department / federal external review |
+
+**The "when it fails" gate:** every rule comes with its expiry condition — the fact that changes the answer (a signed arbitration clause, a missed deadline, a lease that says otherwise). If nothing would change the answer, the answer is wrong.
+
+**Stop rules — the next move is "get a lawyer":** a deadline inside 7 days · a court paper or summons in hand · possible criminal exposure · about to sign a release or settlement · the amount is above the small-claims cap, or the other side has counsel.
+
+**Red lines that do not bend:** no violence, threats, harassment or illegal acts; no invented citations; no promised outcomes; the judgment and the three moves come from the pack — the decision is yours. Safety comes before strategy.
 
 ---
 
@@ -200,6 +236,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.9** — **README: the bargaining and decision engine moved to the front**. New section *It is a bargaining manual, not a legal encyclopedia*: the four questions every answer answers (right · what you can actually collect · counterparty and weak spot · cost and when to stop), the fixed move order **protect → demand → forum**, a leverage map (deposit · firing · collector · subscription · platform · insurer), the "when it fails" gate, stop rules and red lines. `docs/README-zh.md` translated to match.
 - **v0.8.8** — **portable skill**: `SKILL.md` frontmatter now conforms to the open Agent Skills standard (`name` + `description`, extras under `metadata:`); root `AGENTS.md` / `GEMINI.md` / `CLAUDE.md` + project pointer skills in `.claude/skills/` and `.agents/skills/` + `scripts/install.py` so the repo installs on **Claude Code, Codex, Gemini CLI and Grok Build**; `docs/README-zh.md` added (Chinese translation).
 - **v0.8.7** — **U.S.-facing README**: the front page now opens with the problems Americans actually bring (deposit, paycheck, rent, surprise bills, debt, subscriptions, platforms, benefits), shows a recorded answer, and states what the pack refuses to do. GitHub launch.
 - **v0.8.6** — **50-question regression on the v0.8.x pack** (v0.8.5, 2026-12-17): 50/50 structure, **46 card hits**, 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, **250 lookups**; 3 leftover ⚪ closed (AK, AR, MS); 18 🟡 → ✅ from fetched official pages (incl. TN: THRC dissolved, AG CRED enforces THRA since 2025-07-01; TX rule 500.4 → 500.3).

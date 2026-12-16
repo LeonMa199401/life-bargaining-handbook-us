@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.9 — 2026-12-17 · README puts the bargaining / decision engine up front
+- New README section **"It is a bargaining manual, not a legal encyclopedia"** + banner under the hero: the four decision questions every answer runs (what the right rests on · what you can actually collect · who the counterparty is and where they are weak · what it costs to try and when to stop), the fixed move order **protect → demand → forum**, a **leverage map** (deposit · firing · collector · subscription · platform · insurer — weak spot, first move, forum), the **"when it fails" gate**, **stop rules** (deadline ≤7 days, court paper, criminal exposure, signing a release, above cap / other side has counsel) and the red lines.
+- `docs/README-zh.md` translated to match (same two additions). Version bumped to 0.8.9 across the docs. No rule, card, state number or test changed.
+
 ## v0.8.8 — 2026-12-17 · portable skill: installs on Claude Code, Codex, Gemini CLI, Grok Build + Chinese README
 - **`SKILL.md` frontmatter made spec-compliant** for the open Agent Skills standard: top-level `name` (kebab-case) + `description` (English, ≤1024 chars) + `license`; the old custom keys (`version`, `status`, `display_name`, `description_zh/en`) moved under `metadata:`. (Before this, tools that require a `description:` field would silently skip the skill — it only had `description_en` / `description_zh`.)
 - **Adapters added so every agent sees the skill**: root `AGENTS.md` (OpenAI Codex, Grok Build, and other AGENTS.md tools — read SKILL.md first + the hard rules + file map), `GEMINI.md` (Gemini CLI context file), `CLAUDE.md` (Claude Code project memory), pointer skills at `.claude/skills/life-bargaining-handbook-us/SKILL.md` (Claude Code / Grok Build, project scope) and `.agents/skills/life-bargaining-handbook-us/SKILL.md` (Codex / Gemini CLI, project scope).
