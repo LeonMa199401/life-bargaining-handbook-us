@@ -1,6 +1,6 @@
 # State Base Cards — top 15 by population（15 人口州底座卡 · 2026-12-16）
 
-> **每州一张卡 · 固定 8 格**：A 法源入口 · B Code Map · C 程序底座 · D 机构 · E 开关 · F 城市叠加 ⚪ · G 联邦地板（统一，见 SDP §1） · H 核验元（核于 2026-12-16）。
+> **每州一张卡 · 固定 8 格**：A 法源入口 · B Code Map · C 程序底座 · D 机构 · E 开关 · F 城市叠加（15 州市最大城市 → `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一，见 SDP §1） · H 核验元（核于 2026-12-16）。
 > **覆盖**：CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN（人口前 15）。其余 36 法域 → `code-maps/code-map-51.md` 定位 + 运行时查（SDP §2）。
 > **等级**：✅ 读过官方原文/官方页（2026-12-16）；⚪ 未核（照 ⚪ 用，不臆补）。来源与批号见 `protocols/verification-log.md` 与 `code-maps/verification-2026-12-16/`。
 > **注意**：押金卡内的数值只是「2026-12-16 核过的样例」；其他日期仍以运行时复核为准（SDP §5）。
@@ -14,6 +14,7 @@
 - **D** AG consumer ｜ Labor Commissioner（DIR）｜ Civil Rights Dept（CRD）｜ CPPA ｜ selfhelp.courts.ca.gov
 - **E** ARL **1** ✅（B&P §17600）· noncompete **void** ✅（B&P §16600）· privacy **1** ✅（CCPA）· rent_control = 全州 AB 1482 + 城市 ⚪ · FEPA（FEHA）1 ⚪
 - **押金五槽**：期限 **21 个日历日**（**腾退之日起**）✅（§1950.5(h)(1)，2025 AB 414 修，2026-01-01 生效）· 恶意扣留 **最高 2× + 实际损失** ✅（(m)）· 分项明细单＋单据/工时/时薪＋照片 ✅（(h)、(g)）· 正常磨损不可扣 ✅（(e)(2)）· 小额 ≤$125 可免单据（(h)(4)）✅
+- **F 城市**：Los Angeles — 最低工资 **$18.42/h**（2026-07-01）✅ · 带薪病假 48h/年（LAMC §187.04）✅ · 详 `protocols/city-overlays-2026-12-16.md`
 
 ### NY — 核于 2026-12-16（nysenate）
 - **A** nysenate.gov/laws ｜ 州 AG ag.ny.gov ｜ 法院 nycourts.gov
@@ -22,6 +23,7 @@
 - **D** AG ｜ Dept of Labor ｜ DHR（人权局）｜ 法院自助
 - **E** ARL 1 ⚪ · FEPA（NY Human Rights Law）1 ⚪ · rent_control = 纽约市 rent stabilization ⚪ · 综合隐私法 ⚪
 - **押金五槽**：期限 **14 天** ✅（§7-108(1)(e)）· 逾期 → **丧失扣留权** ✅ · 恶意最高 **2×** ✅（(1)(g)）· 押金上限 **1 个月租** ✅（(1-a)(a)）· 不可扣正常磨损/前租客损坏 ✅（(1)(b)）
+- **F 城市**：NYC — 稳定租金 2026–27 **0%**（RGB Order 58，2026-10-01 起）✅ · Click-to-Cancel（DCWP，2026-10-01）✅ · 最低工资 $17.00 属州法（非市令）✅
 
 ### TX — 核于 2026-12-16（Texas State Law Library 指引，引条文原文；法典站本轮打不开）
 - **A** statutes.capitol.texas.gov ｜ 州 AG texasattorneygeneral.gov ｜ 法院 txcourts.gov
@@ -30,6 +32,7 @@
 - **D** AG ｜ Texas Workforce Commission ｜ 法院自助
 - **E** FEPA（TCHRA）1 ⚪ · noncompete 合理即有效（§15.50）⚪ · rent_control 无（州抢占）⚪ · ARL ⚪ · privacy 1 ⚪
 - **押金五槽**：期限 **30 天** ✅（§92.103(a)）· **书面新地址**才启动义务 ✅（§92.107）· 明细单 ✅（§92.104(c)）· 正常磨损不可扣 ✅（§92.104(b)）· 恶意 **$100 ＋ 3× ＋ 律师费** ✅（§92.109(a)）；逾期推定恶意 ✅（(d)）；2025-09-01 起可 email ✅（§92.113）
+- **F 城市**：Houston — 无市最低工资（Tex. Lab. Code §62.0515 州抢占）✅ · 短租登记 Ord. 2025-322（2026-01-01 起执法）✅
 
 ### FL — 核于 2026-12-16（leg.state.fl.us 原文）
 - **A** leg.state.fl.us ｜ 州 AG myfloridalegal.com ｜ 法院 flcourts.gov
@@ -38,6 +41,7 @@
 - **D** AG ｜ FCHR ｜ 州劳工局 ｜ 法院自助
 - **E** FEPA（FCHR, Ch. 760）1 ⚪ · rent_control 无（州抢占）⚪ · noncompete（Ch. 542.335；+ 2025 CHOICE Act ss. 542.41–.45，高薪者 4 年上限）✅ · ARL ⚪
 - **押金五槽**：不扣押 → **15 天**内退；要扣押 → **30 天**内书面通知（须载明法定文句）✅（§83.49(3)(a)）· 租客 **15 天**内书面异议 ✅（(3)(b)）· 逾期未通知 → **丧失扣押权** ✅（(3)(a)）· 正常损耗 ⚪
+- **F 城市**：Miami — 无市/县最低工资（Fla. Stat. §218.077 抢占）✅ · 租客条例被 §83.425 抢占（Miami-Dade 租客权利法案不再执行 🟡）· 县人权委员会仍收住房投诉（含收入来源；365 天）✅（是否被抢占 ⚪）
 
 ### WA — 核于 2026-12-16（app.leg.wa.gov 原文）
 - **A** app.leg.wa.gov/RCW ｜ 州 AG atg.wa.gov ｜ 法院 courts.wa.gov
@@ -46,6 +50,7 @@
 - **D** AG ｜ Dept of Labor & Industries ｜ WSHRC ｜ 法院自助
 - **E** rent_control **全州租金上限 1** ✅（RCW 59.18.700，2025-05-07 起：前 12 月不得涨；每 12 月 ≤ min(7%+CPI, 10%)；90 天通知 ⚪）· WLAD（RCW 49.60）1 ⚪ · noncompete（RCW 49.62）限制 ⚪ · ARL ⚪
 - **押金五槽**：期限 **30 天** ✅（RCW 59.18.280(1)）· 明细单＋收据/工时/时薪 ✅（(1)(b)）· 正常磨损/无单据地毯/清单未记不可扣 ✅（(1)(c)）· 逾期 → **全额退还** ✅；故意最高 **2×** ＋ 律师费 ✅（(2)）· 须签入住清单（RCW 59.18.260）✅
+- **F 城市**：Seattle — 最低工资 **$21.30/h**（2026-01-01；2027-01-01 $22.14）🟡 · 涨租 ≥10% 的搬迁补助 EDRA（SMC ch. 22.212）🟡
 
 ### GA — 试点州（表外州示例 · 2026-12-16 核）
 - **A** georgiacommons.org（O.C.G.A. 官方文本）｜ 州 AG law.georgia.gov ｜ 法院 georgiacourts.gov
@@ -57,6 +62,7 @@
 - 注：押金条只对「10 套以上/委托管理」房东另有 escrow 要求（§§44-7-30–33）⚪
 
 ---
+- **F 城市**：Atlanta — 住房法典供暖标准（9/15–5/1 ≥68°F；夜 63°F，§21(f)）✅ · Ord. 26-O-1600（2027-01-01 起投诉须实名）✅ · 无市最低工资（州抢占）🟡 · 勿依赖 2020 收入来源条例 🟡
 
 ### PA — 核于 2026-12-16（palegis.us / pacourts / batch3）
 - **A** palegis.us（官方 statutes；legis.state.pa.us 重定向）｜ 州 AG attorneygeneral.gov ⚪ ｜ 法院 pacourts.us
@@ -64,6 +70,7 @@
 - **C** small_claims **$12,000**（MDJ，42 Pa.C.S. §1515）✅ · Phila. Municipal Court ⚪ · fee ⚪
 - **D** AG 消费者 ⚪ ｜ 州劳工部 ⚪ ｜ PHRC（人权，PHRA）⚪ ｜ 法院自助 ⚪
 - **E** privacy **无综合法** ✅ · FEPA（PHRA）1 ⚪ · noncompete ⚪ · ARL ⚪ · rent_control ⚪
+- **F 城市**：Philadelphia — 市合同最低工资 **$17.63/h**（2026-07-01 起，ch. 17-1300）✅ · Fair Workweek 可预测排班（ch. 9-4600，250+ 员工）✅ · 无全市最低工资（州抢占）🟡
 
 ### IL — 核于 2026-12-16（ilga.gov / Batch1）
 - **A** ilga.gov ｜ 州 AG illinoisattorneygeneral.gov ⚪ ｜ 法院 illinoiscourts.gov ⚪
@@ -71,6 +78,7 @@
 - **C** small_claims **$10,000** ✅ · fee ⚪ · lawyer ⚪
 - **D** AG 消费者 ⚪ ｜ IDOL ⚪ ｜ IDHR ⚪ ｜ 法院自助 ⚪
 - **E** privacy **无综合法** ✅ · FEPA（IHRA 775 ILCS 5）⚪ · noncompete（Freedom to Work）有限 ⚪ · ARL ⚪ · Chicago RLTO 叠加 ⚪ · rent_control ⚪
+- **F 城市**：Chicago — 最低工资 **$17.05/h**（2026-07-01，4+ 员工）✅ · RLTO：押金利息 0.01%（2026）＋30 天明细＋45 天退还 ✅
 
 ### OH — 核于 2026-12-16（codes.ohio.gov / Batch3）
 - **A** codes.ohio.gov ｜ 州 AG ohioattorneygeneral.gov ⚪ ｜ 法院 supremecourt.ohio.gov ⚪
@@ -78,6 +86,7 @@
 - **C** small_claims **$6,000** ✅（2025 SB 237，2025-04-09 起）· fee ⚪
 - **D** AG 消费者 ⚪ ｜ 州劳工 ⚪ ｜ OCRC ⚪
 - **E** privacy **无综合法** ✅ · FEPA（ORC 4112）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪ · **city**：Columbus 收入来源反歧视 §4551.03（住房券，2021）🟡
+- **F 城市**：Columbus — 收入来源反歧视 §4551.03 🟡 · 招聘薪资透明 §2335.03(C)（2027-01-01 起执法）✅ · 无市最低工资 🟡
 
 ### NC — 核于 2026-12-16（ncleg.gov / Batch3）
 - **A** ncleg.gov ｜ 州 AG ncdoj.gov ⚪ ｜ 法院 nccourts.gov ⚪
@@ -85,6 +94,7 @@
 - **C** small_claims **$10,000** ✅ · fee ⚪
 - **D** AG 消费者 ⚪ ｜ NCDOL ⚪ ｜ OAH ⚪
 - **E** privacy **无综合法** ✅ · FEPA ⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **F 城市**：Charlotte — Fair Housing 条例（ch. 12 art. III）✅ · SOIP 收入来源保护（市/县支持住房）✅ · 无市最低工资/带薪假（N.C.G.S. §95-25.1(d) 抢占）✅
 
 ### MI — 核于 2026-12-16（legislature.mi.gov / Batch2）
 - **A** legislature.mi.gov ｜ 州 AG michigan.gov/ag ⚪ ｜ 法院 courts.michigan.gov ⚪
@@ -92,6 +102,7 @@
 - **C** small_claims **$7,000** ✅（2024-01-01 起）· fee ⚪
 - **D** AG 消费者 ⚪ ｜ LARA ⚪ ｜ MDCR ⚪
 - **E** privacy **无综合法** ✅ · FEPA（Elliott-Larsen 37.2101）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **F 城市**：Detroit — 驱逐**免费律师权**（≤200% FPL，36th District Court）✅ · Fair Chance 租房（§§26-5-1–20）🟡 · 无市最低工资 🟡
 
 ### NJ — 核于 2026-12-16（njleg.state.nj.us / Batch3）
 - **A** njleg.state.nj.us ｜ 州 AG nj.gov/oag ⚪ ｜ 法院 njcourts.gov
@@ -99,6 +110,7 @@
 - **C** small_claims **$5,000** ✅（法院规则）· fee ⚪
 - **D** AG（Division of Consumer Affairs）⚪ ｜ NJLWD ⚪ ｜ DCR ⚪
 - **E** privacy **1** ✅（NJDPA）· FEPA（LAD）1 ⚪ · noncompete ⚪ · ARL ⚪ · rent_control 城市（旧例）⚪
+- **F 城市**：Newark — 租金管制：年涨 ≤ CPI 且 **≤4%**，30 天书面通知 ✅ · Office of Tenant Legal Services 免费驱逐代理（≤200% FPL）✅
 
 ### VA — 核于 2026-12-16（law.lis.virginia.gov / Batch4）
 - **A** law.lis.virginia.gov ｜ 州 AG oag.state.va.us ⚪ ｜ 法院 vacourts.gov
@@ -106,6 +118,7 @@
 - **C** small_claims **$5,000** ✅ · fee ⚪
 - **D** AG 消费者 ⚪ ｜ DOLI ⚪ ｜ HRD ⚪
 - **E** privacy **1** ✅（VCDPA）· FEPA（VHRA，§2.2-3900）⚪ · noncompete 低薪禁（2020）⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **F 城市**：Virginia Beach — 无市最低工资（Dillon Rule；州率 2026 $12.77）🟡 · 短租年度分区许可（$500、$1M 保险）✅/🟡 · 人权委员会仅咨询不调查 ✅
 
 ### AZ — 核于 2026-12-16（azleg.gov / Batch1）
 - **A** azleg.gov（A.R.S.）｜ 州 AG azag.gov ⚪ ｜ 法院 azcourts.gov ⚪
@@ -113,6 +126,7 @@
 - **C** small_claims **$5,000** ✅（2025 SB 1022）· fee ⚪
 - **D** AG 消费者 ⚪ ｜ ICA ⚪
 - **E** privacy **无综合法** ✅ · FEPA（ACRA §41-1401）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **F 城市**：Phoenix — 出租房制冷：空调 ≤82°F / 蒸发冷 ≤86°F（§39-5(B)）✅ · Fair Housing 含收入来源（§18-11，2023）🟡 · 无市最低工资 🟡
 
 ### TN — 核于 2026-12-16（wapp.capitol.tn.gov / Batch4）
 - **A** wapp.capitol.tn.gov ｜ 州 AG tn.gov/attorneygeneral ⚪ ｜ 法院 tncourts.gov
@@ -120,3 +134,5 @@
 - **C** small_claims **$25,000** ✅（民事上限，TCA §16-15-501）· fee ⚪
 - **D** AG 消费者 ⚪ ｜ TDLWD ⚪ ｜ THRC ⚪
 - **E** privacy **1** ✅（TIPA）· FEPA（THRA §4-21-101）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **F 城市**：Nashville — 出租房业主登记（Metro Codes，$10；未登记 $50/周/单元）✅ · Metro Human Relations Commission 收住房歧视投诉 🟡 · 无市最低工资/带薪假（州抢占）🟡
+

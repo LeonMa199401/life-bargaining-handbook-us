@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.5.1
+version: 0.6.0
 status: sample-15-online-v3
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -105,7 +105,7 @@ Before reasoning from scratch, **check whether the question is decided by a stat
 
 ---
 
-## 4. The issue cards (60)
+## 4. The issue cards (62)
 
 | ID | Scenario | Core move | Tag (Code Map) |
 |---|---|---|---|
@@ -125,9 +125,11 @@ Before reasoning from scratch, **check whether the question is decided by a stat
 | US-14 | Non-compete | No federal ban — state law governs | employment |
 | US-15 | Data privacy | CCPA/CPRA for California; state laws vary | privacy |
 
+**US-61 · child labor / minors** (hazardous occupations, work permit, state hour caps; gap found in the 50-question test) · **US-62 · NLRA §7 wage discussions** (concerted activity, 6-month charge clock; gap found in the 50-question test).
+
 **US-16 … US-60 (45 more, added v0.5.0)** — employment 16–25 (final pay · UI · FMLA · ADA · harassment · workers' comp · retaliation · deductions/tips · misclassification · background checks) · consumer 26–37 (TCPA · debt suit · identity theft · Reg E · student loans · timeshare · lemon · undelivered goods · FCBA · credit repair · hospital aid · insurance) · housing 38–46 (eviction · repairs · retaliation · entry · rent increase · lockout · screening · roommates · foreclosure) · platform 47–51 (breach · gig deactivation · NCII/doxxing · deepfake · marketplace) · public 52–56 (FOIA · fair hearing · SSDI · police · voting) · extras 57–60 (OSHA · voucher discrimination · payday · court fines).
 
-*Open `criteria/us-criteria-60.md` for the full text of each (Rule → Why → Five slots → Three actions → When it fails → Sources). Potential micro-topics without a card yet are marked `gap` in `protocols/tag-subtopics.md`.*
+*Open `criteria/us-criteria-62.md` for the full text of each (Rule → Why → Five slots → Three actions → When it fails → Sources). Potential micro-topics without a card yet are marked `gap` in `protocols/tag-subtopics.md`.*
 
 ---
 
@@ -201,7 +203,7 @@ Four layers, four speeds of change:
 | Layer | What it is | Changes | In this pack |
 |---|---|---|---|
 | **Method** | entry, locator, five slots, red lines | years | this file + SDP |
-| **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-60.md` |
+| **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-62.md` |
 | **Rule status** | is this rule alive? | per sweep | `protocols/rule-status-register.md` |
 | **State data** | numbers: days, caps, multipliers, deposit rules | any time | retrieved per `protocols/state-data-protocol.md` |
 
@@ -209,6 +211,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.6.0** — from the 50-question test and follow-up: **62 issue cards** (added **US-61 child labor/minors**, **US-62 NLRA §7 wage discussions**); **city overlays** for the largest city of each top-15 state (`protocols/city-overlays-2026-12-16.md`, cell **F** of every base card); `protocols/tag-subtopics.md` gaps 童工 / 工会 → cards.
 - **v0.5.1** — after the **50-question realistic-voice test** (online standard, 2026-12-16): added RSR row for the vacated **DOL 2024 overtime salary-level rule** (removed 2026-05-14; $684/week restored); FL base card + US-14 note the 2025 **CHOICE Act**; US-29 adds the §1005.6(b)(3) late-notice limit; tag-subtopics adds **child-labor gap** and out-of-pack family/criminal; OH card notes the Columbus source-of-income ordinance.
 - **v0.5.0** — **60 issue cards** (US-16…US-60 added: employment, consumer, housing, platform, public), **top-15 state base cards** (`protocols/state-base-cards.md`), **tag → subtopic index** (`protocols/tag-subtopics.md`); SDP §4 now points to the cards file.
 - **v0.4.1** — added `LICENSE` (MIT), `scripts/verify_repo.py` (refs, versions, cards, code map, license) and `.github/workflows/verify.yml`; README updated (repo map, license, CI).

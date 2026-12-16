@@ -1,6 +1,6 @@
-# The Issue Cards — U.S. Edition (Sample v0.5.0 · 60 cards)
+# The Issue Cards — U.S. Edition (Sample v0.6.0 · 62 cards)
 
-**60 cards**: US-01 … US-15 (first sample) + US-16 … US-60 (added v0.5.0). Each card is a shell: it says what to look up and what to do in what order.
+**62 cards**: US-01 … US-15 (first sample) + US-16 … US-60 (added v0.5.0) + US-61 … US-62 (added v0.6.0: child labor · NLRA concerted activity). Each card is a shell: it says what to look up and what to do in what order.
 
 Each item has the same four parts as the Chinese edition:
 **Rule** → **Why** → **When it fails** → **Sources** (with source tags) — **plus a five-slot parameter block (v0.3.0)**.
@@ -2097,3 +2097,85 @@ A hearing makes the state show you can pay.
 - *Bearden v. Georgia*, 461 U.S. 660 (1983) 🟢
 - *Timbs v. Indiana* (2019) 🟢
 - 18 U.S.C. §3572 ⚪; state fee-waiver statutes ⚪
+
+---
+
+## US-61 · Minor in a hazardous job: child-labor limits are a hard floor
+
+> **Topic tag** · `employment`
+> **Federal anchor** · FLSA child-labor provisions, 29 U.S.C. §212; 29 C.F.R. Part 570 (Subpart C hours for 14–15; Subpart E hazardous occupations HO 1–17) ✅
+> **Pull** · employment × employer — worker under 18 (hazardous task or hours)
+
+**Rule**
+- **Under 18 → no hazardous occupation** listed in 29 C.F.R. Part 570 Subpart E. HO 10 covers **meat slicers**, grinders, choppers, and power-driven meat-processing machines — and its text expressly reaches **grocery stores, delis, restaurants, butcher shops**, including cleaning and setting up the machine. HO 7 (hoisting), HO 12 (paper balers/compactors), HO 5 (power saws), HO 2 (driving) likewise apply under 18.
+- **14–15**: federal hour limits (outside school hours; 3 hrs/school day · 18 hrs/school week; 7 a.m.–7 p.m., summer to 9 p.m.; 40 hrs/week when school is not in session) + Subpart C banned tasks (no cooking over open flame, no power-driven machinery).
+- **16–17**: FLSA does **not** cap hours — **state child-labor law sets the clock** (work permit, school-night limits, rest breaks, meal breaks: five slots).
+- Enforcement: U.S. DOL Wage & Hour Division and state labor department; civil money penalties, back wages, and retaliation protection.
+
+**Why**
+A minor in a hazardous job is a violation even if the schedule is legal and nobody is hurt. Employers treat minors as flexible cheap labor; the child-labor rules are the one area where one shift can create hard federal and state exposure — and the fix is to get off the machine in writing, not to argue on the floor.
+
+**Five slots shell**
+- `coverage` — age bracket (under 18 / 14–15 / 16–17) · task vs hazardous-occupation list · enterprise coverage
+- `clock` — state work permit, school-day/school-week hour caps, latest hour, rest breaks
+- `amount` — federal/state civil money penalties; back wages; state fines
+- `procedure` — stop the task in writing → parent/guardian → state labor department child-labor unit and/or DOL WHD complaint
+- `exception` — approved student-learner/apprentice programs (29 C.F.R. §570.50(b)–(c)) for narrow occupations; family-farm and state-specific exemptions
+
+**Three actions, in order**
+1. Stop the prohibited task in writing today (text/email: age, task, "I won't operate or clean it until I turn 18"); tell a parent or guardian the same day; keep a copy.
+2. Pull the paper: work permit, schedules and pay stubs; compare each school week against the state's hour limits and note dates over the limit.
+3. File a child-labor complaint with the state labor department and/or the U.S. DOL Wage & Hour Division; if hours are cut or you are disciplined after step 1, record it and report retaliation.
+
+**When it fails**
+- The task is not on the hazardous list and the state hours are met — then there is no violation; say so.
+- A properly approved student-learner/apprentice program under 29 C.F.R. §570.50(b)–(c).
+- Worker is 18 or older; or a narrow state/family exemption applies (verify the state text).
+- Federal child-labor rules do not reach the employer (e.g. certain family farms) — state law may still apply.
+
+**Sources**
+- 29 C.F.R. §570.61 (HO 10 — meat slicers; retail/wholesale/service establishments) ✅ (eCFR, checked 2026-12-16)
+- 29 C.F.R. Part 570 Subpart C (14–15 hours) ✅; Subpart E (hazardous occupations) ✅
+- State example: PA Child Labor Act (2012 Act 151) §§3, 4, 8 ✅ — 16–17 hours (28 hrs/school week, 8 hrs/day, until midnight), work permit
+- `protocols/tag-subtopics.md` — row: 童工 / 未成年工 → US-61
+
+---
+
+## US-62 · "Don't talk about pay": NLRA §7 protects coworkers' wage talk
+
+> **Topic tag** · `employment`
+> **Federal anchor** · NLRA §7 (29 U.S.C. §157), §8(a)(1) (29 U.S.C. §158(a)(1)), §10(b) (29 U.S.C. §160(b)) ✅
+> **Pull** · employment × employer — threat or rule against discussing wages / working conditions with coworkers
+
+**Rule**
+- NLRA §7 gives employees the right to engage in "concerted activities for the purpose of collective bargaining or other mutual aid or protection." Coworkers discussing pay is the core case; a **threat of firing** for it is interference and coercion under §8(a)(1) — the threat itself is the unfair labor practice, before anyone is fired.
+- No union required; "at-will" and "no union here" are not defenses.
+- File an unfair-labor-practice charge with the NLRB (Form NLRB-501; free; regional office or online) **within 6 months** of the threat or adverse action (§10(b)).
+- Remedies: cease-and-desist, posting, make-whole (reinstatement + back pay + interest if fired). No punitive damages under the NLRA.
+
+**Why**
+"Pay secrecy" keeps wage information one-sided. The right belongs to **employees** (not supervisors), and it protects group action about pay and conditions — not every loud individual complaint or leaked customer data. A direct threat is the cleanest case: it needs no handbook rule to strike down.
+
+**Five slots shell**
+- `coverage` — non-supervisory employees of NLRA-covered private employers (excluded: supervisors §2(11), independent contractors, public employees, rail/air carriers, agricultural and domestic workers)
+- `clock` — 6 months from the threat or adverse action to file the charge
+- `amount` — make-whole relief: back pay + interest, reinstatement; no punitive damages
+- `procedure` — dated memo → written objection to HR (optional) → NLRB charge (Form NLRB-501, regional office) → Board/ALJ
+- `exception` — statutory supervisors; purely individual gripes not for mutual aid; speech losing protection (threats, disruption, genuinely confidential business information)
+
+**Three actions, in order**
+1. Preserve the exact words today: date, time, place, who heard it; save the handbook/confidentiality policy wording; keep copies off work devices.
+2. Stay inside the protected lane: talk about pay with coworkers on breaks, off the clock, away from customers; do not sign a new NDA or "pay secrecy" acknowledgment without advice.
+3. File an NLRB charge within 6 months (Form NLRB-501; nearest Regional Office; free); if you are written up, cut or fired, file immediately and quote the threat.
+
+**When it fails**
+- You are a statutory supervisor (§2(11)), independent contractor, public employee, rail/air carrier worker, or agricultural/domestic worker.
+- The employer's rule is a neutral handbook policy (no direct threat) — Board standards on such rules shift; check the current standard.
+- The talk loses protection (threats, disruption, or disclosing genuinely confidential business information).
+- A state law or local ordinance may add a claim — most states do not; check state law.
+
+**Sources**
+- 29 U.S.C. §§157, 158(a)(1), 160(b) ✅ (Cornell LII, checked 2026-12-16)
+- US-22 card (retaliation) ✅ — separate route; this card is the NLRA §7 concerted-activity route
+- NLRB pages (nlrb.gov) ⚪ — fetch failed in the test run; confirm Form 501 and the Regional Office at nlrb.gov
+- `protocols/tag-subtopics.md` — row: 工会 / 集体谈判 → US-62

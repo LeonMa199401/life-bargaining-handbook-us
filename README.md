@@ -15,7 +15,7 @@ What lives in the repo is the part that does **not** rot:
 | Layer | What it is | Changes | Where |
 |---|---|---|---|
 | **Method** | entry, locator, five slots, red lines | years | `SKILL.md` + `protocols/` |
-| **Issue cards** (criteria shells, **60**) | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + 3 actions + when it fails | quarters | `criteria/us-criteria-60.md` |
+| **Issue cards** (criteria shells, **62**) | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + 3 actions + when it fails | quarters | `criteria/us-criteria-62.md` |
 | **Rule status** | is this rule still alive? | quarterly sweep | `protocols/rule-status-register.md` |
 | **State data** | days, caps, multipliers, deposit rules | any time | **retrieved at run time** — `protocols/state-data-protocol.md` + `code-maps/code-map-51.md` |
 
@@ -49,12 +49,13 @@ What lives in the repo is the part that does **not** rot:
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
   state-data-protocol.md              # SBL v2.0: base card, locator, five slots, code entry table, exits
-  state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16)
+  state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16) + city overlays (cell F)
+  city-overlays-2026-12-16.md         # largest city of each top-15 state: verified city rules + sources
   tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
   rule-status-register.md             # LIVE/VACATED/WITHDRAWN; when to re-check; quarterly sweep
   verification-log.md                 # every number's source & date (Chinese)
 criteria/
-  us-criteria-60.md                   # US-01 … US-60: 60 issue cards (shells, no state numbers)
+  us-criteria-62.md                   # US-01 … US-62: 62 issue cards (shells, no state numbers)
   _TEMPLATE_issue-card.md             # how to add a card — includes 3 regression questions
 code-maps/
   code-map-51.md                      # topic → code/chapter for 51 jurisdictions (verified 2026-12-16)
@@ -67,6 +68,9 @@ tests/
   questions-50.md                     # 50 realistic-voice questions + expected pull + traps
   raw-answers-50-2026-12-16.md        # a recorded 50-question run (online standard)
   report-50-2026-12-16.md             # what that run found (Chinese)
+  questions-real-50.md                # 50 real posts from public Q&A + source links + expected handling
+  raw-answers-real-50-2026-12-16.md   # recorded run of the real-post 50 (online standard, v0.6.0)
+  report-real-50-2026-12-16.md        # what the real-post run found (Chinese)
   pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
 docs/sample-notes-zh.md               # Chinese notes: what changes vs. the Chinese edition
 scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
@@ -82,7 +86,7 @@ CHANGELOG.md
 **As an agent skill** — place this folder where your agent loads skills from (or point the agent at `SKILL.md`). The reading order is in `SKILL.md` §5, in short:
 
 1. `SKILL.md` — stages, red lines, source tags.
-2. `criteria/us-criteria-60.md` — pull the matching card (shell); `protocols/tag-subtopics.md` maps tag → sub-topic → search words.
+2. `criteria/us-criteria-62.md` — pull the matching card (shell); `protocols/tag-subtopics.md` maps tag → sub-topic → search words.
 3. `protocols/state-data-protocol.md` — load/get the state base card (`protocols/state-base-cards.md` for the top 15), run the locator, fill the five slots.
 4. `code-maps/code-map-51.md` — topic → which code / chapter.
 5. `protocols/rule-status-register.md` — before citing any federal rule.
@@ -99,7 +103,7 @@ CHANGELOG.md
 
 1. Copy `criteria/_TEMPLATE_issue-card.md`.
 2. Fill every field: **Topic tag** · **Federal anchor** (+ source tag) · **Rule** (logic only) · **Why** · **Five-slot shell** · **Three actions, in order** · **When it fails** · **Sources** · **3 regression questions** (one normal, one that should fall outside the card, one edge case).
-3. Append to `criteria/us-criteria-60.md` as the next `## US-NN · …` (or a separate file referenced from it).
+3. Append to `criteria/us-criteria-62.md` as the next `## US-NN · …` (or a separate file referenced from it).
 4. Rules: **no state-specific numbers in a card**; no `✅` unless you read the primary text; tags stay honest; if lookup contradicts the pack, log `CONFLICT | card · field | stored | found | source | date`.
 
 ### 2) Add or fix a code-map row
@@ -119,7 +123,7 @@ State-specific numbers, limits or dates into `criteria/` or the README. A number
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 60 cards with Rule/Why/When it fails/Sources + five slots, 15 state base cards, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots, 15 state base cards, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -136,12 +140,13 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 - `tests/README.md` — scoring: structure 7 fields · hit · five slots · tag discipline · no borrowing · safety/red-line.
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
 - 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
+- Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
 
 ---
 
 ## Status & version
 
-- **v0.5.1** — 60 issue cards (US-01…US-60) · top-15 state base cards · tag → subtopic index; plus fixes from the 50-question test (RSR salary-rule row, FL CHOICE Act, US-29 late-notice, tag gaps). Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
+- **v0.6.0** — **62 issue cards** (added US-61 child labor/minors · US-62 NLRA §7 wage discussions) · top-15 state base cards with **city overlays** (largest city of each state) · tag → subtopic index · 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 
 ## License

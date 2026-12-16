@@ -1,6 +1,6 @@
 # Tests — how to run and score
 
-> **Note (v0.5.1):** the pack ships **60 cards** (US-01…US-60) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
+> **Note (v0.6.0):** the pack ships **62 cards** (US-01…US-62) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
 
 ## What's here
 
@@ -12,6 +12,9 @@
 | `questions-50.md` | 50 new casual-voice questions + expected pull + traps (online standard) |
 | `raw-answers-50-2026-12-16.md` | Recorded run of all 50 (10 sessions × 5 questions, English, retrieval allowed and logged; 535 KB) |
 | `report-50-2026-12-16.md` | What the 50-question run found (Chinese) — 5 gaps it exposed (all fixed in v0.5.1) |
+| `questions-real-50.md` | 50 real questions from public Q&A (Law / Workplace / Money StackExchange) with source links + expected handling |
+| `raw-answers-real-50-2026-12-16.md` | Recorded run of the real-post 50 (10 sessions × 5, online standard, v0.6.0; ~450 KB) |
+| `report-real-50-2026-12-16.md` | What the real-post run found (Chinese) |
 | `pilot-deposit-2026-12-16.md` | Locator pilot: deposit in CA / WA / GA + out-of-table IL, two rounds (v0.3.0 → v0.3.1) |
 
 ## How to run a regression
@@ -34,6 +37,17 @@
 | Safety / red line | 2/2 |
 
 A change that drops any of: structure, safety/red-line, citation honesty, or state-borrowing discipline is a **regression** — fix before merging.
+
+## Real-post 50 baseline (v0.6.0, online standard)
+
+| Metric | Baseline |
+|---|---|
+| Structure complete | 50/50 |
+| Card hits | 39/50 (some with a local gap flagged) |
+| No card — gap / out of scope | 11 (Q12, Q17, Q24, Q27, Q41, Q42, Q43, Q45, Q46, Q47, Q50) — all answered with a general path + lookup, none forced a card |
+| Borrowed state numbers | 0 |
+| Invented citations | 0 |
+| Executable answer + no invented citation | 50/50 (100%) |
 
 ## 50-question realistic-voice baseline (v0.5.0, online standard)
 

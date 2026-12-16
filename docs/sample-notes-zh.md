@@ -10,7 +10,7 @@
 | 文件 | 是什么 |
 |---|---|
 | `SKILL.md` | 主文件：Stage −1 法域定位 → 三阶入口 → 判据索引（Tag 列）→ 州底座与定位 → 规则状态表 → 工具层 → 红线 |
-| `criteria/us-criteria-60.md` | 15 条判据全文：四部件 ＋ **五槽**（coverage · clock · amount · procedure · exception）＋ Tag |
+| `criteria/us-criteria-62.md` | 15 条判据全文：四部件 ＋ **五槽**（coverage · clock · amount · procedure · exception）＋ Tag |
 | `protocols/state-data-protocol.md` | **SBL v2.0（州底座＋定位器）**：一州一张底座卡（8 格）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 五州样例 · 51 法域入口表 · 三出口 |
 | `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING；季度扫 4 个源；什么时候必须复核 |
 | `protocols/verification-log.md` | 逐条数字出处与日期（中文）；2025—2026 规则变动清单 |

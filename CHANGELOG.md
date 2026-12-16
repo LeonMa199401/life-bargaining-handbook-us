@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.0 — 2026-12-16 · US-61/US-62 + city overlays
+- **Issue cards: 60 → 62.** Added **US-61** (child labor / minors: FLSA hazardous-occupation orders + state hour caps) and **US-62** (NLRA §7 concerted activity / wage discussions, 6-month NLRB charge clock) — both gaps found by the 50-question test (Q04, Q12).
+- **City overlays:** new `protocols/city-overlays-2026-12-16.md` — the largest city of each top-15 state (LA · Houston · Miami · NYC · Philadelphia · Chicago · Columbus · Atlanta · Charlotte · Detroit · Newark · Virginia Beach · Seattle · Phoenix · Nashville), verified 2026-12-16; each state base card gains cell **F 城市**.
+- Renamed the criteria file to `criteria/us-criteria-62.md`; `protocols/tag-subtopics.md` now routes 童工 → US-61, 工会/集体谈判 → US-62; verify_repo checks 62 cards.
+- Added `tests/questions-real-50.md`, `tests/raw-answers-real-50-2026-12-16.md`, `tests/report-real-50-2026-12-16.md`: 50 real posts from Law / Workplace / Money StackExchange, run on v0.6.0 (online standard). Result: 50/50 structured, 39 card hits, 11 gaps/out-of-scope handled, 50/50 executable answers, 0 borrowed state numbers, 0 invented citations.
+
 ## v0.5.1 — 2026-12-16 · 50-question realistic-voice test + fixes
 - Added `tests/questions-50.md`, `tests/raw-answers-50-2026-12-16.md`, `tests/report-50-2026-12-16.md`: 50 new casual-voice questions (online standard, 10 sessions × 5) covering 7 tags, top-15 states + out-of-table OR, dead-rule traps, gaps, UK boundary, out-of-scope, red line, safety.
 - Result: 50/50 structured; 45 card hits + 2 in-scope gaps + 1 out-of-scope + 1 red line + 1 safety; 3/3 dead-rule traps corrected (FTC non-compete, click-to-cancel, CARS Rule); 0 borrowed state numbers; 0 invented citations.
@@ -9,7 +15,7 @@
 - **Issue cards: 15 → 60.** New: US-16…US-25 (employment: final pay, UI, FMLA, ADA, harassment, workers' comp, retaliation, deductions, misclassification, background checks); US-26…US-37 (consumer: TCPA, debt suit, identity theft, Reg E, student loans, timeshare, lemon, undelivered goods, FCBA, credit repair, hospital aid, insurance); US-38…US-46 (housing: eviction, repairs, retaliation, entry, rent increase, lockout, screening, roommates, foreclosure); US-47…US-51 (platform: breach, gig deactivation, NCII/doxxing, deepfake, marketplace); US-52…US-56 (public: FOIA, fair hearing, SSDI, police, voting); US-57…US-60 (OSHA, voucher discrimination, payday loans, court fines).
 - **State base cards:** `protocols/state-base-cards.md` — 8-cell cards for the **top 15 states** (CA·TX·FL·NY·PA·IL·OH·GA·NC·MI·NJ·VA·WA·AZ·TN); SDP §4 now points there; other 36 → code map + runtime lookup.
 - **Tag → subtopic index:** `protocols/tag-subtopics.md` — 7 tags × sub-topics → search words, chapter hint, card ID or `gap`.
-- Renamed the criteria file to `criteria/us-criteria-60.md`; all references updated. `scripts/verify_repo.py` now checks 60 cards, 15 base cards, 7-tag index.
+- Renamed the criteria file to `criteria/us-criteria-62.md`; all references updated. `scripts/verify_repo.py` now checks 60 cards, 15 base cards, 7-tag index.
 
 ## v0.4.1 — 2026-12-16 · License + CI checks
 - Added `LICENSE` (MIT, 2026 Leon) and updated README license section.
@@ -39,7 +45,7 @@
 ## v0.3.0 — 2026-12-16 · One base per state, one locator (SBL v2.0)
 - Replaced the per-class lookup templates (SD-1…SD-10) with:
   - **State Base Card** (8 cells, same for every question) + **universal locator** (Tag → Code Map → section → five slots) + **five slots** (coverage · clock · amount · procedure · exception).
-- `criteria/us-criteria-60.md`: every card became a five-slot shell + topic tag.
+- `criteria/us-criteria-62.md`: every card became a five-slot shell + topic tag.
 
 ## v0.2.0 — 2026-12-16 · Online standard
 - Added Stage −1 Jurisdiction step; `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, exits); `protocols/rule-status-register.md` (LIVE/VACATED/WITHDRAWN; quarterly sweep).

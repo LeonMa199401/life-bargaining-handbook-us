@@ -84,13 +84,13 @@ else:
         ok.append("versions aligned: %s" % ver)
 
 # --- 4. criteria: 15 cards, each a shell with required parts -------------
-crit = read("criteria/us-criteria-60.md")
+crit = read("criteria/us-criteria-62.md")
 parts = re.split(r"(?m)^## (US-\d\d) ", crit)
 cards = {}
 for i in range(1, len(parts) - 1, 2):
     cards[parts[i]] = parts[i + 1]
-if len(cards) != 60:
-    errors.append("criteria: expected 60 US-NN cards, found %d" % len(cards))
+if len(cards) != 62:
+    errors.append("criteria: expected 62 US-NN cards, found %d" % len(cards))
 required = ("**Rule**", "**Why**", "**When it fails**", "**Sources**")
 for cid, body in cards.items():
     for r in required:

@@ -23,8 +23,8 @@
 | 解雇 / 离职补偿 / 离职条款 | at-will · severance · release · non-compete · non-solicit | US-01 / US-14 |
 | 失业金（UI） | unemployment benefits · claimant · appeal · misconduct | US-17 |
 | 仲裁条款 | arbitration · class waiver · delegation · EFAA | US-02 |
-| 工会 / 集体谈判 | NLRA · union · concerted activity | gap |
-| 童工 / 未成年工 | child labor · minor · hazardous occupation · work permit | gap |
+| 工会 / 集体谈判 | NLRA · union · concerted activity | US-62 |
+| 童工 / 未成年工 | child labor · minor · hazardous occupation · work permit | US-61 |
 
 ## 2. housing（住房）
 
@@ -123,4 +123,4 @@
 
 **使用顺序**：Tag → 子主题 →（有卡）取卡 → 五槽 → 三步；（无卡）`五槽 + 工具层推演` 并记「候选卡」。
 
-**候选卡清单（gap）**：童工/未成年工、雇主工会/NLRA、移动房屋园、租客组织、欺诈定价、公用事业、家修承包、生物识别、健康数据、儿童数据、平台内容下架/版权、送达/时效/上诉、许可牌照 —— 见 `CHANGELOG.md`。
+**候选卡清单（gap）**：移动房屋园、租客组织、欺诈定价、公用事业、家修承包、生物识别、健康数据、儿童数据、平台内容下架/版权、送达/时效/上诉、许可牌照 —— 见 `CHANGELOG.md`。
