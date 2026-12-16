@@ -1,6 +1,6 @@
 # Tests — how to run and score
 
-> **Note (v0.8.6):** the pack ships **62 cards** (US-01…US-62; every card has five slots + three ordered actions), a no-card playbook (`protocols/next-step-protocol.md`), **51-jurisdiction state base cards** (8 cells + deposit five slots on every card; deposit samples 51/51) with **50 city overlays**, and a tag → subtopic index. The baselines below were run on v0.6.0–v0.6.3 card logic, except the **v0.8.5 regression (2026-12-17)**, which is the current baseline for the v0.8.x pack. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
+> **Note (v0.8.7):** the pack ships **62 cards** (US-01…US-62; every card has five slots + three ordered actions), a no-card playbook (`protocols/next-step-protocol.md`), **51-jurisdiction state base cards** (8 cells + deposit five slots on every card; deposit samples 51/51) with **50 city overlays**, and a tag → subtopic index. The baselines below were run on v0.6.0–v0.6.3 card logic, except the **v0.8.5 regression (2026-12-17)**, which is the current baseline for the v0.8.x pack. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
 
 ## What's here
 

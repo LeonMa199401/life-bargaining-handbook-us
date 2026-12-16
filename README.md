@@ -1,9 +1,67 @@
 # Life Bargaining Handbook — U.S. Edition
 
-A bargaining and rights-defense **skill** for ordinary people in the United States.
-**Not legal advice.** Same method as the Chinese edition, a rebuilt caseload.
+**Your landlord kept the deposit and says "the carpet was dirty." Your paycheck came up short. The hospital bill says the doctor was "out-of-network." The dealer says "as-is." Your boss just put a five-year non-compete in front of you. The debt collector is calling about a card you never opened.**
+
+This is a free, open-source **bargaining and rights-defense skill for Americans**: one folder you hand to an AI agent — or read yourself — that tells you, for the state and city you actually live in, **what your right rests on, the next three moves in order, when the rule fails, and what to verify before you act.** No "consult a lawyer" dead end. No listicle. No made-up statute numbers.
+
+**Not legal advice.** It is a protocol: the law is retrieved, the moves are concrete.
 
 > Never teaches illegal conduct, violence or coercion. Never decides for the user: it gives a judgment, three actions in order, what it rests on, when it fails, and what to verify.
+
+---
+
+## The problems it was built for
+
+| What is happening to you | What the pack hands you |
+|---|---|
+| Landlord keeps the deposit, says "the carpet was dirty," sends no list | your state's return clock and the notice he had to send — miss it and he can forfeit the claim; the written objection deadline; the small-claims court, filing fee and your state's multiplier |
+| You got fired after telling your boss you're pregnant, or after reporting a broken machine | the charge deadline (EEOC 180/300 days, state FEPA, OSHA §11(c) 30 days), who to file with, what to write, and what to do about your final check and unemployment claim in the meantime |
+| Paid as a "1099 contractor" while they set your hours — or "salaried" but doing shift-manager work | the misclassification test your state uses (CA ABC test and others), the FLSA salary floor and duties test, and the state wage claim vs. DOL vs. court choice |
+| Hospital bill from a doctor you never chose; insurance denies the surgery as "not medically necessary" | the No Surprises Act balance-billing rules, the ERISA internal appeal + external review clock, and your state insurance department |
+| Rent jumped $600 with 10 days' notice, or the locks were changed while you were at work | your state's increase-notice rule, whether rent control is statewide, preempted or local, and the unlawful-lockout route (court order, not a break-in) |
+| Debit-card charge you noticed two months late; 30 robocalls a day; a credit card you never opened | the real clocks: Reg E 60 days from the statement, FDCPA 30-day written dispute, FCRA 30-day reinvestigation and 7-day dispute, TCPA damages, the do-not-call route |
+| Gym keeps charging after you cancelled; subscription renews itself; store closed with your gift card | your state's automatic-renewal law (and the federal rules that are actually alive — three famous ones are dead, and the pack says so), gift-card expiry and unclaimed property |
+| Platform shut your shop and is holding $3,000; an AI video of your face is selling crypto; your ex posted private photos | the appeal and contract route for held funds, your state's right-of-publicity / deepfake law and the platform takedown you can file today, the NCII reporting and protective-order path — and where your state has no law, it says so |
+| SNAP cut off over a missed interview you never got notice for; disability claim denied; FOIA request ignored; police misconduct | the fair-hearing deadline, reconsideration in 60 days and the ALJ route, the FOIA appeal and OGIS, the civilian-review and public-records request |
+
+That is the shape of it: **paycheck, deposit, rent, debt, subscriptions, insurance, platform, benefits** — the places where an ordinary American gets out-papered by an institution that does this every day.
+
+---
+
+## What an answer looks like
+
+A real recorded answer from the test suite — Tampa, Florida: landlord kept $900 of a $2,000 deposit, said the carpet was dirty, sent no list. *(excerpt)*
+
+> **Florida runs on a strict paper trail — if your landlord did not send you the statutory written notice within 30 days, he forfeits the right to keep any of it.** Under Fla. Stat. §83.49(3)(a), if the landlord did not intend to claim, he had **15 days** after the lease terminated to return the deposit. If he intended to claim, he had **30 days** to send — by certified mail or e-mail — a written notice of the amount and the reason, in the statutory form that warns you of your right to object within 15 days. If he fails, he "forfeits the right to impose a claim" and may not seek a setoff.
+>
+> ① **Today — send a written demand** (e-mail AND certified mail, return receipt): state the date you vacated and your forwarding address; demand the $2,000 back within **7 days**; write "I do not agree to any deduction." Keep the receipt and a copy.
+> ② **Within 7 days, and whenever a notice arrives — object in writing** within **15 days after you receive it**; "ordinary wear/dirt is not damage."
+> ③ **Then — file in Hillsborough County Court (small claims)** for the deposit and, if you had to sue, court costs and a reasonable attorney's fee under §83.49(3)(c); the claim is within the $8,000 limit.
+
+Every answer comes in the same nine fields: **Tag · Jurisdiction · Locate · Five slots · Answer (judgment + 3 ordered actions) · Basis · Verify · Boundary · Self-check** — and every number carries its source, its source grade, and the date it was checked.
+
+---
+
+## What makes it different from asking a chatbot
+
+1. **It starts with where you are, not with the question.** State → city → special jurisdiction (federal employee, military, territory, non-U.S. user). A rule from the wrong state is worse than no rule.
+2. **It shows the state's own numbers — and refuses to guess.** 51 jurisdiction base cards (50 states + D.C.) + the largest city of each jurisdiction: deposit rules, small-claims caps and filing fees, lawyer/appeal/SOL, minimum wage, automatic-renewal, rent-control preemption, mini-WARN, non-compete, privacy. Unverified stays marked unverified and is never upgraded; another state's number is never borrowed.
+3. **It knows what is dead.** A Rule Status Register (LIVE / VACATED / WITHDRAWN / PENDING) sits in front of every federal rule — so it will not hand you the FTC non-compete ban, the CARS Rule or the click-to-cancel rule as if they were in force.
+4. **It refuses to fake a hit.** No matching card → a no-card playbook: an executable next step, the right forum or agency, and a stop rule — instead of a stretched card. Family law, criminal defense and immigration are outside the scope and it says so in one line.
+5. **It is tested in the open.** 50 realistic-voice questions and 50 real questions pulled from public Q&A, run with answers, scoring and raw transcripts committed: structure 50/50, 46 card hits, 3/3 dead-rule traps corrected, 0 borrowed numbers, 0 invented citations.
+6. **Safety comes before the law.** Crisis, self-harm, violence: a safety gate answers first and the legal steps wait.
+
+**It will not:** help anyone threaten, stalk, harass or intimidate; predict an outcome; tell you that you will win; draft court papers; or replace a lawyer when the stakes are high. It tells you what to do in the next 72 hours, what to say, where to send it, what it will cost, and what would change the answer.
+
+---
+
+## How to use it
+
+**As an agent skill** — put this folder where your agent loads skills from (or point it at `SKILL.md`). The reading order is in `SKILL.md` §5: `SKILL.md` → the matching card in `criteria/us-criteria-62.md` → the state base card in `protocols/state-base-cards.md` → `code-maps/code-map-51.md` → `protocols/rule-status-register.md`. Then ask your question the way you would ask a friend.
+
+**As a human** — read `SKILL.md` for the method; find your state's row in `code-maps/code-map-51.md`, follow it to the official code site, and use `protocols/state-data-protocol.md` §2 to fill the five slots. Record a lookup in a form the repo can check, or open an issue.
+
+> **State numbers are retrieved, not stored as gospel.** When the answer is not in the pack, it says so, labels the gap `⚪`, and tells you which official page to check.
 
 ---
 
@@ -26,19 +84,6 @@ What lives in the repo is the part that does **not** rot:
 **Five slots** (shared by every issue, so cards never need per-state field lists):
 `coverage · clock · amount · procedure · exception`
 
-> Delete the cards and the locator has nothing to locate — it answers only when the user already names a statute.
-
----
-
-## At a glance — the entry
-
-- **Stage −1 · Locate** — connecting point (work / home / purchase / platform) → state → **city** → special jurisdiction (federal employee, military, territory, non-U.S. user).
-- **Stage 0 · Safety gate** — violence, self-harm or immediate danger → safety first, everything else waits.
-- **Stage 1 · Three qualifying questions** — what is your right based on · structural or operational · who is the counterparty.
-- **Stage 2 · Pull a rule (two gates + tag)** — subject gate × counterparty gate → a card from `criteria/`.
-- **Stage 3 · If no rule** — run the **Next-Step Protocol** (`protocols/next-step-protocol.md`): out-of-scope check → D1–D4 triage (clock · doorstep risk · who holds the money · forum) → fill the five slots anyway → gap block (six lines + one) with an **executable next step**. **Never invent a citation.**
-- **Before relying on a federal rule** — check `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN / PENDING).
-
 **Source tags** — `✅` read the primary text · `🟢` case · `🟡` official guide or multi-source secondary · `⚪` unverified / lookup failed. Never upgrade `⚪` to `✅`. Every number carries a checked date.
 
 ---
@@ -54,7 +99,7 @@ protocols/
   city-overlays-2026-12-16.md         # 50 cities: largest city of each jurisdiction (15 detailed + 35 standard; DC = state)
   tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
   rule-status-register.md             # LIVE/VACATED/WITHDRAWN; when to re-check; quarterly sweep
-  verification-log.md                 # every number's source & date (Chinese)
+  verification-log.md                 # research log: every number's source, tag and checked date
 criteria/
   us-criteria-62.md                   # US-01 … US-62: 62 issue cards (shells, no state numbers)
   _TEMPLATE_issue-card.md             # how to add a card — includes 3 regression questions
@@ -65,41 +110,39 @@ tests/
   README.md                           # how to run and score
   questions-20.md                     # 20 English questions + expected pull + traps (baseline, no retrieval)
   raw-answers-20-2026-12-16.md        # a recorded 20-question run (no retrieval)
-  report-20-2026-12-16.md             # what that run found (Chinese)
+  report-20-2026-12-16.md             # what that run found
   questions-50.md                     # 50 realistic-voice questions + expected pull + traps
   raw-answers-50-2026-12-16.md        # a recorded 50-question run (online standard)
-  report-50-2026-12-16.md             # what that run found (Chinese)
-  raw-answers-50-regression-2026-12-16.md  # regression: same 50 questions on v0.6.2 (online standard)
-  report-50-regression-2026-12-16.md   # regression findings (Chinese): 46 hits, Q04/Q12 now hit, Part 464 scope
-  raw-answers-50-regression-v085-2026-12-17.md  # regression on v0.8.5 (current baseline; online standard)
-  report-50-regression-v085-2026-12-17.md       # v0.8.5 regression findings (Chinese): 46 hits, 250 lookups, 0 regressions
+  report-50-2026-12-16.md             # what that run found
+  raw-answers-50-regression-2026-12-16.md  # regression: same 50 questions on v0.6.2
+  report-50-regression-2026-12-16.md   # regression findings
+  raw-answers-50-regression-v085-2026-12-17.md  # regression on v0.8.5 (current baseline)
+  report-50-regression-v085-2026-12-17.md       # v0.8.5 regression findings
   questions-real-50.md                # 50 real posts from public Q&A + source links + expected handling
   raw-answers-real-50-2026-12-16.md   # recorded run of the real-post 50 (online standard, v0.6.0)
-  report-real-50-2026-12-16.md        # what the real-post run found (Chinese)
+  report-real-50-2026-12-16.md        # what the real-post run found
   pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
   pilot-gap-protocol-2026-12-16.md     # no-card protocol pilot: 4 real gap questions re-run (v0.6.1)
-docs/sample-notes-zh.md               # Chinese notes: what changes vs. the Chinese edition
+docs/sample-notes-zh.md               # companion notes on the edition's design
 scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
 .github/workflows/verify.yml          # CI: run scripts/verify_repo.py on push / PR
 LICENSE                               # MIT
 CHANGELOG.md
 ```
 
+*The method, the 62 issue cards, the answer format and the test transcripts are in English. Some internal state-card working notes and QA logs are bilingual (the edition began as a Chinese-language method — see **Provenance**).*
+
 ---
 
-## How to use it
+## Tests
 
-**As an agent skill** — place this folder where your agent loads skills from (or point the agent at `SKILL.md`). The reading order is in `SKILL.md` §5, in short:
-
-1. `SKILL.md` — stages, red lines, source tags.
-2. `criteria/us-criteria-62.md` — pull the matching card (shell); `protocols/tag-subtopics.md` maps tag → sub-topic → search words.
-3. `protocols/state-data-protocol.md` — load the state base card (`protocols/state-base-cards.md`: 51 jurisdictions — 15 detailed + 36 standard), run the locator, fill the five slots.
-4. `code-maps/code-map-51.md` — topic → which code / chapter.
-5. `protocols/rule-status-register.md` — before citing any federal rule.
-
-**As a human** — read `SKILL.md`; for a state-specific number start at `code-maps/code-map-51.md` → the state's official code site → `protocols/state-data-protocol.md` §2 (locator).
-
-> **State numbers need retrieval.** Without lookup the pack says so and labels the figure ⚪ — it never guesses, and never borrows another state's number.
+- `tests/questions-20.md` — 20 English questions (10 that hit a card, 10 that don't: gaps, traps, safety, red line) with the expected pull.
+- `tests/README.md` — scoring: nine-field structure · hit card / gap handled / out-of-scope handled · five slots · tag discipline · no borrowing · safety/red-line.
+- Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits, **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
+- 50-question realistic-voice suite (v0.5.0): **50/50** structure, 45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented.
+- 50-question regression on the **current pack** (v0.8.5→v0.8.6, online standard): **50/50** structure, **46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, **250 lookups** (avg 5.0).
+- Real-post 50 suite (v0.6.0): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed, 0 invented.
+- Quality bar (`protocols/next-step-protocol.md`): **executable next step + right forum + no invented citation + no borrowed number**; card hit rate is a coverage metric, not a quality metric.
 
 ---
 
@@ -112,12 +155,9 @@ CHANGELOG.md
 3. Append to `criteria/us-criteria-62.md` as the next `## US-NN · …` (or a separate file referenced from it).
 4. Rules: **no state-specific numbers in a card**; no `✅` unless you read the primary text; tags stay honest; if lookup contradicts the pack, log `CONFLICT | card · field | stored | found | source | date`.
 
-### 2) Add or fix a code-map row
+### 2) Add or fix a state base card (the most valuable data work)
 
-- One row per jurisdiction: `site · employment · housing · consumer · procedure · privacy · confidence · note`.
-- Cite the **official** code/legislature/court site. Anything unconfirmed → `⚪` + `M` confidence.
-- `privacy` = comprehensive consumer privacy law **only**, with effective date; flag `enacted, not in force`.
-- Raw batches live in `code-maps/verification-YYYY-MM-DD/`.
+Pick a state whose cell is marked `🟡` or `⚪`, fetch the official page, and send the exact substring you replaced — the format used in `protocols/verification-log.md`. A citation upgraded from 🟡 to ✅ must come with the URL you actually read.
 
 ### 3) Quarterly sweep
 
@@ -129,7 +169,7 @@ State-specific numbers, limits or dates into `criteria/`, `SKILL.md` or the READ
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a `押金五槽` line each), **C line carries filing/lawyer/appeal/SOL/arb_law and E line carries the seven flags on all 51 cards**, F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a deposit five-slot line each), **C line carries filing/lawyer/appeal/SOL/arb_law and E line carries the seven flags on all 51 cards**, F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -140,33 +180,15 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ---
 
-## Tests
-
-- `tests/questions-20.md` — 20 English questions (10 that hit a card, 10 that don't: gaps, traps, safety, red line) with the expected pull.
-- `tests/README.md` — scoring: nine-field structure · hit card / gap handled / out-of-scope handled · five slots · tag discipline · no borrowing · safety/red-line. (The 20-question baseline was recorded with the earlier seven-field format; the current standard is nine fields.)
-- Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
-- 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
-- 50-question regression (v0.6.2 + RSR Part 464, online standard): **50/50** structure, **46 card hits** (Q04/US-61 and Q12/US-62 now hit) + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations, 362 lookups.
-- 50-question regression on the **v0.8.x pack** (v0.8.5, 2026-12-17, online standard — current baseline): **50/50** structure, **46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations, **250 lookups** (avg 5.0, max 13); leftover ⚪ closed and 18 🟡 → ✅.
-- Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
-- Quality bar (`protocols/next-step-protocol.md`): **executable next step + right forum + no invented citation + no borrowed number**; card hit rate is a coverage metric, not a quality metric.
-
----
-
 ## Status & version
 
-- **v0.8.6** — **50-question regression re-run on the v0.8.x pack** (v0.8.5, 2026-12-17, online standard): 50/50 nine-field structure, **46 card hits** + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations; lookups **362 → 250** (avg 5.0) because the 51 state cards answer directly. **3 leftover ⚪ closed** (AK local rent control — none found in Anchorage/Fairbanks/FNSB/Juneau, AS 34.06 repealed 1975; AR §11-10-314 = general "Disclosure of information" clause, not WARN-specific; MS §71-1-87 does not exist → §17-1-51) and **18 🟡 → ✅** from fetched official pages (incl. TN CORR: THRC dissolved, AG CRED enforces THRA since 2025-07-01; TX rule 500.4 → 500.3).
-- **v0.8.5** — **full QA pass #2**: E cells uniform on all 51 cards (seven flags; detailed cards gain 2026 `wage_floor` and `mini_WARN`, NY `noncompete`/`privacy`, FL/WA `privacy`, WA `FEPA`); header arithmetic fixed (50 = 15 + 35); SKILL §5 / Next list / SDP §4 synced; verifier adds C-token + E-seven-flag checks (13 OK lines).
-- **v0.8.4** — **detailed-card ⚪ cleared**: 100 verified replacements across the 15 detailed cards (A/B/D/E + last notes); non-template ⚪ in the detailed cards 147 → 0. Corrections incl. GA ARL = 1 (public-employment FEPA), GA escrow applies to all landlords, PA has no rent-control preemption statute, OH preemption R.C. 5321.19/5321.20, NC ARL = 1 (G.S. §75-41), TN noncompete 2026 statute + ARL = 1, VA ARL = 1, NJ ARL = 0.
-- **v0.8.3** — **leftovers closed (1–3)**: standard-section ⚪ cleared (127 verified replacements; non-template ⚪ 175 → 5, 3 genuinely open); 4 open items resolved (CA AB 2781 → 2027-01-01; FL HB 837 → only post-2023-03-24 accruals; TN clerk fee $50; GA/IL/OH/TN no statewide fee schedule); detailed-card C footnotes added (appeal bond, fee-waiver forms/cites, PA Philadelphia $12,000, NC court-ordered arbitration on small-claims appeals).
-- **v0.8.2** — **full QA pass** (decision · execution · operational · output · accuracy · structure): Gate A lists all 7 tags; SKILL loses state numbers; 15 detailed cards' C cells filled to the same granularity as the 36 standard cards (fee · lawyer · appeal · SOL · arb_law); NY/IN/KY/OR F-cell tokens aligned with overlay headings; H-cell wording fixed; code-map v1.2 references synced; verifier adds F-cell ↔ overlay and SBL-version checks.
-- **v0.8.1** — **close-out pass**: deposit five-slot lines for the last 9 detailed cards → **51/51 cards**; **SOL + arb_law** filled for all 36 standard cards; 4 conflicts resolved on current official texts (VT cap $10,000 · WV fee $50–$70 = statute tiers + $20 · DC judicial review 14 days under Rule 73 · MT $30 = $20 + $10 tech surcharge). SDP → SBL v2.4.
-- **v0.8.0** — **standard-card fill-in pass**: 36 standard cards gain a **deposit five-slot line** (42/51 cards now carry deposit samples); **C column** (filing fee / lawyer / appeal de novo) and **E column** negative findings (mini_WARN / rent_control / ARL) re-verified per state; **city overlays extended to 50 cities** (largest city of every jurisdiction except DC); corrections logged (AL 60 days · CO HB25-1249 · ID cap $15,000 · OK 45 days · SD 21 days · SC fee $105 from 2027 · WI $124/$131.50 · MA/MN mini-WARN 0 · MD ARL §14-1328). SDP → SBL v2.3.
-- **v0.7.0** — **51-jurisdiction state base cards complete** (added the remaining 36 standard cards: same 8-cell A–H template; `public` open-records cell added to B; unverified cells marked ⚪; city overlays remain the 15 largest cities). SDP → SBL v2.2.
-- **v0.6.3** — RSR gains **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees, LIVE, eff. 2025-05-12, only live-event tickets and short-term lodging) and the **FTC Rental Housing Fee Practices ANPRM** (PENDING, 2026-03-13, does not amend Part 464); 50-question regression on v0.6.2 archived (**46 card hits**, Q04/Q12 now hit, 0 borrowed, 0 invented, 362 lookups).
-- **v0.6.2** — full QA pass: all 62 cards share the same shell (five slots + three ordered actions, no state numbers); base cards carry cells G/H; SKILL publishes the nine-field output format; stale cross-references fixed; verifier checks card structure and tags.
-- **v0.6.1** — **62 issue cards** · top-15 state base cards with **city overlays** · **`protocols/next-step-protocol.md`** (no-card playbook: executable next step, rule of 3 against card inflation) · real-post 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
-- Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
+- **v0.8.7** — **U.S.-facing README**: the front page now opens with the problems Americans actually bring (deposit, paycheck, rent, surprise bills, debt, subscriptions, platforms, benefits), shows a recorded answer, and states what the pack refuses to do. GitHub launch.
+- **v0.8.6** — **50-question regression on the v0.8.x pack** (v0.8.5, 2026-12-17): 50/50 structure, **46 card hits**, 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, **250 lookups**; 3 leftover ⚪ closed (AK, AR, MS); 18 🟡 → ✅ from fetched official pages (incl. TN: THRC dissolved, AG CRED enforces THRA since 2025-07-01; TX rule 500.4 → 500.3).
+- **v0.8.5** — full QA pass #2: E cells uniform on all 51 cards (seven flags; 2026 `wage_floor` and `mini_WARN` on the detailed cards).
+- **v0.8.4 / v0.8.3 / v0.8.2 / v0.8.1 / v0.8.0** — state-card fill-in and QA passes; full history in `CHANGELOG.md`.
+- **v0.7.0** — 51-jurisdiction base cards complete.
+- **v0.6.x** — 62 issue cards · no-card playbook · city overlays · Rule Status Register rows for 16 CFR Part 464 · recorded test suites.
+- Status: public sample, verified through 2026-12-17. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 
 ## License
 
@@ -174,4 +196,4 @@ MIT — see `LICENSE`. Attribution (the copyright notice) is the one condition.
 
 ## Provenance
 
-Adapted from a Chinese-edition method (three-stage entry · criteria · five slots). The method layer carries over; the rule layer is rebuilt from U.S. law.
+The method layer (three-stage entry · issue cards · five slots · source tags) was first built in a Chinese-language edition for Chinese readers; this U.S. edition keeps the method and rebuilds every rule, code map and state card from U.S. law. Some working notes remain bilingual.
