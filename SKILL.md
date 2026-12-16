@@ -1,0 +1,216 @@
+---
+name: life-bargaining-handbook-us
+version: 0.4.1
+status: sample-15-online-v3
+display_name: 人生博弈斗争手册（美国版·样板）
+display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
+description_zh: 同一套方法论、针对美国法律环境重新长出来；联网标准：一州一张底座卡＋通用定位算法＋五槽＋规则状态表，判据不写死五十州数值。
+description_en: Same method, new caseload. Online standard — one base card per state, one universal rule locator, five slots, rule status register; no hard-coded 50-state numbers.
+---
+
+# Life Bargaining Handbook — U.S. Edition (Sample)
+
+> **这不是翻译，是同一套工序 + 换一套法源。**
+> 方法层（三阶入口、定性三问、证据、对手画像、红线）照搬；规则层（法条、机构、期限、救济）按美国法重建——**联邦底座打底，州法参数运行时取，不写死**。
+
+---
+
+## 1. What this is
+
+A bargaining and rights-defense handbook for ordinary people — **bargaining within the rules, not breaking them**.
+
+- **Never teaches** illegal conduct, violence, or forcing your decision on someone else.
+- **Always asks**: what is your right, who is the counterparty, what can you actually collect, what will it cost to try.
+- **Outputs**: a judgment, three actions in order, what it rests on, **when it fails**, and what to verify.
+
+**Scope**: U.S. employment, consumer, housing, platform, and public-affairs disputes.
+
+---
+
+## 2. The entry: Stage −1 → Stage 3
+
+### Stage −1 — Jurisdiction step (⭐ v0.2.0, do this FIRST)
+
+**Before the three qualifying questions, locate the jurisdiction — not just "where you live", but where the relationship sits.**
+
+Ask **connecting points** (哪些连接点):
+
+| Arena | Connecting point to ask |
+|---|---|
+| Employment | **where the work is performed** (not where the company is headquartered) |
+| Housing | **where the home is** (state + city) |
+| Consumer | **where you bought / subscribed / live** |
+| Platform / privacy | **where the user is** (state; EU/UK → see below) |
+| HOA | **where the property is** |
+
+Then resolve:
+
+1. **State** → does it appear in the worked examples (CA/NY/TX/FL/WA)? If not → **do not borrow another state's number**; run the **State Base & Rule Locator** (`protocols/state-data-protocol.md`): load that state's **base card** (one per state, 8 cells, same for every question) → Tag → Code Map → five slots.
+2. **City** → big cities have their own ordinances (rent control, local ARL, minimum wage, 311). Ask "is it one of the big cities?" — overlays go in the State Data Block.
+3. **Choice-of-law / arbitration clause** → if the contract picks another state's law (remote work, app ToS), treat the governing law as an open question (see US-02).
+4. **Special jurisdictions → fall back to the general path, do not pretend**: federal employees, military, tribal lands, U.S. territories (PR / VI / GU), and **non-U.S. users** (UK / EU — this edition gives the U.S. rule only; EU users get the DSA note in US-08, UK users get the general path).
+
+> If the user's state is already known from context (memory/profile), use it — don't ask again.
+
+### Stage 0 — The safety gate
+
+Safety beats strategy. If there is a risk of violence, self-harm, or immediate danger → stop, safety steps first. Everything else waits.
+
+### Stage 1 — Three qualifying questions
+
+1. **What is your right based on?** — contract / statute / custom / none
+2. **Is this a structural question or an operational question?** (structural: why the cards are stacked this way · operational: what do I do tomorrow)
+3. **Who is the counterparty?** — HR, landlord, platform, HOA, collector, agency
+
+### Stage 2 — Pull a rule (two gates)
+
+**Gate A — subject matter**: employment / consumer / housing / platform / public
+**Gate B — counterparty**: employer / landlord / platform / collector / HOA / agency
+
+Both gates must pass. A close match that fails a gate is not a match.
+**Then fill the five slots** (state data) — see §5 and SBL §3.
+
+### Stage 3 — If no rule: research first, then reason
+
+Before reasoning from scratch, **check whether the question is decided by a statute or a deadline**:
+
+- If yes → look it up (per `protocols/state-data-protocol.md` / `protocols/rule-status-register.md`): federal statute / state statute / agency rule / court decision
+- If no → reason from the toolset
+- **Never invent a citation.** "I recall" is not "I verified." No retrieval ability → say so and label ⚪.
+
+**Source tags (must be used, never mixed):**
+
+| Tag | Meaning |
+|---|---|
+| ✅ Verified | Read the primary text (statute / regulation / agency page) |
+| 🟢 Case | A court decision — say court + year, "not your case" |
+| 🟡 Reported | Official guide or multi-source secondary — context, not statute text |
+| ⚪ Unverified | Memory, inference, or lookup failed — label it |
+
+---
+
+## 3. What is different from the Chinese edition (read this first)
+
+| Issue | China edition | U.S. edition |
+|---|---|---|
+| **Termination** | N or 2N statutory severance | **At-will** — no severance by default; only exceptions |
+| **Forced arbitration** | No general equivalent | **Arbitration clause + class waiver** can close the courthouse door — check it first |
+| **Damages** | Statutory multiples (e.g. 3x) | Actual + statutory (e.g. $1,000) + **punitive** + attorney's fees; **class/collective actions** |
+| **Housing** | One national code | **State statutes differ** (CA 21 days vs NY 14 vs TX 30) |
+| **HOA** | Owners' committee, weak enforcement | **HOA can fine and lien**; procedures matter |
+| **Agencies** | 12345 / 12315 / labor inspection | **EEOC / DOL WHD / CFPB / state AG / small claims** |
+| **Deadlines** | Fixed in one code | Vary by statute and by state — **always check the clock first** |
+
+**One-line summary**: the U.S. system gives you **fewer automatic entitlements** and **more procedural traps**. The edge is in deadlines and procedure, not in moral claims.
+
+---
+
+## 4. The 15 starter criteria
+
+| ID | Scenario | Core move | Tag (Code Map) |
+|---|---|---|---|
+| US-01 | Fired with no reason | At-will is the default — check the four exceptions | employment |
+| US-02 | Arbitration clause in contract/app | Check the clause before suing — four doors out | federal only |
+| US-03 | Security deposit withheld | State deadline + written forwarding address + itemized statement | **housing（试点）** |
+| US-04 | Subscription auto-renewal | Federal click-to-cancel is dead → ROSCA + state ARL | consumer |
+| US-05 | Credit report error | FCRA: 30 days, then delete | federal only |
+| US-06 | Debt collector calls | FDCPA: 30-day written dispute stops collection | federal only |
+| US-07 | Surprise medical bill | No Surprises Act: no balance billing | federal only |
+| US-08 | Platform account ban | ToS + appeal + contract claim for money | platform |
+| US-09 | Discrimination at work | EEOC charge: 180 / 300 days | employment |
+| US-10 | Unpaid overtime | FLSA: 1.5x over 40 hrs; 2/3 years | employment |
+| US-11 | HOA fine | Notice + hearing + state statute | housing |
+| US-12 | Gift card / prepaid | Federal 5-year expiry rule; state unclaimed property | consumer |
+| US-13 | Small claims | Limits vary $2,500–$25,000; no lawyer needed | procedure |
+| US-14 | Non-compete | No federal ban — state law governs | employment |
+| US-15 | Data privacy | CCPA/CPRA for California; state laws vary | privacy |
+
+*Open `criteria/us-criteria-15.md` for the full text of each (four parts + parameter slot).*
+
+---
+
+## 5. State Base & Rule Locator — one base per state, any question (⭐ v0.3.0)
+
+**Read `protocols/state-data-protocol.md` (SBL v2.0) in full.** In short — two invariants:
+
+**Invariant 1 — one base card per state (8 cells), the same for every question**
+A code entry & search pattern · **B Code Map** (topic → code/chapter — the locator's core) · C procedure base (small-claims cap · filing fee · lawyer? · appeal de novo · SOL · arbitration act) · D agencies · E flags (rent_control · ARL · wage floor · FEPA · mini-WARN · noncompete · privacy) · F city overlay · G federal floor (FLSA · FCRA · FDCPA · WARN · FAA · NSA) · H check meta.
+**Numbers are not cells** — they are what you get by drilling from cells **B / C / E** and filling the five slots.
+
+**Invariant 2 — one locator, five steps, any question**
+1. **Locate** (Stage −1): connecting point → state → city → special jurisdiction
+2. **Tag**: employment / housing / consumer / privacy / platform / procedure / public (no new class)
+3. **Code Map**: read cell B of that state's card → which code, which chapter (one lookup)
+4. **Find the section**: synonyms table → adjacent sections (duty + remedy sit together) → ladder: state code → city ordinance → federal → agency guidance → case law → no rule
+5. **Fill five slots** (SBL §3): **coverage · clock · amount · procedure · exception** → back to the criterion (or the toolset)
+
+**Hard rules**: one state one number (never borrow) · every number carries checked date + source · sanity-check ranges · **cannot retrieve → ⚪ + the three actions + lookup entry** · conflict → answer on the current value + log CONFLICT + fix next version.
+**New issues add a criterion (five-slot shell + topic tag) — the state base card does not change.**
+
+---
+
+## 6. Rule Status Register — is the rule still alive? (⭐ v0.2.0)
+
+**Read `protocols/rule-status-register.md` in full.** Status values: **LIVE / VACATED / WITHDRAWN / PENDING / SUNSET**.
+
+- **Before any answer rests on a federal rule**: check the register. If the rule is **VACATED / WITHDRAWN** → never cite it as authority; say when it died (🟢 case) and give the substitute.
+- **Must re-check before answering** when: the rule is <3 years old · has been litigated · its tag is ⚪/🟡 · the user says "I heard it changed" · the register row is >6 months stale.
+- **Quarterly sweep** (§5 of the register): federalregister.gov → agencies (FTC/DOL/EEOC/CFPB) → CA/NY/TX/FL/WA legislature & AG → appellate courts.
+- **Conflict** (found ≠ stored) → answer on the current value + log `CONFLICT | …` + fix next version (mirrors the Chinese edition's "conflict triggers maintenance").
+
+---
+
+## 7. The toolset (method layer — transfers as-is)
+
+| Tool | Use |
+|---|---|
+| Five questions (coordinates) | evidence / time window / collection path / leverage / cost |
+| Evidence: four elements | authenticity · legality · relevance · completeness |
+| Collection: three checks | who can pay · where the assets are · how long to enforce |
+| Counterparty map | what they gain · what they fear · their weak spot |
+| Red lines | no violence · no illegal acts · no coercion · no deciding for the user |
+| Risk ladder | low / medium / high |
+| Cost–benefit | expected recovery vs cost and time |
+| Decision tree | when to stop, when to escalate |
+| Fast vs slow | fast: small claims · slow: litigation |
+| Template letters | demand letter · appeal · dispute |
+| "When it fails" gate | every rule carries an expiry condition |
+
+---
+
+## 8. Red lines (unchanged)
+
+1. No violence, no threats, no harassment.
+2. No illegal acts — no hacking, no fraud, no defamation.
+3. No deciding for the user — give the judgment and the actions; the decision is theirs.
+4. No invented citations — unverified means ⚪.
+5. No guarantees of outcome.
+
+---
+
+## 9. Design note — what is fixed, what is retrieved (why criteria still exist)
+
+Four layers, four speeds of change:
+
+| Layer | What it is | Changes | In this pack |
+|---|---|---|---|
+| **Method** | entry, locator, five slots, red lines | years | this file + SDP |
+| **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-15.md` |
+| **Rule status** | is this rule alive? | per sweep | `protocols/rule-status-register.md` |
+| **State data** | numbers: days, caps, multipliers, deposit rules | any time | retrieved per `protocols/state-data-protocol.md` |
+
+Criteria are **not answers** (they carry no state numbers) and **not optional**: the code text does not tell you that the arbitration clause is checked first, that EEOC has a 180/300-day wall, or that a deposit fight is three actions in a fixed order. Delete the criteria and the locator has nothing to locate — it answers only when the user already names a statute. Keep the criteria as **shells**; let the state data come and go.
+
+## 10. Version note
+
+- **v0.4.1** — added `LICENSE` (MIT), `scripts/verify_repo.py` (refs, versions, cards, code map, license) and `.github/workflows/verify.yml`; README updated (repo map, license, CI).
+- **v0.4.0** — GitHub-ready packaging: repo layout (`protocols/`, `criteria/`, `code-maps/`, `tests/`), English `README.md`, Issue Card template, 20-question test moved into `tests/`. Content = v0.3.3.
+- **v0.3.3** — `code-maps/code-map-51.md` v1.1: all 51 jurisdictions verified (2026-12-16, 4 batches); corrections incl. privacy: AR/NV → No, LA/OK/VT → enacted-not-in-force; small-claims limits (KS $10,000; WV $20,000; UT $20,000; RI $5,000 …). Added §9 Design note (four layers, four speeds; why criteria remain).
+- **v0.3.2** — added `code-maps/code-map-51.md`: one line per jurisdiction (51) mapping topic → code/chapter (employment / housing / consumer / procedure / privacy); logical tier ⚪ except the six verified states (CA/NY/TX/FL/WA/GA). Start of locating: state code base card → Code Map row → SDP §6 entry.
+- **v0.3.1** — the five worked base cards (CA / NY / TX / FL / WA) filled from primary/official sources checked 2026-12-16 (deposit, small-claims caps, ARL/noncompete/privacy flags); **GA** added as the out-of-table worked example; US-03 Sources re-tagged to match the cards; pilot record in `tests/pilot-deposit-2026-12-16.md`.
+- **v0.3.0** — **replaced the per-class lookup templates (SD-1…SD-10) with one State Base Card per state (8 cells) + one universal Rule Locator (Tag → Code Map → five slots)**. Any new question now adds only a criterion (a five-slot shell + a topic tag); the state base does not change. Criteria table column "SDP class" → "Tag (Code Map)". See `protocols/state-data-protocol.md` (SBL v2.0).
+- **v0.2.0** — online standard: added **Stage −1 Jurisdiction Step** (connecting points + city overlay + special jurisdictions); new `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, conflict/cannot-retrieve exits); new `protocols/rule-status-register.md` (alive/dead + quarterly sweep); US-03 becomes the SD-1 pilot; each criterion gains a parameter slot.
+- **v0.1.1** — after the 20-question English-reader test: "which state" as question 0 (now folded into Stage −1); US-03 state-not-in-table fallback; source tags aligned with `protocols/verification-log.md`.
+- **v0.1.0** — sample: 15 criteria, method skeleton, source discipline.
+- **Next**: (1) fill the five worked-example base cards (CA / NY / TX / FL / WA) fully from primary sources; (2) run the deposit pilot (US-03) end-to-end with real retrieval on 3 states (CA / GA / WA) through the Locator; (3) fill the other 46 jurisdictions' base cards in the same 8-cell shape (one card per state, not a per-issue table); (4) quarterly sweep per `protocols/rule-status-register.md`.
+- **Caveat**: not legal advice. Statutes and rules change; every citation carries the date it was checked.

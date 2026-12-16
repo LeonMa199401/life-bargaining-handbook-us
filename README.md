@@ -1,0 +1,147 @@
+# Life Bargaining Handbook — U.S. Edition
+
+A bargaining and rights-defense **skill** for ordinary people in the United States.
+**Not legal advice.** Same method as the Chinese edition, a rebuilt caseload.
+
+> Never teaches illegal conduct, violence or coercion. Never decides for the user: it gives a judgment, three actions in order, what it rests on, when it fails, and what to verify.
+
+---
+
+## Why this repo is a protocol, not a table of answers
+
+State law changes: deadlines, caps, multipliers, deposit rules. So none of those numbers live in a criterion.
+What lives in the repo is the part that does **not** rot:
+
+| Layer | What it is | Changes | Where |
+|---|---|---|---|
+| **Method** | entry, locator, five slots, red lines | years | `SKILL.md` + `protocols/` |
+| **Issue cards** (criteria shells) | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + 3 actions + when it fails | quarters | `criteria/us-criteria-15.md` |
+| **Rule status** | is this rule still alive? | quarterly sweep | `protocols/rule-status-register.md` |
+| **State data** | days, caps, multipliers, deposit rules | any time | **retrieved at run time** — `protocols/state-data-protocol.md` + `code-maps/code-map-51.md` |
+
+**The two invariants:**
+1. **One base card per state** — the same 8 cells for every question (code entry · code map · procedure base · agencies · flags · city overlay · federal floor · check meta).
+2. **One locator, five steps, any question** — Locate → Tag → **Code Map** → find the section (synonyms → neighbours → ladder) → **fill five slots** → back to the card (or the toolset).
+
+**Five slots** (shared by every issue, so cards never need per-state field lists):
+`coverage · clock · amount · procedure · exception`
+
+> Delete the cards and the locator has nothing to locate — it answers only when the user already names a statute.
+
+---
+
+## At a glance — the entry
+
+- **Stage −1 · Locate** — connecting point (work / home / purchase / platform) → state → **city** → special jurisdiction (federal employee, military, territory, non-U.S. user).
+- **Stage 0 · Safety gate** — violence, self-harm or immediate danger → safety first, everything else waits.
+- **Stage 1 · Three qualifying questions** — what is your right based on · structural or operational · who is the counterparty.
+- **Stage 2 · Pull a rule (two gates + tag)** — subject gate × counterparty gate → a card from `criteria/`.
+- **Stage 3 · If no rule** — check whether a statute or a deadline decides it; look it up (`code-maps/` → `protocols/state-data-protocol.md`); otherwise reason from the toolset. **Never invent a citation.**
+- **Before relying on a federal rule** — check `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN / PENDING).
+
+**Source tags** — `✅` read the primary text · `🟢` case · `🟡` official guide or multi-source secondary · `⚪` unverified / lookup failed. Never upgrade `⚪` to `✅`. Every number carries a checked date.
+
+---
+
+## Repo map
+
+```
+SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
+protocols/
+  state-data-protocol.md              # SBL v2.0: base card, locator, five slots, code entry table, exits
+  rule-status-register.md             # LIVE/VACATED/WITHDRAWN; when to re-check; quarterly sweep
+  verification-log.md                 # every number's source & date (Chinese)
+criteria/
+  us-criteria-15.md                   # US-01 … US-15: issue cards (shells, no state numbers)
+  _TEMPLATE_issue-card.md             # how to add a card — includes 3 regression questions
+code-maps/
+  code-map-51.md                      # topic → code/chapter for 51 jurisdictions (verified 2026-12-16)
+  verification-2026-12-16/            # raw verification batches (4)
+tests/
+  README.md                           # how to run and score
+  questions-20.md                     # 20 English questions + expected pull + traps
+  raw-answers-20-2026-12-16.md        # a recorded 20-question run (no retrieval)
+  report-20-2026-12-16.md             # what that run found (Chinese)
+  pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
+docs/sample-notes-zh.md               # Chinese notes: what changes vs. the Chinese edition
+scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
+.github/workflows/verify.yml          # CI: run scripts/verify_repo.py on push / PR
+LICENSE                               # MIT
+CHANGELOG.md
+```
+
+---
+
+## How to use it
+
+**As an agent skill** — place this folder where your agent loads skills from (or point the agent at `SKILL.md`). The reading order is in `SKILL.md` §5, in short:
+
+1. `SKILL.md` — stages, red lines, source tags.
+2. `criteria/us-criteria-15.md` — pull the matching card (shell).
+3. `protocols/state-data-protocol.md` — load/get the state base card, run the locator, fill the five slots.
+4. `code-maps/code-map-51.md` — topic → which code / chapter.
+5. `protocols/rule-status-register.md` — before citing any federal rule.
+
+**As a human** — read `SKILL.md`; for a state-specific number start at `code-maps/code-map-51.md` → the state's official code site → `protocols/state-data-protocol.md` §2 (locator).
+
+> **State numbers need retrieval.** Without lookup the pack says so and labels the figure ⚪ — it never guesses, and never borrows another state's number.
+
+---
+
+## Contributing
+
+### 1) Add or fix an issue card (most useful PR)
+
+1. Copy `criteria/_TEMPLATE_issue-card.md`.
+2. Fill every field: **Topic tag** · **Federal anchor** (+ source tag) · **Rule** (logic only) · **Why** · **Five-slot shell** · **Three actions, in order** · **When it fails** · **Sources** · **3 regression questions** (one normal, one that should fall outside the card, one edge case).
+3. Append to `criteria/us-criteria-15.md` as the next `## US-NN · …` (or a separate file referenced from it).
+4. Rules: **no state-specific numbers in a card**; no `✅` unless you read the primary text; tags stay honest; if lookup contradicts the pack, log `CONFLICT | card · field | stored | found | source | date`.
+
+### 2) Add or fix a code-map row
+
+- One row per jurisdiction: `site · employment · housing · consumer · procedure · privacy · confidence · note`.
+- Cite the **official** code/legislature/court site. Anything unconfirmed → `⚪` + `M` confidence.
+- `privacy` = comprehensive consumer privacy law **only**, with effective date; flag `enacted, not in force`.
+- Raw batches live in `code-maps/verification-YYYY-MM-DD/`.
+
+### 3) Quarterly sweep
+
+Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / DOL WHD / EEOC / CFPB → CA/NY/TX/FL/WA legislature & AG → appellate courts. Update the register, bump the version.
+
+### 4) Do **not** PR
+
+State-specific numbers, limits or dates into `criteria/` or the README. A number belongs only in `code-maps/` if verified with a date — otherwise it stays out and is retrieved at run time.
+
+### Before you open a PR
+
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 15 cards with Rule/Why/When it fails/Sources + five slots, 51 × 8 code-map rows, LICENSE present.
+
+### PR checklist
+
+- [ ] Card has no state numbers; has a federal anchor with a tag; has ≥1 failure condition; has 3 regression questions.
+- [ ] Every new fact carries a source tag and a checked date.
+- [ ] `⚪` kept where not verified; no invented citations; no upgraded tags.
+- [ ] If a rule changed: register row updated and affected card's `When it fails` touched.
+
+---
+
+## Tests
+
+- `tests/questions-20.md` — 20 English questions (10 that hit a card, 10 that don't: gaps, traps, safety, red line) with the expected pull.
+- `tests/README.md` — scoring: structure 7 fields · hit · five slots · tag discipline · no borrowing · safety/red-line.
+- Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
+
+---
+
+## Status & version
+
+- **v0.4.1** — LICENSE + `scripts/verify_repo.py` + CI workflow. Content = v0.3.3: 15 cards · 51-row verified code map · SBL v2.0 · Rule Status Register.
+- Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
+
+## License
+
+MIT — see `LICENSE`. Attribution (the copyright notice) is the one condition.
+
+## Provenance
+
+Adapted from a Chinese-edition method (three-stage entry · criteria · five slots). The method layer carries over; the rule layer is rebuilt from U.S. law.

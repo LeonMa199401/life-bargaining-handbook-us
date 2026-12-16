@@ -1,0 +1,40 @@
+# Changelog
+
+## v0.4.1 — 2026-12-16 · License + CI checks
+- Added `LICENSE` (MIT, 2026 Leon) and updated README license section.
+- Added `scripts/verify_repo.py`: markdown reference resolution (archived tests exempt), no pre-repo filenames, version alignment (`SKILL.md` / `README.md` / `CHANGELOG.md`), 15 criteria cards with required sections + source tags, 51 × 8 code-map rows, five-slot vocabulary, rule-status vocabulary, LICENSE.
+- Added `.github/workflows/verify.yml` (runs on push / pull_request).
+
+## v0.4.0 — 2026-12-16 · GitHub-ready packaging
+- Repo layout: `SKILL.md` · `protocols/` · `criteria/` · `code-maps/` · `tests/` · `docs/`.
+- Added English `README.md` (why-pro **protocol** not answers; at-a-glance entry; repo map; contribution guide; PR checklist; license placeholder).
+- Added `criteria/_TEMPLATE_issue-card.md` (with 3 regression questions).
+- Added `tests/README.md`, `tests/questions-20.md` (expected pulls + traps + scoring); moved the recorded 20-question run and the deposit pilot into `tests/`.
+- Content unchanged from v0.3.3.
+
+## v0.3.3 — 2026-12-16 · Code Map fully verified + design note
+- `code-maps/code-map-51.md` v1.1: **all 51 jurisdictions verified** (4 batches, raw in `code-maps/verification-2026-12-16/`); added code-site and confidence columns.
+- Corrections: AR/NV privacy → No (was wrongly Yes); LA=**LDPA 2026** (eff. 2027-01-01), OK=**OKCDPA 2026** (eff. 2027-01-01), VT=**VDPOSA 2026** (eff. 2028-01-01), AL=**APDPA 2026** (eff. 2027-05-01) flagged enacted-not-in-force; small-claims limits (KS $10,000; WV $20,000; UT $20,000; TN $25,000; RI/AZ/CT $5,000; AK $10,000; PA $12,000; NC $10,000; OH $6,000; WI $10,000→$15,000 2027-01-01 …); chapter fixes (MI MCL 408.411; ID §1-2301; ND ch.27-08.1; MT Title 25 ch.35; WV ch.21 art.5C; WY Title 1 ch.21 art.12; UT deposit ch.17; SD §43-32-6.1).
+- Added `SKILL.md` §9 Design note: four layers, four speeds (method / issue cards / rule status / state data); why cards remain as shells.
+
+## v0.3.2 — 2026-12-16 · Code Map 51
+- Added `code-maps/code-map-51.md` v1.0: one row per jurisdiction, topic → code/chapter (employment / housing / consumer / procedure / privacy).
+
+## v0.3.1 — 2026-12-16 · Worked cards filled + deposit pilot
+- Five worked base cards (CA / NY / TX / FL / WA) filled from primary/official sources (checked 2026-12-16): deposits, small-claims caps, ARL / non-compete / privacy flags.
+- GA added as out-of-table worked example card (O.C.G.A. §44-7-34: 30 days; no statutory multiple).
+- US-03 Sources re-tagged per state; deposit pilot recorded (`tests/pilot-deposit-2026-12-16.md`).
+
+## v0.3.0 — 2026-12-16 · One base per state, one locator (SBL v2.0)
+- Replaced the per-class lookup templates (SD-1…SD-10) with:
+  - **State Base Card** (8 cells, same for every question) + **universal locator** (Tag → Code Map → section → five slots) + **five slots** (coverage · clock · amount · procedure · exception).
+- `criteria/us-criteria-15.md`: every card became a five-slot shell + topic tag.
+
+## v0.2.0 — 2026-12-16 · Online standard
+- Added Stage −1 Jurisdiction step; `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, exits); `protocols/rule-status-register.md` (LIVE/VACATED/WITHDRAWN; quarterly sweep).
+
+## v0.1.1 — 2026-12-16 · After the first 20-question run
+- "Which state" as first question; out-of-table fallback in US-03; source tags aligned with the verification log (⚪/🟡).
+
+## v0.1.0 — 2026-12-16 · Sample 15
+- English U.S. sample: three-stage entry skeleton, 15 criteria (four-part: Rule · Why · When it fails · Sources), source tags, red lines.
