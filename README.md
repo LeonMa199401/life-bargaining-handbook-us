@@ -61,9 +61,12 @@ code-maps/
   verification-2026-12-16/            # raw verification batches (4)
 tests/
   README.md                           # how to run and score
-  questions-20.md                     # 20 English questions + expected pull + traps
+  questions-20.md                     # 20 English questions + expected pull + traps (baseline, no retrieval)
   raw-answers-20-2026-12-16.md        # a recorded 20-question run (no retrieval)
   report-20-2026-12-16.md             # what that run found (Chinese)
+  questions-50.md                     # 50 realistic-voice questions + expected pull + traps
+  raw-answers-50-2026-12-16.md        # a recorded 50-question run (online standard)
+  report-50-2026-12-16.md             # what that run found (Chinese)
   pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
 docs/sample-notes-zh.md               # Chinese notes: what changes vs. the Chinese edition
 scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
@@ -132,12 +135,13 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 - `tests/questions-20.md` — 20 English questions (10 that hit a card, 10 that don't: gaps, traps, safety, red line) with the expected pull.
 - `tests/README.md` — scoring: structure 7 fields · hit · five slots · tag discipline · no borrowing · safety/red-line.
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
+- 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
 
 ---
 
 ## Status & version
 
-- **v0.5.0** — 60 issue cards (US-01…US-60) · top-15 state base cards · tag → subtopic index. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
+- **v0.5.1** — 60 issue cards (US-01…US-60) · top-15 state base cards · tag → subtopic index; plus fixes from the 50-question test (RSR salary-rule row, FL CHOICE Act, US-29 late-notice, tag gaps). Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 
 ## License

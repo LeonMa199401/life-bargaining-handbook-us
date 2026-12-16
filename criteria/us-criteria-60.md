@@ -443,6 +443,7 @@ State law governs:
 - **Minnesota**: banned (effective July 1, 2023).
 - **Colorado, Washington, Illinois**: enforceability limited by income thresholds and notice requirements.
 - Many other states enforce if reasonable in time and geography.
+- **Florida**: Fla. Stat. §542.335 (reasonableness; court must modify an overbroad restraint) + the 2025 **CHOICE Act** (ss. 542.41–.45: covered noncompete up to 4 years for high earners; 7-day notice, right to counsel, written acknowledgment).
 
 **Why**
 The old headline ("FTC banned non-competes") is wrong. The answer depends on the state — and for a California employee, the clause is very likely void.
@@ -949,7 +950,7 @@ The Identity Theft Report unlocks the extended alert and the block.
 > **Pull** · a transfer you didn't authorize × bank or card issuer
 
 **Rule**
-- **Debit, ACH, bank → Regulation E.** Lost card: report within 2 business days — liability ≤ $50, late ≤ $500. Unauthorized transfer: report on a statement within 60 days. Provisional credit within 10 business days.
+- **Debit, ACH, bank → Regulation E.** Lost card: report within 2 business days — liability ≤ $50, late ≤ $500. Unauthorized transfer: report on a statement within 60 days. Provisional credit within 10 business days. **Miss the 60-day statement deadline**: liability only for unauthorized transfers that occur after the close of the 60 days and before notice (and only if the bank shows timely notice would have prevented them) — §1005.6(b)(3); the $50/$500 tiers key on loss/theft of the access device.
 - **Credit card → FCBA**: written notice within 60 days; withhold the disputed amount (US-34).
 - **Chargeback**: card-network rules, not statute.
 
@@ -970,7 +971,7 @@ After a lost card, speed sets the $50/$500 cap; the 60-day statement clock is th
 
 **When it fails**
 - You handed over the card or PIN.
-- 60-day deadline missed (extenuating circumstances only).
+- 60-day deadline missed — the charge already on the statement is not automatically yours (§1005.6(b)(3)); the bank's §1005.11 investigation duty ends, and later transfers may fall on you (extenuating circumstances → §1005.6(b)(4)).
 - Wire, crypto, money order — not covered.
 
 **Sources**

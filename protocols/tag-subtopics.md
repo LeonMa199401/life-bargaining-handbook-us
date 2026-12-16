@@ -24,6 +24,7 @@
 | 失业金（UI） | unemployment benefits · claimant · appeal · misconduct | US-17 |
 | 仲裁条款 | arbitration · class waiver · delegation · EFAA | US-02 |
 | 工会 / 集体谈判 | NLRA · union · concerted activity | gap |
+| 童工 / 未成年工 | child labor · minor · hazardous occupation · work permit | gap |
 
 ## 2. housing（住房）
 
@@ -116,10 +117,10 @@
 | 警察不当行为 | misconduct · internal affairs · civilian review · records | US-55 |
 | 投票 / 选民登记 | voter registration · NVRA · provisional ballot · HAVA | US-56 |
 | 许可 / 牌照 | permit · license · zoning · appeal | gap |
-| 税务 / 移民 | tax · immigration | 范围外（out of pack） |
+| 税务 / 移民 / 家事（婚姻·抚养·监护）/ 刑事 | tax · immigration · family law · custody · criminal | 范围外（out of pack） |
 
 ---
 
 **使用顺序**：Tag → 子主题 →（有卡）取卡 → 五槽 → 三步；（无卡）`五槽 + 工具层推演` 并记「候选卡」。
 
-**候选卡清单（gap）**：雇主工会/NLRA、移动房屋园、租客组织、欺诈定价、公用事业、家修承包、生物识别、健康数据、儿童数据、平台内容下架/版权、送达/时效/上诉、许可牌照 —— 见 `CHANGELOG.md`。
+**候选卡清单（gap）**：童工/未成年工、雇主工会/NLRA、移动房屋园、租客组织、欺诈定价、公用事业、家修承包、生物识别、健康数据、儿童数据、平台内容下架/版权、送达/时效/上诉、许可牌照 —— 见 `CHANGELOG.md`。

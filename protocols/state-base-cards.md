@@ -36,7 +36,7 @@
 - **B Code Map** employment → Fla. Stat. Title XXXI（Ch. 440–448）｜ housing → Ch. 83 Part II · **§83.49** ｜ consumer → Ch. 501（FDUTPA）｜ privacy → Ch. 501.171（FIPA，泄露）｜ procedure → Fla. Sm. Cl. R.
 - **C** small_claims **$8,000** ✅（多家法院书记官页；Fla. Sm. Cl. R.）· filing $55–$300 按标的 🟡
 - **D** AG ｜ FCHR ｜ 州劳工局 ｜ 法院自助
-- **E** FEPA（FCHR, Ch. 760）1 ⚪ · rent_control 无（州抢占）⚪ · noncompete（Ch. 542.335）⚪ · ARL ⚪
+- **E** FEPA（FCHR, Ch. 760）1 ⚪ · rent_control 无（州抢占）⚪ · noncompete（Ch. 542.335；+ 2025 CHOICE Act ss. 542.41–.45，高薪者 4 年上限）✅ · ARL ⚪
 - **押金五槽**：不扣押 → **15 天**内退；要扣押 → **30 天**内书面通知（须载明法定文句）✅（§83.49(3)(a)）· 租客 **15 天**内书面异议 ✅（(3)(b)）· 逾期未通知 → **丧失扣押权** ✅（(3)(a)）· 正常损耗 ⚪
 
 ### WA — 核于 2026-12-16（app.leg.wa.gov 原文）
@@ -77,7 +77,7 @@
 - **B Code Map** employment → **ORC Title XLI**（ch. 4111 最低工资；ch. 4112 民权）｜ housing → **ch. 5321**（押金 §5321.16）｜ consumer → **ch. 1345**（CSPA）｜ privacy → **No**（仅泄露 ch. 1349.19）｜ procedure → 市/县法院小额 **ch. 1925**（§1925.02）
 - **C** small_claims **$6,000** ✅（2025 SB 237，2025-04-09 起）· fee ⚪
 - **D** AG 消费者 ⚪ ｜ 州劳工 ⚪ ｜ OCRC ⚪
-- **E** privacy **无综合法** ✅ · FEPA（ORC 4112）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪
+- **E** privacy **无综合法** ✅ · FEPA（ORC 4112）⚪ · noncompete ⚪ · ARL ⚪ · rent_control 州抢占 ⚪ · **city**：Columbus 收入来源反歧视 §4551.03（住房券，2021）🟡
 
 ### NC — 核于 2026-12-16（ncleg.gov / Batch3）
 - **A** ncleg.gov ｜ 州 AG ncdoj.gov ⚪ ｜ 法院 nccourts.gov ⚪

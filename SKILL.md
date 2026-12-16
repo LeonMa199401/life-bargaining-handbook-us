@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.5.0
+version: 0.5.1
 status: sample-15-online-v3
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -209,6 +209,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.5.1** — after the **50-question realistic-voice test** (online standard, 2026-12-16): added RSR row for the vacated **DOL 2024 overtime salary-level rule** (removed 2026-05-14; $684/week restored); FL base card + US-14 note the 2025 **CHOICE Act**; US-29 adds the §1005.6(b)(3) late-notice limit; tag-subtopics adds **child-labor gap** and out-of-pack family/criminal; OH card notes the Columbus source-of-income ordinance.
 - **v0.5.0** — **60 issue cards** (US-16…US-60 added: employment, consumer, housing, platform, public), **top-15 state base cards** (`protocols/state-base-cards.md`), **tag → subtopic index** (`protocols/tag-subtopics.md`); SDP §4 now points to the cards file.
 - **v0.4.1** — added `LICENSE` (MIT), `scripts/verify_repo.py` (refs, versions, cards, code map, license) and `.github/workflows/verify.yml`; README updated (repo map, license, CI).
 - **v0.4.0** — GitHub-ready packaging: repo layout (`protocols/`, `criteria/`, `code-maps/`, `tests/`), English `README.md`, Issue Card template, 20-question test moved into `tests/`. Content = v0.3.3.

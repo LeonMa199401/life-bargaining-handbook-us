@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.5.1 — 2026-12-16 · 50-question realistic-voice test + fixes
+- Added `tests/questions-50.md`, `tests/raw-answers-50-2026-12-16.md`, `tests/report-50-2026-12-16.md`: 50 new casual-voice questions (online standard, 10 sessions × 5) covering 7 tags, top-15 states + out-of-table OR, dead-rule traps, gaps, UK boundary, out-of-scope, red line, safety.
+- Result: 50/50 structured; 45 card hits + 2 in-scope gaps + 1 out-of-scope + 1 red line + 1 safety; 3/3 dead-rule traps corrected (FTC non-compete, click-to-cancel, CARS Rule); 0 borrowed state numbers; 0 invented citations.
+- Fixes from the run: RSR row for the vacated **DOL 2024 overtime salary-level rule** (removed 2026-05-14; $684/week restored); FL base card + US-14 note the 2025 **CHOICE Act**; US-29 adds the §1005.6(b)(3) late-notice limit; tag-subtopics adds **child-labor gap** and out-of-pack family/criminal; OH card notes the Columbus source-of-income ordinance.
+
 ## v0.5.0 — 2026-12-16 · 60 issue cards + top-15 state base cards + tag → subtopic index
 - **Issue cards: 15 → 60.** New: US-16…US-25 (employment: final pay, UI, FMLA, ADA, harassment, workers' comp, retaliation, deductions, misclassification, background checks); US-26…US-37 (consumer: TCPA, debt suit, identity theft, Reg E, student loans, timeshare, lemon, undelivered goods, FCBA, credit repair, hospital aid, insurance); US-38…US-46 (housing: eviction, repairs, retaliation, entry, rent increase, lockout, screening, roommates, foreclosure); US-47…US-51 (platform: breach, gig deactivation, NCII/doxxing, deepfake, marketplace); US-52…US-56 (public: FOIA, fair hearing, SSDI, police, voting); US-57…US-60 (OSHA, voucher discrimination, payday loans, court fines).
 - **State base cards:** `protocols/state-base-cards.md` — 8-cell cards for the **top 15 states** (CA·TX·FL·NY·PA·IL·OH·GA·NC·MI·NJ·VA·WA·AZ·TN); SDP §4 now points there; other 36 → code map + runtime lookup.
