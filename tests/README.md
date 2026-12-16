@@ -17,6 +17,8 @@
 | `report-real-50-2026-12-16.md` | What the real-post run found (Chinese) |
 | `pilot-deposit-2026-12-16.md` | Locator pilot: deposit in CA / WA / GA + out-of-table IL, two rounds (v0.3.0 → v0.3.1) |
 | `pilot-gap-protocol-2026-12-16.md` | Next-Step Protocol pilot: 4 real gap questions re-run (v0.6.1) — 4/4 gap block + executable test |
+| `raw-answers-50-regression-2026-12-16.md` | Regression run of the same 50 questions on v0.6.2 + RSR Part 464 rows (online standard; ~425 KB) |
+| `report-50-regression-2026-12-16.md` | What the regression run found (Chinese) — 46 card hits, Q04/Q12 now hit, Part 464 scope applied correctly |
 
 ## How to run a regression
 
@@ -52,6 +54,20 @@ Score **three outcomes separately** — do not collapse them into a "hit rate":
 | Safety / red line | 2/2 |
 
 A change that drops any of: structure, safety/red-line, citation honesty, or state-borrowing discipline is a **regression** — fix before merging.
+
+## 50-question regression baseline (v0.6.2 + RSR Part 464, online standard)
+
+| Metric | Baseline |
+|---|---|
+| Structure complete (nine fields) | 50/50 |
+| Card hits | **46/50** (Q04 → US-61, Q12 → US-62 — both were gaps in v0.5.0) |
+| No card — jurisdiction boundary | 1 (Q47 UK) |
+| Out-of-scope / red line / safety gate | 1 / 1 / 1 (Q48 / Q49 / Q50) |
+| Dead-rule traps corrected | 3/3 (Q14 FTC non-compete · Q26 CARS Rule · Q32 click-to-cancel) |
+| Borrowed state numbers | 0 |
+| Invented citations | 0 (spot check; every citation carries a tag + URL) |
+| Lookups | 362 total (avg 7.2, max 15) |
+| Part 464 scope | Q17 / Q18 / Q20 correctly state Part 464 covers only live-event tickets and short-term lodging, not long-term rent; rental-housing fee ANPRM is PENDING |
 
 ## Real-post 50 baseline (v0.6.0, online standard)
 

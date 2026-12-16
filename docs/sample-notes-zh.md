@@ -20,7 +20,7 @@
 | `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING／SUNSET；触发复核；季度扫 |
 | `protocols/verification-log.md` | 首批 15 条判据逐条数字出处（中文）；2025–2026 规则变动清单 |
 | `code-maps/code-map-51.md` | 51 法域 × 主题 → 法典/章（v1.1，全核于 2026-12-16）；原始核验在 `verification-2026-12-16/` |
-| `tests/` | 20 题基线（无检索）· 50 题口吻（联网）· 50 条真实帖（联网）· 押金试点 · 无卡规程试点；逐题原文与报告 |
+| `tests/` | 20 题基线（无检索）· 50 题口吻（联网）· 50 题回归（v0.6.2）· 50 条真实帖（联网）· 押金试点 · 无卡规程试点；逐题原文与报告 |
 
 ---
 

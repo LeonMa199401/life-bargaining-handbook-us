@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.6.2
+version: 0.6.3
 status: sample-62-online
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -238,6 +238,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.6.3** — Rule Status Register adds **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees — LIVE, effective 2025-05-12, covers only live-event tickets and short-term lodging; eCFR current to 2026-09-22) and **FTC Rental Housing Fee Practices ANPRM** (PENDING, 91 FR 12325, 2026-03-13, comments closed 2026-04-13 — does not amend Part 464); `tag-subtopics` deceptive-pricing gap notes the scope. **50-question regression** on the patched pack: 50/50 structure, **46 card hits** (Q04 → US-61, Q12 → US-62), 1 UK boundary, 1 out-of-scope, 1 red line, 1 safety, 3/3 dead-rule traps corrected, 0 borrowed, 0 invented, 362 lookups; archived in `tests/`.
 - **v0.6.2** — full QA pass (decision · execution · operational · output · accuracy · structure): old 15 cards rewritten to the template (**Five slots shell** with 5 bullets + **Three actions, in order** with 3 steps); all state-specific numbers removed from `criteria/` (worked examples now live only in `protocols/state-base-cards.md`); US-02 tag `federal only` → `procedure`; state base cards gain cells **G** and **H**; SKILL gains the nine-field **Output format**; stale references fixed (Stage −1, SDP, README, tests README, tag index, RSR sweep, code-map note, Chinese notes); `verify_repo.py` now checks three actions, five slots, topic tags and G/H cells.
 - **v0.6.1** — added **`protocols/next-step-protocol.md`** (Stage 3 gap playbook: out-of-scope branch · D1–D4 triage · executable test · five slots for gaps · six-line gap block · stop rules · **rule of 3** against card inflation); SKILL Stage 3 rewritten to point to it; SDP §5 gains a `gap` exit; tests README adds the executable-next-step scoring bar.
 - **v0.6.0** — from the 50-question test and follow-up: **62 issue cards** (added **US-61 child labor/minors**, **US-62 NLRA §7 wage discussions**); **city overlays** for the largest city of each top-15 state (`protocols/city-overlays-2026-12-16.md`, cell **F** of every base card); `protocols/tag-subtopics.md` gaps 童工 / 工会 → cards.

@@ -32,6 +32,8 @@
 | **FTC Non-Compete Rule**（2024 全国竞业禁令） | **VACATED → WITHDRAWN** | 撤销 2024-08；FTC 从 CFR 移除 2026-02-12 | 2026-12-16 | 联邦公报 2026-02-12 | US-14 |
 | **FTC Negative Option Rule 2024**（click-to-cancel） | **VACATED**（*Custom Communications, Inc. v. FTC*, 142 F.4th 1060 (8th Cir., 2025-07-08)） | 2025-07-08；旧 Part 425 恢复 2026-02-12；2026-03 ANPRM 无替代规则 | 2026-12-16 | 联邦公报；法院判决 | US-04 |
 | **FTC CARS Rule**（汽车零售防诈骗） | **WITHDRAWN** | 2026-02-12 | 2026-12-16 | 联邦公报 2026-02-12 | —（观察） |
+| **FTC Rule on Unfair or Deceptive Fees**（16 CFR Part 464，junk-fee rule） | **LIVE**（仅 live-event tickets 与 short-term lodging：报价须含强制费用的 total price 并显著展示；不含机票、租车、餐饮附加费、普通长租） | 生效 2025-05-12（源 90 FR 2166，2025-01-10） | 2026-12-16 | eCFR Part 464（current，至 2026-09-22）§§464.1–464.5 ✅ | —（deceptive pricing gap；Q27 短租 / 演出票） |
+| **FTC Rental Housing Fee Practices ANPRM**（是否把费用规则扩展到长租） | **PENDING**（只有 ANPRM；**不修改 Part 464**；评论止 2026-04-13，尚无拟议规则） | 2026-03-13（91 FR 12325；RIN 3084-AB88） | 2026-12-16 | Federal Register 2026-04907 ✅ | —（长租费用 gap；观察） |
 | **DOL 加班薪资门槛规则 2024**（29 C.F.R. Part 541） | **VACATED → 移除** | 撤销 2024-11-15；DOL 从 CFR 移除 2026-05-14，恢复 2019 文本（$684/周；高薪雇员 $107,432） | 2026-12-16 | DOL 新闻稿 26-716-NAT（2026-05-14） | US-10 |
 | **ROSCA**（15 U.S.C. §§8401–8405） | **LIVE**（成文法，未被撤销） | 2010 至今 | 2026-12-16 | U.S. Code | US-04 |
 | **EFAA**（结束强制仲裁法・性骚扰/性侵） | **LIVE** | 2022-03-03 | 2026-12-16 | Pub. L. 117-90 | US-02 |

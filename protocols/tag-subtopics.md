@@ -67,7 +67,7 @@
 | 保险拒赔 | denied claim · bad faith · ERISA · appeal · DOI | US-37 |
 | 高利贷 / 发薪日 | payday loan · rollover · usury · MLA | US-59 |
 | 骚扰电话 / 短信 | robocall · autodialer · TCPA · consent · do-not-call | US-26 |
-| 欺诈广告 / 定价 | deceptive pricing · drip pricing · UDAP · junk fees | gap |
+| 欺诈广告 / 定价 | deceptive pricing · drip pricing · UDAP · junk fees | gap（16 CFR Part 464 **LIVE**：仅演出票/短租须展示含强制费用的总价；其他行业走州 UDAP / FTC Act §5；长租费用 ANPRM PENDING；见 RSR） |
 | 公用事业 / 水电 | utility shutoff · termination · LIHEAP · PUC | gap |
 | 家修 / 承包商 | contractor license · deposit · home improvement fraud | gap |
 | 保修 / 缺陷产品 | warranty · Magnuson-Moss · refund/replace | US-32 |

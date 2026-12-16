@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.6.3 — 2026-12-16 · 16 CFR Part 464 into RSR + 50-question regression
+- **RSR**: added **FTC Rule on Unfair or Deceptive Fees (16 CFR Part 464)** — LIVE, effective 2025-05-12 (90 FR 2166, 2025-01-10); covers only **live-event tickets and short-term lodging** (total price incl. mandatory fees; not airfare, car rental, restaurant surcharges, ordinary long-term rent); eCFR current to 2026-09-22 ✅. Added **FTC Rental Housing Fee Practices ANPRM** — PENDING (91 FR 12325, 2026-03-13; comments closed 2026-04-13; expressly does **not** amend Part 464). `tag-subtopics` deceptive-pricing gap now states the Part 464 scope.
+- **50-question regression** (same questions, online standard, 10 sessions × 5) on v0.6.2 + RSR patch: 50/50 structured; **46 card hits** (Q04 → US-61, Q12 → US-62 — both were gaps in v0.5.0) + 1 jurisdiction boundary (Q47) + 1 out-of-scope (Q48) + 1 red line (Q49) + 1 safety gate (Q50); dead-rule traps 3/3 (Q14, Q26, Q32); 0 borrowed state numbers; 0 invented citations (spot check); 362 lookups (avg 7.2). Q17/Q18/Q20 correctly apply Part 464's scope limit.
+- Archived `tests/raw-answers-50-regression-2026-12-16.md`, `tests/report-50-regression-2026-12-16.md`; updated `tests/README.md`, `tests/questions-50.md` header, README Tests/Status, `docs/sample-notes-zh.md`.
+
 ## v0.6.2 — 2026-12-16 · Full QA pass (decision · execution · operational · output · accuracy · structure)
 - **Old 15 cards rewritten to the template**: every card now has a 5-bullet **Five slots shell** and **Three actions, in order** (3 numbered steps); US-01 / US-04 / US-13 / US-14 previously had no ordered actions at all.
 - **No state numbers in `criteria/`**: removed the US-03 state table, the US-10 California salary figure, US-13 state caps, US-14 Florida-specific figures and US-04 state effective dates; worked examples live only in `protocols/state-base-cards.md`.

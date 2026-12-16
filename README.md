@@ -69,6 +69,8 @@ tests/
   questions-50.md                     # 50 realistic-voice questions + expected pull + traps
   raw-answers-50-2026-12-16.md        # a recorded 50-question run (online standard)
   report-50-2026-12-16.md             # what that run found (Chinese)
+  raw-answers-50-regression-2026-12-16.md  # regression: same 50 questions on v0.6.2 (online standard)
+  report-50-regression-2026-12-16.md   # regression findings (Chinese): 46 hits, Q04/Q12 now hit, Part 464 scope
   questions-real-50.md                # 50 real posts from public Q&A + source links + expected handling
   raw-answers-real-50-2026-12-16.md   # recorded run of the real-post 50 (online standard, v0.6.0)
   report-real-50-2026-12-16.md        # what the real-post run found (Chinese)
@@ -142,6 +144,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 - `tests/README.md` — scoring: nine-field structure · hit card / gap handled / out-of-scope handled · five slots · tag discipline · no borrowing · safety/red-line. (The 20-question baseline was recorded with the earlier seven-field format; the current standard is nine fields.)
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
 - 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
+- 50-question regression (v0.6.2 + RSR Part 464, online standard): **50/50** structure, **46 card hits** (Q04/US-61 and Q12/US-62 now hit) + 1 UK boundary + 1 out-of-scope + 1 red line + 1 safety, 3/3 dead-rule traps corrected, 0 borrowed state numbers, 0 invented citations, 362 lookups.
 - Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
 - Quality bar (`protocols/next-step-protocol.md`): **executable next step + right forum + no invented citation + no borrowed number**; card hit rate is a coverage metric, not a quality metric.
 
@@ -149,6 +152,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.6.3** — RSR gains **16 CFR Part 464** (FTC Rule on Unfair or Deceptive Fees, LIVE, eff. 2025-05-12, only live-event tickets and short-term lodging) and the **FTC Rental Housing Fee Practices ANPRM** (PENDING, 2026-03-13, does not amend Part 464); 50-question regression on v0.6.2 archived (**46 card hits**, Q04/Q12 now hit, 0 borrowed, 0 invented, 362 lookups).
 - **v0.6.2** — full QA pass: all 62 cards share the same shell (five slots + three ordered actions, no state numbers); base cards carry cells G/H; SKILL publishes the nine-field output format; stale cross-references fixed; verifier checks card structure and tags.
 - **v0.6.1** — **62 issue cards** · top-15 state base cards with **city overlays** · **`protocols/next-step-protocol.md`** (no-card playbook: executable next step, rule of 3 against card inflation) · real-post 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
