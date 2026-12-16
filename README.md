@@ -127,7 +127,7 @@ State-specific numbers, limits or dates into `criteria/`, `SKILL.md` or the READ
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a `押金五槽` line each), F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), SBL version aligned (SDP header = SKILL = README), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 51 state base cards (8 cells A–H + a `押金五槽` line each), **C line carries filing/lawyer/appeal/SOL/arb_law and E line carries the seven flags on all 51 cards**, F-cell city matches the city-overlay heading, ≥50 city overlay sections, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -152,6 +152,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.5** — **full QA pass #2**: E cells uniform on all 51 cards (seven flags; detailed cards gain 2026 `wage_floor` and `mini_WARN`, NY `noncompete`/`privacy`, FL/WA `privacy`, WA `FEPA`); header arithmetic fixed (50 = 15 + 35); SKILL §5 / Next list / SDP §4 synced; verifier adds C-token + E-seven-flag checks (13 OK lines).
 - **v0.8.4** — **detailed-card ⚪ cleared**: 100 verified replacements across the 15 detailed cards (A/B/D/E + last notes); non-template ⚪ in the detailed cards 147 → 0. Corrections incl. GA ARL = 1 (public-employment FEPA), GA escrow applies to all landlords, PA has no rent-control preemption statute, OH preemption R.C. 5321.19/5321.20, NC ARL = 1 (G.S. §75-41), TN noncompete 2026 statute + ARL = 1, VA ARL = 1, NJ ARL = 0.
 - **v0.8.3** — **leftovers closed (1–3)**: standard-section ⚪ cleared (127 verified replacements; non-template ⚪ 175 → 5, 3 genuinely open); 4 open items resolved (CA AB 2781 → 2027-01-01; FL HB 837 → only post-2023-03-24 accruals; TN clerk fee $50; GA/IL/OH/TN no statewide fee schedule); detailed-card C footnotes added (appeal bond, fee-waiver forms/cites, PA Philadelphia $12,000, NC court-ordered arbitration on small-claims appeals).
 - **v0.8.2** — **full QA pass** (decision · execution · operational · output · accuracy · structure): Gate A lists all 7 tags; SKILL loses state numbers; 15 detailed cards' C cells filled to the same granularity as the 36 standard cards (fee · lawyer · appeal · SOL · arb_law); NY/IN/KY/OR F-cell tokens aligned with overlay headings; H-cell wording fixed; code-map v1.2 references synced; verifier adds F-cell ↔ overlay and SBL-version checks.

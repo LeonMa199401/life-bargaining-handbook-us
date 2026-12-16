@@ -177,6 +177,24 @@ else:
     if dep < 51:
         errors.append("state-base-cards: deposit five-slot line in only %d cards (expected >= 51)" % dep)
     ok.append("state-base-cards: 51 jurisdictions with cells A-H; deposit five slots in %d cards" % dep)
+    # C-column tokens and E-column seven flags on every card
+    ctok = ("filing", "lawyer", "appeal", "SOL", "arb_law")
+    etok = ("rent_control", "ARL", "wage_floor", "FEPA", "mini_WARN", "noncompete", "privacy")
+    ncf = nef = 0
+    for code, body in zip(st, bl):
+        cl = [l for l in body.split("\n") if l.startswith("- **C**")]
+        el = [l for l in body.split("\n") if l.startswith("- **E**")]
+        if not cl or not el:
+            continue
+        if all(k in cl[0] for k in ctok):
+            ncf += 1
+        else:
+            errors.append("state-base-cards: %s C line missing a token (filing/lawyer/appeal/SOL/arb_law)" % code)
+        if all(k in el[0] for k in etok):
+            nef += 1
+        else:
+            errors.append("state-base-cards: %s E line missing one of the seven flags" % code)
+    ok.append("state-base-cards: C tokens in %d/51 cards; E seven flags in %d/51 cards" % (ncf, nef))
     # city overlays: >= 50 city sections
     cov = read("protocols/city-overlays-2026-12-16.md")
     ncity = len(re.findall(r"(?m)^### .+ [(][A-Z]{2}[)]", cov))

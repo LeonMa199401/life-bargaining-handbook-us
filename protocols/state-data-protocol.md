@@ -23,7 +23,7 @@
 | **B 法典主题映射（Code Map）** ⭐ | 该州「主题 → 法典名/章」的一次查表：employment → ? · housing → ? · consumer → ? · privacy → ? · procedure → ? · public → ? | 全部问题（**定位的核心**） |
 | **C 程序底座** | 小额法庭上限 · 立案费 · 可否请律师 · appeal de novo · 一般时效 · 州仲裁法 · 行政申诉结构 | 一切涉程序/时效 |
 | **D 机构** | AG 消费者 · 州劳工部 · 人权/反歧视局 · 行业监管（保险/公用） · 法院自助 | 投诉与执行 |
-| **E 开关（flags，0/1 或 city）** | rent_control · ARL · state 工资门槛 · FEPA · mini_WARN · noncompete · privacy_law | **一切「这州有没有这个制度」** |
+| **E 开关（flags，0/1 或 city）** | rent_control · ARL · wage_floor（state 工资门槛） · FEPA · mini_WARN · noncompete · privacy（七项 51/51 卡齐全） | **一切「这州有没有这个制度」** |
 | **F 城市叠加** | 主要城市 · 市政法规入口 · 叠加规则（州先、市可更严） | 房租管制/本地 ARL/最低工资 |
 | **G 联邦地板/优先** | 统一：FLSA · FCRA · FDCPA · WARN · FAA · NSA（不得低于联邦；平台/仲裁类联邦优先） | 全部 |
 | **H 核验元** | checked 日期 · 等级（✅/🟡/⚪）· 6 个月过期复核 | 全部 |
@@ -109,7 +109,7 @@ H stale_after=6m
 
 **完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— 51 法域全建（2026-12-16）：15 个人口州详版（CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN）＋ 其余 36 法域标准版（AL…WY + DC）。
 - 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限 + filing fee / lawyer / appeal de novo） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control / mini_WARN） · F 城市叠加（**50 城**已核：15 人口州最大城市 + 35 个标准版法域最大城市（DC 市=州，不另设），详见 `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一） · H 核验元。**押金五槽**样例 **51/51 卡**（15 张详版 + 36 张标准版）。**C 列**（filing fee / lawyer / appeal / SOL / arb_law）**51/51 卡齐全**（详版 15 张于 v0.8.2 补齐同一颗粒度）。
-- 其余 36 法域：标准版卡已建（8 格满）；B 的 5 列取自 `code-maps/code-map-51.md` v1.2；C 列 filing fee / lawyer / appeal de novo 与 E 列阴性项已于 2026-12-16 二轮逐州补核，**SOL 与 arb_law 于三轮补齐**（仍取不到者留 ⚪）；F 格为最大城市叠加层要点。格内未标 ✅ 的一律先当 ⚪，按 `§2` Locator → `§3` 五槽取数。
+- 其余 36 法域：标准版卡已建（8 格满）；B 的 5 列取自 `code-maps/code-map-51.md` v1.2；C 列 filing fee / lawyer / appeal de novo 与 E 列阴性项已于 2026-12-16 二轮逐州补核，**SOL 与 arb_law 于三轮补齐**；E 格七项 flag 于 v0.8.5 补齐（51/51）；F 格为最大城市叠加层要点。**两版卡已无未核 ⚪ 字段值**（仅 5 处说明文字含 ⚪ 记号）；按 `§2` Locator → `§3` 五槽取数。
 - 已验证押金五槽（样例，核于 2026-12-16，节选）：CA 21 日（腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）· AL 60 日 · CO 30 日（HB25-1249，2026-01-01 起）· MS 45 日（终止+交房+催告）· OK 45 日 · SD 21 日（SL 2026 ch.179）· WI 21 日 · WY 30 日（以较晚者为准）。**其余各州见各卡 `押金五槽` 行**。
 - **数值仍以运行时复核为准**（SDP §5）。
 

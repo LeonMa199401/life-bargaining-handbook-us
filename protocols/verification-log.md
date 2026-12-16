@@ -57,6 +57,16 @@
 
 ---
 
+## 〇之六、2026-12-16 全量质检第二轮（v0.8.4 → v0.8.5）：E 格七 flag 统一 · 15 州 2026 工资下限与 mini-WARN
+
+> 笔记在工作区 `_leftovers/trim2A`（wage_floor）、`trim2B`（mini_WARN 与缺失 flag）。
+> - **wage_floor（2026）**：CA $16.90 · NY $17.00（NYC/长岛/Westchester）／$16.00（其余）· TX $7.25（援引联邦）· FL $15.00（2026-09-30 起）· WA $17.13（14–15 岁 $14.56）· GA 州法 $5.15／FLSA 覆盖 $7.25 · PA $7.25 · IL $15.00（Chicago $17.05）· OH $11.00（≤$405k 雇主 $7.25）· NC $7.25 · MI $13.73 · NJ $15.92 · VA $12.77 · AZ $15.15 · TN 无州法 → $7.25。
+> - **mini_WARN**：1＝CA（Lab. Code §§1400–1408）· NY（Lab. Law §860 起）· WA（RCW 49.45，2025 c 277，2025-07-27 生效）· IL（820 ILCS 65）· OH（R.C. §4113.31，HB 96，2025-09-30 生效）· NJ（N.J.S.A. 34:21-1 起）· TN（§§50-1-601–604，仅 50–99 全职）；0＝TX · FL · GA · PA · NC · MI · VA · AZ。
+> - **缺失 flag 补齐**：NY noncompete（普通法合理性；S3100A 2023-12-22 否决、S9759 2026-06-03 过参院后停众院委）· NY/FL/WA privacy **No**（FL：FIPA＋仅限 >$1B 平台的 FDBR；WA：My Health My Data 仅健康数据，HB 1671 停 HApprops）· WA FEPA（WLAD RCW 49.60，WSHRC）。
+> - **结构修正**：州卡头部「50 城＝15＋36」算术 → 15＋35；SKILL §5 去掉「Unverified cells remain ⚪」；`Next` 清单重写；校验脚本加「C 列五 token＋E 列七 flag」检查（51/51）。
+
+---
+
 ## 一、2025–2026 年变动的规则（最容易被旧资料写错）
 
 | 规则 | 现状 | 依据 |
