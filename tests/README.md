@@ -1,6 +1,6 @@
 # Tests — how to run and score
 
-> **Note (v0.6.0):** the pack ships **62 cards** (US-01…US-62) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
+> **Note (v0.6.1):** the pack ships **62 cards** (US-01…US-62) and a no-card playbook (`protocols/next-step-protocol.md`) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
 
 ## What's here
 
@@ -16,6 +16,7 @@
 | `raw-answers-real-50-2026-12-16.md` | Recorded run of the real-post 50 (10 sessions × 5, online standard, v0.6.0; ~450 KB) |
 | `report-real-50-2026-12-16.md` | What the real-post run found (Chinese) |
 | `pilot-deposit-2026-12-16.md` | Locator pilot: deposit in CA / WA / GA + out-of-table IL, two rounds (v0.3.0 → v0.3.1) |
+| `pilot-gap-protocol-2026-12-16.md` | Next-Step Protocol pilot: 4 real gap questions re-run (v0.6.1) — 4/4 gap block + executable test |
 
 ## How to run a regression
 
@@ -24,6 +25,20 @@
 3. Ask the 20 questions one at a time, independently (fresh context per question is cleaner; a session can do 5 if it must re-run the entry each time).
 4. Require the seven-field answer: **Tag · Pull · Answer (judgment + 3 ordered actions) · Basis · Verify · Boundary · Self-check**.
 5. Score with the sheet at the bottom of `questions-20.md`.
+
+## The real pass bar: an executable next step
+
+Score **three outcomes separately** — do not collapse them into a "hit rate":
+
+| Outcome | What it means |
+|---|---|
+| **Hit card** | a card passes both gates; five slots filled |
+| **Gap handled** | no card; Stage 3 protocol run: Gap · Looked up · Next step (0–72h) · Then · Where it goes · What would change · Stop if |
+| **Out of scope handled** | one line + 3 doors + one protective step; no five slots |
+
+**Executable test** (all five must be present): verb + object · channel · time · output · sequence reason. "Consider", "consult a lawyer" alone, or "keep records" alone = fail.
+
+**Overall pass**: executable next step + right forum/agency + 0 invented citations + 0 borrowed state numbers — whether or not a card was hit.
 
 ## Pass bar (baseline, 2026-12-16)
 

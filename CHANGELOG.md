@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.6.1 — 2026-12-16 · Next-Step Protocol (the no-card path)
+- Added **`protocols/next-step-protocol.md`** (v1.0): out-of-scope branch → D1–D4 gap triage (clock · doorstep risk · leverage holder · forum) → the **executable test** (verb+object, channel, time, output, sequence reason) → five slots for gaps → six-line gap block → stop rules → **rule of 3** against card inflation (one pattern = gap; ≥3 independent questions + common/stable/substantive → one card; prefer a one-line patch to an existing card).
+- SKILL Stage 3 rewritten to the protocol; §9 table adds the no-card path row; SDP §5 adds the `gap` exit; tests README adds the executable-next-step scoring bar (hit card / gap handled / out of scope handled as three outcomes); README updated. Version 0.6.1.
+- Pilot `tests/pilot-gap-protocol-2026-12-16.md`: 4 real gap questions (Q17/Q27/Q42/Q45) re-run under the protocol → 4/4 gap block, 4/4 five slots, 4/4 executable test.
+
 ## v0.6.0 — 2026-12-16 · US-61/US-62 + city overlays
 - **Issue cards: 60 → 62.** Added **US-61** (child labor / minors: FLSA hazardous-occupation orders + state hour caps) and **US-62** (NLRA §7 concerted activity / wage discussions, 6-month NLRB charge clock) — both gaps found by the 50-question test (Q04, Q12).
 - **City overlays:** new `protocols/city-overlays-2026-12-16.md` — the largest city of each top-15 state (LA · Houston · Miami · NYC · Philadelphia · Chicago · Columbus · Atlanta · Charlotte · Detroit · Newark · Virginia Beach · Seattle · Phoenix · Nashville), verified 2026-12-16; each state base card gains cell **F 城市**.

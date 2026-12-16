@@ -1,6 +1,6 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.6.0
+version: 0.6.1
 status: sample-15-online-v3
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -70,13 +70,21 @@ Safety beats strategy. If there is a risk of violence, self-harm, or immediate d
 Both gates must pass. A close match that fails a gate is not a match.
 **Then fill the five slots** (state data) — see §5 and SBL §3.
 
-### Stage 3 — If no rule: research first, then reason
+### Stage 3 — No card: run the Next-Step Protocol (not free-form reasoning)
 
-Before reasoning from scratch, **check whether the question is decided by a statute or a deadline**:
+**Read `protocols/next-step-protocol.md`.** When Stage 2 fails both gates (or the closest card fails a gate), do **not** reason from scratch and do **not** stretch a card. Run the protocol:
 
-- If yes → look it up (per `protocols/state-data-protocol.md` / `protocols/rule-status-register.md`): federal statute / state statute / agency rule / court decision
-- If no → reason from the toolset
-- **Never invent a citation.** "I recall" is not "I verified." No retrieval ability → say so and label ⚪.
+1. **Out of scope first?** (family · criminal · immigration · tax · education · personal-injury litigation) → one line + 3 doors + one immediate protective step; no five slots; stop.
+2. **Gap triage, in order** — **D1** is a clock running? → protect the date. **D2** doorstep risk within 72h? → freeze (don't sign / answer the complaint / don't self-help). **D3** who holds the money or record? → written demand/dispute. **D4** which forum, what gate? → file there.
+3. **Fill the five slots anyway** (lookup, or ⚪ + where to check).
+4. **Give the six-line gap block**: `Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`.
+5. **Never invent a citation**; no retrieval → say so and label ⚪.
+
+**The executable test (five must-haves)**: verb + object · channel · time · output · sequence reason. If the user cannot start the next step tomorrow morning using only the answer, the answer is not finished.
+
+**Anti-card-inflation**: one new pattern is a gap, not a card. Log `GAP | date | tag | pattern | count`; the same pattern in **≥3** independent questions → three questions (common? stable? substantive?) → then write one card; otherwise patch one line into an existing card's "When it fails".
+
+**What counts as success**: an executable next step + the right forum + no invented citation + no borrowed state number. **Card-hit rate is a coverage metric, not a quality metric.**
 
 **Source tags (must be used, never mixed):**
 
@@ -204,6 +212,7 @@ Four layers, four speeds of change:
 |---|---|---|---|
 | **Method** | entry, locator, five slots, red lines | years | this file + SDP |
 | **Criteria (issue cards)** | *what to look up* and *what to do in what order*: federal anchor + five-slot shell + three actions + when it fails | quarters | `criteria/us-criteria-62.md` |
+| **No-card path (gap)** | triage D1–D4 · executable test · five slots filled anyway · rule of 3 before any new card | years | `protocols/next-step-protocol.md` |
 | **Rule status** | is this rule alive? | per sweep | `protocols/rule-status-register.md` |
 | **State data** | numbers: days, caps, multipliers, deposit rules | any time | retrieved per `protocols/state-data-protocol.md` |
 
@@ -211,6 +220,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.6.1** — added **`protocols/next-step-protocol.md`** (Stage 3 gap playbook: out-of-scope branch · D1–D4 triage · executable test · five slots for gaps · six-line gap block · stop rules · **rule of 3** against card inflation); SKILL Stage 3 rewritten to point to it; SDP §5 gains a `gap` exit; tests README adds the executable-next-step scoring bar.
 - **v0.6.0** — from the 50-question test and follow-up: **62 issue cards** (added **US-61 child labor/minors**, **US-62 NLRA §7 wage discussions**); **city overlays** for the largest city of each top-15 state (`protocols/city-overlays-2026-12-16.md`, cell **F** of every base card); `protocols/tag-subtopics.md` gaps 童工 / 工会 → cards.
 - **v0.5.1** — after the **50-question realistic-voice test** (online standard, 2026-12-16): added RSR row for the vacated **DOL 2024 overtime salary-level rule** (removed 2026-05-14; $684/week restored); FL base card + US-14 note the 2025 **CHOICE Act**; US-29 adds the §1005.6(b)(3) late-notice limit; tag-subtopics adds **child-labor gap** and out-of-pack family/criminal; OH card notes the Columbus source-of-income ordinance.
 - **v0.5.0** — **60 issue cards** (US-16…US-60 added: employment, consumer, housing, platform, public), **top-15 state base cards** (`protocols/state-base-cards.md`), **tag → subtopic index** (`protocols/tag-subtopics.md`); SDP §4 now points to the cards file.

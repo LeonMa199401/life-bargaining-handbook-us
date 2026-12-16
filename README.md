@@ -50,6 +50,7 @@ SKILL.md                              # the skill: entry, stages, toolset, red l
 protocols/
   state-data-protocol.md              # SBL v2.0: base card, locator, five slots, code entry table, exits
   state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16) + city overlays (cell F)
+  next-step-protocol.md               # Stage 3 no-card playbook: triage, executable test, rule of 3
   city-overlays-2026-12-16.md         # largest city of each top-15 state: verified city rules + sources
   tag-subtopics.md                    # 7 tags → sub-topics → search words → card / gap
   rule-status-register.md             # LIVE/VACATED/WITHDRAWN; when to re-check; quarterly sweep
@@ -141,12 +142,13 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
 - 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
 - Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
+- Quality bar (`protocols/next-step-protocol.md`): **executable next step + right forum + no invented citation + no borrowed number**; card hit rate is a coverage metric, not a quality metric.
 
 ---
 
 ## Status & version
 
-- **v0.6.0** — **62 issue cards** (added US-61 child labor/minors · US-62 NLRA §7 wage discussions) · top-15 state base cards with **city overlays** (largest city of each state) · tag → subtopic index · 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
+- **v0.6.1** — **62 issue cards** · top-15 state base cards with **city overlays** · **`protocols/next-step-protocol.md`** (no-card playbook: executable next step, rule of 3 against card inflation) · real-post 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 
 ## License
