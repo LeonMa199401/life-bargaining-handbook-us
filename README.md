@@ -36,7 +36,7 @@ What lives in the repo is the part that does **not** rot:
 - **Stage 0 · Safety gate** — violence, self-harm or immediate danger → safety first, everything else waits.
 - **Stage 1 · Three qualifying questions** — what is your right based on · structural or operational · who is the counterparty.
 - **Stage 2 · Pull a rule (two gates + tag)** — subject gate × counterparty gate → a card from `criteria/`.
-- **Stage 3 · If no rule** — check whether a statute or a deadline decides it; look it up (`code-maps/` → `protocols/state-data-protocol.md`); otherwise reason from the toolset. **Never invent a citation.**
+- **Stage 3 · If no rule** — run the **Next-Step Protocol** (`protocols/next-step-protocol.md`): out-of-scope check → D1–D4 triage (clock · doorstep risk · who holds the money · forum) → fill the five slots anyway → six-line gap block with an **executable next step**. **Never invent a citation.**
 - **Before relying on a federal rule** — check `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN / PENDING).
 
 **Source tags** — `✅` read the primary text · `🟢` case · `🟡` official guide or multi-source secondary · `⚪` unverified / lookup failed. Never upgrade `⚪` to `✅`. Every number carries a checked date.
@@ -48,7 +48,7 @@ What lives in the repo is the part that does **not** rot:
 ```
 SKILL.md                              # the skill: entry, stages, toolset, red lines, design note
 protocols/
-  state-data-protocol.md              # SBL v2.0: base card, locator, five slots, code entry table, exits
+  state-data-protocol.md              # SBL v2.1: base card, locator, five slots, code entry table, exits
   state-base-cards.md                 # 8-cell base cards: top 15 states (checked 2026-12-16) + city overlays (cell F)
   next-step-protocol.md               # Stage 3 no-card playbook: triage, executable test, rule of 3
   city-overlays-2026-12-16.md         # largest city of each top-15 state: verified city rules + sources
@@ -73,6 +73,7 @@ tests/
   raw-answers-real-50-2026-12-16.md   # recorded run of the real-post 50 (online standard, v0.6.0)
   report-real-50-2026-12-16.md        # what the real-post run found (Chinese)
   pilot-deposit-2026-12-16.md         # locator pilot: CA / WA / GA + out-of-table IL
+  pilot-gap-protocol-2026-12-16.md     # no-card protocol pilot: 4 real gap questions re-run (v0.6.1)
 docs/sample-notes-zh.md               # Chinese notes: what changes vs. the Chinese edition
 scripts/verify_repo.py                # repo checks: refs, versions, cards, code map, license
 .github/workflows/verify.yml          # CI: run scripts/verify_repo.py on push / PR
@@ -116,7 +117,7 @@ CHANGELOG.md
 
 ### 3) Quarterly sweep
 
-Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / DOL WHD / EEOC / CFPB → CA/NY/TX/FL/WA legislature & AG → appellate courts. Update the register, bump the version.
+Follow `protocols/rule-status-register.md` §5: `federalregister.gov` → FTC / DOL WHD / EEOC / CFPB → the 15 top-state legislatures & AGs → appellate courts. Update the register, bump the version.
 
 ### 4) Do **not** PR
 
@@ -124,7 +125,7 @@ State-specific numbers, limits or dates into `criteria/` or the README. A number
 
 ### Before you open a PR
 
-Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots, 15 state base cards, 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
+Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references resolve, no pre-repo filenames, versions aligned (`SKILL.md` = `README.md` = `CHANGELOG.md` top), 62 cards with Rule/Why/When it fails/Sources + five slots + three ordered actions + a valid topic tag, 15 state base cards (8 cells A–H), 7-tag sub-topic index, 51 × 8 code-map rows, LICENSE present.
 
 ### PR checklist
 
@@ -138,7 +139,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 ## Tests
 
 - `tests/questions-20.md` — 20 English questions (10 that hit a card, 10 that don't: gaps, traps, safety, red line) with the expected pull.
-- `tests/README.md` — scoring: structure 7 fields · hit · five slots · tag discipline · no borrowing · safety/red-line.
+- `tests/README.md` — scoring: nine-field structure · hit card / gap handled / out-of-scope handled · five slots · tag discipline · no borrowing · safety/red-line. (The 20-question baseline was recorded with the earlier seven-field format; the current standard is nine fields.)
 - Baseline (v0.1.x + v0.3.x, recorded in `tests/`): **15/20** hits (5 designed non-hits), **20/20** structure, **0** invented citations, **0** borrowed state numbers, safety/red line **2/2**.
 - 50-question realistic-voice suite (v0.5.0, online standard, `tests/questions-50.md`): **50/50** cards/steps handled (45 card hits + 2 gaps + 1 out-of-scope + 1 red line + 1 safety), **50/50** structure, 3/3 dead-rule traps corrected, 0 borrowed state numbers, **0** invented citations.
 - Real-post 50 suite (v0.6.0, online standard, `tests/questions-real-50.md`): **39/50** card hits, **11** gaps/out-of-scope handled without forcing a card, **50/50** executable answers, 0 borrowed state numbers, **0** invented citations.
@@ -148,6 +149,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.6.2** — full QA pass: all 62 cards share the same shell (five slots + three ordered actions, no state numbers); base cards carry cells G/H; SKILL publishes the nine-field output format; stale cross-references fixed; verifier checks card structure and tags.
 - **v0.6.1** — **62 issue cards** · top-15 state base cards with **city overlays** · **`protocols/next-step-protocol.md`** (no-card playbook: executable next step, rule of 3 against card inflation) · real-post 50-question test archived. Content base: v0.3.3 (51-row verified code map · SBL v2.0 · Rule Status Register).
 - Status: **sample**. Not legal advice. Statutes and rules change; every citation carries the date it was checked.
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.6.2 — 2026-12-16 · Full QA pass (decision · execution · operational · output · accuracy · structure)
+- **Old 15 cards rewritten to the template**: every card now has a 5-bullet **Five slots shell** and **Three actions, in order** (3 numbered steps); US-01 / US-04 / US-13 / US-14 previously had no ordered actions at all.
+- **No state numbers in `criteria/`**: removed the US-03 state table, the US-10 California salary figure, US-13 state caps, US-14 Florida-specific figures and US-04 state effective dates; worked examples live only in `protocols/state-base-cards.md`.
+- **Taxonomy**: US-02 topic tag `federal only` → `procedure`; SKILL table tags for US-02/05/06/07 aligned with the cards (7 tags only).
+- **Base cards**: all 15 now carry cells **G 联邦地板** and **H 核验元** (8 cells as SDP §1 requires).
+- **Output format**: SKILL §2 gains the nine-field output block used by the tests; README / tests README updated (the seven-field 20-question baseline is noted as historic).
+- **Stale references fixed**: SKILL Stage −1 (top-15 base cards, not five), SDP header/§4/§2 step 5 (Next-Step Protocol), tag index, RSR sweep (15 states), code-map note, template (SDP class), docs/sample-notes-zh.md rewritten for v0.6.2, verification-log scope note, README repo map adds the gap-protocol pilot.
+- **Verifier strengthened**: checks 3 ordered actions, 5 slot terms, valid topic tags, and G/H cells.
+
 ## v0.6.1 — 2026-12-16 · Next-Step Protocol (the no-card path)
 - Added **`protocols/next-step-protocol.md`** (v1.0): out-of-scope branch → D1–D4 gap triage (clock · doorstep risk · leverage holder · forum) → the **executable test** (verb+object, channel, time, output, sequence reason) → five slots for gaps → six-line gap block → stop rules → **rule of 3** against card inflation (one pattern = gap; ≥3 independent questions + common/stable/substantive → one card; prefer a one-line patch to an existing card).
 - SKILL Stage 3 rewritten to the protocol; §9 table adds the no-card path row; SDP §5 adds the `gap` exit; tests README adds the executable-next-step scoring bar (hit card / gap handled / out of scope handled as three outcomes); README updated. Version 0.6.1.

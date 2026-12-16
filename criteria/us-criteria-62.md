@@ -1,14 +1,13 @@
-# The Issue Cards — U.S. Edition (Sample v0.6.0 · 62 cards)
+# The Issue Cards — U.S. Edition (v0.6.2 · 62 cards)
 
 **62 cards**: US-01 … US-15 (first sample) + US-16 … US-60 (added v0.5.0) + US-61 … US-62 (added v0.6.0: child labor · NLRA concerted activity). Each card is a shell: it says what to look up and what to do in what order.
 
-Each item has the same four parts as the Chinese edition:
-**Rule** → **Why** → **When it fails** → **Sources** (with source tags) — **plus a five-slot parameter block (v0.3.0)**.
+Each item has the same parts: **Rule** → **Why** → **Five slots shell** (5 bullets) → **Three actions, in order** (3 steps) → **When it fails** → **Sources** (with source tags). The five-slot shell is the parameter block introduced in v0.3.0.
 
-> **Numbers here are worked examples, not the law of every state.** The logic of each criterion is fixed; state-specific numbers are injected at run time per `protocols/state-data-protocol.md` (one **state base card** + **five slots**: coverage · clock · amount · procedure · exception) and checked against `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN). A value shown with a state name (e.g. "CA 21 days") was checked for that state on 2026-12-15/16 — for any other state, look it up; never borrow.
+> **No state-specific numbers live in this file.** A card's logic is fixed; state numbers (days, caps, multipliers, thresholds) are retrieved at run time per `protocols/state-data-protocol.md` (one **state base card** + **five slots**: coverage · clock · amount · procedure · exception) and checked against `protocols/rule-status-register.md` (LIVE / VACATED / WITHDRAWN). Worked examples with dates and section numbers live in `protocols/state-base-cards.md` (top 15 states, checked 2026-12-16) — never borrow one state's number for another.
 
 > Source tags: ✅ = primary text read · 🟢 = case · 🟡 = reported · ⚪ = unverified
-> Deadlines and dollar amounts checked 2026-12-15/16; verify before relying on them.
+> Federal figures and deadlines checked 2026-12-15/16; verify before relying on them.
 
 ---
 
@@ -18,23 +17,32 @@ Each item has the same four parts as the Chinese edition:
 > **Federal anchor** · state common law at-will; exceptions: Title VII / ADA / ADEA; WARN Act, 29 U.S.C. §§2101–2109 ✅
 > **Pull** · employment × employer — fired with no reason or a vague reason; no statutory severance
 
-> **Five slots shell** — coverage · clock · amount · procedure · exception → state mini-WARN · final-pay deadline · accrued-vacation payout · state FEPA (SBL §2–§3)
-
 **Rule**
 Most U.S. private employment is at-will: either side can end the relationship at any time, for any reason or no reason. **There is no automatic severance (no "N months").** Before concluding "I get nothing," check four exceptions:
-
-1. **Protected class or retaliation** → file an EEOC charge (see US-09).
-2. **A promise** — offer letter, handbook, policy, or conduct that creates an implied contract; or promissory estoppel.
-3. **A just-cause regime** — union CBA, civil service, or a written "for cause only" clause.
-4. **Mass layoff / plant closing** → WARN Act: 100+ employees, 60 days' written notice, 50+ affected at a single site.
+- **Protected class or retaliation** → file an EEOC charge (see US-09).
+- **A promise** — offer letter, handbook, policy, or conduct that creates an implied contract; or promissory estoppel.
+- **A just-cause regime** — union CBA, civil service, or a written "for cause only" clause.
+- **Mass layoff / plant closing** → WARN Act: 100+ employees, 60 days' written notice, 50+ affected at a single site.
 
 Separately, collect what you are owed **regardless of at-will**: final wages, accrued vacation (if state law or contract says so), earned commissions, and the COBRA notice.
 
 **Why**
 Under at-will, "unfair" is not automatically "illegal." The lever is not fairness — it is fitting a statutory or contractual exception. If you do not fit one, the fastest money is almost always what the employer owes anyway, not a wrongful-termination claim.
 
+**Five slots shell**
+- `coverage` — private employee × employer in the state; public employees, union CBA, and written "for cause" contracts are separate tracks
+- `clock` — final-pay deadline (state); WARN 60-day notice; EEOC/state charge deadline if discrimination (US-09)
+- `amount` — final wages, accrued vacation (if owed), commissions; WARN penalties; no automatic severance
+- `procedure` — written demand → state wage claim or small claims; EEOC charge if discrimination; DOL WHD for overtime/minimum wage
+- `exception` — the four exceptions; state wrongful-discharge law (Montana's WDEA); a signed release
+
+**Three actions, in order**
+1. Write to HR for the written reason, your final pay stub, accrued-vacation balance, and any severance policy; do not sign a release.
+2. Check the four exceptions: protected class/retaliation (US-09), a promise (offer letter/handbook), a just-cause regime (CBA/civil service), or WARN (100+ employees; 50+ affected).
+3. Send a written demand for unpaid final wages/vacation; file a state wage claim or small claims if not paid; if discrimination, file an EEOC charge before the deadline (US-09).
+
 **When it fails**
-- **Montana** is the only state with a general wrongful-discharge statute (WDEA) for employees with 5+ months.
+- **Montana** is the only state with a general wrongful-discharge statute (WDEA) — check its terms; elsewhere at-will governs.
 - A signed contract "for cause only," or an internal policy that creates an implied contract, overrides at-will.
 - WARN only applies to employers with 100+ employees; many states have their own (stronger) plant-closing laws.
 - A negotiated severance is a contract, not an entitlement — and it usually contains a release.
@@ -48,24 +56,33 @@ Under at-will, "unfair" is not automatically "illegal." The lever is not fairnes
 
 ## US-02 · The arbitration clause: the gate that closes the courthouse
 
-> **Topic tag** · `federal only`
+> **Topic tag** · `procedure`
 > **Federal anchor** · Federal Arbitration Act, 9 U.S.C. §§1–16 ✅; EFAA (2022) ✅
 > **Pull** · contract / app × employer or platform — arbitration clause before suing
 
-> **Five slots shell** — status: FAA LIVE · EFAA LIVE (see `protocols/rule-status-register.md`)
-
 **Rule**
 Before you sue — or join a class action — read the contract, the app's terms of service, and the offer letter for an **arbitration clause**, especially one with a **class-action waiver**. Courts enforce these under the Federal Arbitration Act. Then look for four doors out:
-
-1. **Opt-out window** — many clauses let you opt out within 30 days of accepting.
-2. **Small-claims carve-out** — many clauses exclude small-claims court.
-3. **Injunctive-relief carve-out** — some allow court for urgent relief.
-4. **EFAA (2022)** — sexual harassment or sexual assault claims can be taken to court at the employee's election.
+- **Opt-out window** — many clauses let you opt out within a stated window after accepting.
+- **Small-claims carve-out** — many clauses exclude small-claims court.
+- **Injunctive-relief carve-out** — some allow court for urgent relief.
+- **EFAA (2022)** — sexual harassment or sexual assault claims can be taken to court at the employee's election.
 
 If none applies, your dispute goes to private arbitration: you file with AAA/JAMS, **filing fees may be hundreds to thousands upfront**, and the award is rarely appealable.
 
 **Why**
 This is the biggest structural difference from a civil-law system: the arbitration clause is a **silent gate** that turns a class action into a small private case. Check the clause first — filing in court just to be sent back to arbitration wastes months.
+
+**Five slots shell**
+- `coverage` — employee, applicant, or consumer bound by a contract/app ToS; EFAA carve-out for sexual harassment or sexual assault
+- `clock` — opt-out window stated in the clause; deadline to move to compel or oppose arbitration
+- `amount` — filing fees, arbitrator fees, exposure vs. court; the class waiver's effect on the value of the claim
+- `procedure` — read the clause → exercise the opt-out or a carve-out → raise the clause before filing → arbitration (AAA/JAMS)
+- `exception` — no valid agreement; arbitrability not delegated; small-claims carve-out; urgent injunctive relief; EFAA
+
+**Three actions, in order**
+1. Find the arbitration clause and class waiver in the contract / app ToS / offer letter; calendar any opt-out deadline and send a written opt-out if you want out.
+2. Check the four doors out: opt-out window, small-claims carve-out, injunctive-relief carve-out, EFAA (sexual harassment or assault).
+3. If none applies, do not file in court first: raise the clause and demand arbitration with AAA/JAMS; keep the fee schedule and all correspondence.
 
 **When it fails**
 - No valid agreement (no signature, no assent, a clause buried in a link) → a court may refuse to compel arbitration.
@@ -83,51 +100,37 @@ This is the biggest structural difference from a civil-law system: the arbitrati
 ## US-03 · Security deposit: the deadline is state law, not federal
 
 > **Topic tag** · `housing`
-> **Federal anchor** · none federal — state security-deposit statutes (see §4 cards / Code Map) ⚪
+> **Federal anchor** · none federal — state security-deposit statutes (see the state base cards / Code Map) ⚪
 > **Pull** · housing × landlord — deposit withheld, or no itemized statement
 
-> **Five slots shell** — full block below (pilot)
-
 **Rule**
-Know three numbers before you move: the **return deadline**, the **penalty** for wrongful withholding, and whether **normal wear and tear** can be deducted.
-
-| State | Return deadline | Remedy | Statute |
-|---|---|---|---|
-| California | 21 days | up to 2× deposit (bad faith) | Cal. Civ. Code §1950.5 |
-| New York | 14 days | up to 2× (willful) | N.Y. GOL §7-108 |
-| Texas | 30 days | $100 + 3× withheld + attorney's fees | Tex. Prop. Code §92.103–.109 |
-| Florida | 15 days (no deduction) / 30 days (written claim) | forfeiture of claim | Fla. Stat. §83.49 |
-| Washington | 30 days | up to 2× | RCW 59.18.260–.280 |
-
-Three actions, in order:
-1. Give a **written forwarding address** — in many states the clock does not start until you do.
-2. Photograph/video the unit at move-out; keep a dated inventory.
-3. Written demand citing the state statute → **small claims court** if ignored.
+Know three numbers before you move: the **return deadline**, the **penalty** for wrongful withholding, and whether **normal wear and tear** can be deducted. All three are **state law** — there is no federal deposit statute. Two things usually decide the fight: whether you gave a **written forwarding address** (the clock often runs from it), and whether the landlord sent an **itemized statement** (a missing statement is itself a violation in many states).
 
 **Why**
-Normal wear and tear is **not deductible** (CA/TX/NY and most states). A missing **itemized statement** is itself a violation, and the statutory penalty is often 2–3× the deposit — more than the deposit itself.
+Normal wear and tear is **not deductible** in most states. A missing **itemized statement** is itself a violation, and the statutory penalty is often 2–3× the deposit — more than the deposit itself.
 
-**Five slots shell — housing (security deposit) · pilot**
-- **coverage**: residential lease (who is covered / exemptions — vary by state)
-- **clock**: return deadline + what starts it (move-out vs written forwarding address)
-- **amount**: penalty multiple (bad-faith vs ordinary) + small-claims cap
-- **procedure**: itemized statement required? · written demand · small-claims filing
-- **exception**: unpaid rent · actual damage · cleaning beyond move-in condition (CA §1950.5(b)(3))
-- **Code Map examples** (worked, checked 2026-12-16): CA Civ. Code §1950.5 (21 d) · NY GOL §7-108 (14 d) · TX Prop. Code §92.103–.109 (30 d) · FL Stat. §83.49 (15/30 d) · WA RCW 59.18.260–.280 (30 d) — ✅. Any other state: SBL §2 → fill the five slots; not retrievable → three actions + ⚪
+**Five slots shell**
+- `coverage` — residential lease; who is covered / exemptions (varies by state; roommates and subtenants — US-45)
+- `clock` — return deadline + what starts it (move-out vs. written forwarding address)
+- `amount` — penalty multiple (bad-faith vs. ordinary) + small-claims cap
+- `procedure` — itemized statement required? · written demand · small-claims filing
+- `exception` — unpaid rent · actual damage · cleaning beyond move-in condition · small deductions exempt from an itemized statement
+
+**Three actions, in order**
+1. Give a **written forwarding address** and keep proof of delivery — in many states the clock does not start until you do.
+2. Photograph/video the unit at move-out; keep a dated inventory, the lease, rent receipts, and the move-in condition report.
+3. Send a written demand citing the state deposit statute and asking for the itemized statement; if ignored, file in small claims (check the cap and the deadline in the state base card).
 
 **When it fails**
-- Unpaid rent, actual damage, or cleaning beyond "move-in condition" (CA: §1950.5(b)(3)).
+- Unpaid rent, actual damage, or cleaning beyond "move-in condition."
 - The clock runs from move-out **and** forwarding address in many states.
 - Cities may add rules; check the state statute first.
-- **Your state is not in the table** — the table covers CA / NY / TX / FL / WA only. For any other state the deadline is ⚪: do not borrow another state's number; run the three actions and verify your state's statute (official code / state AG / legal aid).
+- **Your state is not in the top-15 base cards** — the deadline and penalty are ⚪ until retrieved: do not borrow another state's number; run the three actions and verify your state's statute (Code Map → official code / state AG / legal aid).
 
 **Sources**
-- CA: Cal. Civ. Code §1950.5 ✅ (read 2026-12-16; 21 days; 2× bad faith (m); items (h); wear (e)(2); 2025 AB 414 eff. 2026-01-01)
-- NY: N.Y. GOL §7-108 ✅ (read 2026-12-16; 14 days; forfeiture (1)(e); 2× willful (1)(g); 1-month cap (1-a))
-- TX: Tex. Prop. Code §92.103–.109 ✅ (read via Texas State Law Library guide 2026-12-16; 30 days; $100 + 3× + fees §92.109)
-- FL: Fla. Stat. §83.49 ✅ (read 2026-12-16; 15/30 days; 15-day objection (3)(b); forfeiture (3)(a))
-- WA: RCW 59.18.260 · 59.18.280 ✅ (read 2026-12-16; 30 days; full refund/2× (2))
-- GA: O.C.G.A. §44-7-34 ✅ (read 2026-12-16; 30 days; no statutory multiple)
+- No federal deposit statute ⚪
+- State security-deposit statutes — worked examples with dates and section numbers live in `protocols/state-base-cards.md` (CA / NY / TX / FL / WA / GA, checked 2026-12-16) ✅
+- 50-state locator: `code-maps/code-map-51.md` → the state's housing row
 
 ---
 
@@ -137,19 +140,29 @@ Normal wear and tear is **not deductible** (CA/TX/NY and most states). A missing
 > **Federal anchor** · ROSCA, 15 U.S.C. §§8401–8405 ✅; FTC Part 425 (2024) VACATED — see Rule Status Register
 > **Pull** · consumer × subscription seller / platform — recurring charge after cancel
 
-> **Five slots shell** — state ARL: exists? · disclosure · cancellation method · penalty · effective date
-
 **Rule**
 **The FTC's 2024 "click-to-cancel" rule was vacated** by the Eighth Circuit on July 8, 2025. The FTC restored the pre-2024 Part 425 (which covers only "prenotification" plans) on Feb 12, 2026, and opened a new rulemaking in March 2026 — **no replacement rule is in force as of late 2026**.
 
 What you actually have:
 - **Federal: ROSCA** (15 U.S.C. §8403) — clear disclosure, express informed consent, and a simple mechanism to stop recurring charges. Enforced by the FTC and by state AGs (15 U.S.C. §8405).
-- **State law** is the main weapon: California Automatic Renewal Law (Bus. & Prof. Code §17600 et seq.; AB 2863 effective July 1, 2025); New York; New York City (effective Oct 1, 2026); Minnesota; Colorado; Vermont; Virginia.
+- **State law** is the main weapon: California Automatic Renewal Law (Bus. & Prof. Code §17600 et seq., as amended — see CA base card); New York; New York City; Minnesota; Colorado; Vermont; Virginia.
 
-Action: cancel in writing; cite ROSCA or your state ARL; demand a refund of charges after the cancellation date; complain to the state AG or the FTC.
+Cancel in writing; cite ROSCA or your state ARL; demand a refund of charges after the cancellation date; complain to the state AG or the FTC.
 
 **Why**
 Most people still quote the dead federal rule. The live lever is state law (California is the strongest) plus ROSCA. Being specific ("under Cal. Bus. & Prof. Code §17602") moves faster than "this is illegal."
+
+**Five slots shell**
+- `coverage` — consumer subscription or recurring charge; not B2B; fixed-term contracts separate
+- `clock` — renewal date, cancellation lead time, charge date; effective date of the state ARL
+- `amount` — refund of charges after cancellation; statutory penalties (state)
+- `procedure` — cancel in writing → written refund demand → state AG / FTC (ROSCA) → small claims
+- `exception` — fixed-term contracts with early-termination fees; cancellation usually stops the next charge, not the current period; B2B
+
+**Three actions, in order**
+1. Cancel in writing today (keep the timestamp and screenshot or email), cite the state ARL and ROSCA, and demand written confirmation.
+2. Dispute the post-cancellation charge in writing and demand a refund of charges after the cancellation date.
+3. If ignored, complain to your state AG (ARL) and the FTC (ROSCA); file in small claims for the amount.
 
 **When it fails**
 - Fixed-term contracts with early-termination fees — the law covers the **renewal**, not the whole term.
@@ -160,7 +173,7 @@ Most people still quote the dead federal rule. The live lever is state law (Cali
 - ROSCA, 15 U.S.C. §§8401–8405 ✅
 - 16 CFR Part 425 (2024 amendments vacated; pre-2024 text restored Feb 12, 2026) ✅ (Federal Register)
 - *Custom Communications, Inc. v. FTC*, 142 F.4th 1060 (8th Cir. July 8, 2025) 🟢
-- Cal. Bus. & Prof. Code §17600 et seq. (AB 2863, eff. 2025-07-01) ✅
+- State ARLs (CA Bus. & Prof. Code §17600 et seq.; other states) — see state base cards ⚪
 
 ---
 
@@ -170,17 +183,27 @@ Most people still quote the dead federal rule. The live lever is state law (Cali
 > **Federal anchor** · FCRA, 15 U.S.C. §1681i (30-day reinvestigation) ✅
 > **Pull** · consumer × credit bureau or furnisher — error on a credit report
 
-> **Five slots shell** — status: FCRA LIVE; state credit-reporting analogues ⚪
-
 **Rule**
-1. Dispute **in writing** with each credit bureau (Equifax / Experian / TransUnion): the bureau must reasonably reinvestigate within **30 days** (plus 15 if you send more information during the period) — 15 U.S.C. §1681i(a)(1).
-2. The bureau must notify the **furnisher** within **5 business days** (§1681i(a)(2)).
-3. If the item cannot be verified, it must be **deleted or corrected** (§1681i(a)(5)).
-4. **Identity theft**: use the Identity Theft Report from IdentityTheft.gov, then dispute/block.
-5. Sue within **2 years of discovery, or 5 years of the violation** (§1681p); statutory damages $100–$1,000 per violation plus actual damages and attorney's fees (§1681n).
+- Dispute **in writing** with each credit bureau (Equifax / Experian / TransUnion): the bureau must reasonably reinvestigate within **30 days** (plus 15 if you send more information during the period) — 15 U.S.C. §1681i(a)(1).
+- The bureau must notify the **furnisher** within **5 business days** (§1681i(a)(2)).
+- If the item cannot be verified, it must be **deleted or corrected** (§1681i(a)(5)).
+- **Identity theft**: use the Identity Theft Report from IdentityTheft.gov, then dispute/block (see US-28).
+- Sue within **2 years of discovery, or 5 years of the violation** (§1681p); statutory damages $100–$1,000 per violation plus actual damages and attorney's fees (§1681n).
 
 **Why**
 You do not need a lawyer to start, and the clock runs against the bureau, not you. The 30-day wall is what makes a written dispute stronger than a phone call.
+
+**Five slots shell**
+- `coverage` — consumer; credit bureau and furnisher; items on a consumer report
+- `clock` — 30-day reinvestigation (+15); 5 business days to notify the furnisher; suit within 2 years of discovery or 5 years of the violation
+- `amount` — delete or correct; statutory $100–$1,000 per violation + actual damages + fees
+- `procedure` — written dispute to each bureau → dispute with the furnisher → identity-theft report if applicable → suit
+- `exception` — frivolous or irrelevant dispute; item verified as accurate; dispute only with the bureau and never the furnisher
+
+**Three actions, in order**
+1. Send a written dispute (certified mail) to each credit bureau with account numbers and documents; keep the delivery receipt and date.
+2. Send the same dispute to the furnisher; if identity theft, file at IdentityTheft.gov and attach the report.
+3. Diary the 30-day clock; if the item is not deleted or corrected, follow up in writing and consider suit within 2 years of discovery (or 5 years of the violation).
 
 **When it fails**
 - Dispute is judged frivolous or irrelevant (§1681i(a)(3)).
@@ -201,16 +224,26 @@ You do not need a lawyer to start, and the clock runs against the bureau, not yo
 > **Federal anchor** · FDCPA, 15 U.S.C. §1692g (30-day written dispute) ✅
 > **Pull** · consumer × debt collector — calls, verification, harassment
 
-> **Five slots shell** — status: FDCPA LIVE; state collection acts ⚪
-
 **Rule**
-1. Within **5 days** of first contact, a debt collector must send a written **validation notice** stating the amount, the creditor, and your right to dispute — 15 U.S.C. §1692g(a).
-2. Send a **written dispute within 30 days** → the collector must **cease collection** until it sends verification (§1692g(b)).
-3. Harassment limits: no calls before 8 a.m. or after 9 p.m.; no calls to your employer if they know your employer prohibits it; no third-party disclosure (§1692c).
-4. Statute of limitations: **1 year** (§1692k(d)). Damages: actual + up to **$1,000 statutory** + attorney's fees (§1692k(a)).
+- Within **5 days** of first contact, a debt collector must send a written **validation notice** stating the amount, the creditor, and your right to dispute — 15 U.S.C. §1692g(a).
+- Send a **written dispute within 30 days** → the collector must **cease collection** until it sends verification (§1692g(b)).
+- Harassment limits: no calls before 8 a.m. or after 9 p.m.; no calls to your employer if they know your employer prohibits it; no third-party disclosure (§1692c).
+- Statute of limitations: **1 year** (§1692k(d)). Damages: actual + up to **$1,000 statutory** + attorney's fees (§1692k(a)).
 
 **Why**
 The 30-day window is the one lever that is completely in your hands. A written dispute freezes collection at almost no cost.
+
+**Five slots shell**
+- `coverage` — consumer debt; debt collector (not the original creditor); business debts generally excluded
+- `clock` — validation notice within 5 days of first contact; written dispute within 30 days; suit within 1 year
+- `amount` — actual damages + up to $1,000 statutory + attorney's fees
+- `procedure` — written dispute → verification → collection must stop → complaint to CFPB / state AG → suit
+- `exception` — original creditor (state law may cover); no dispute filed; collector may still report to credit bureaus during the 30 days
+
+**Three actions, in order**
+1. Save the validation notice and note the first-contact date; send a written dispute within 30 days (certified mail) demanding verification.
+2. Tell the collector in writing to stop phone calls; log any calls before 8 a.m./after 9 p.m. or to your employer.
+3. If collection continues without verification, complain to the CFPB and state AG; sue within 1 year for actual and statutory damages.
 
 **When it fails**
 - The FDCPA covers **debt collectors**, not the original creditor — but many state laws cover original creditors too.
@@ -229,16 +262,26 @@ The 30-day window is the one lever that is completely in your hands. A written d
 > **Federal anchor** · No Surprises Act, 42 U.S.C. §300gg-131 et seq. ⚪
 > **Pull** · consumer × hospital / provider / insurer — surprise balance bill
 
-> **Five slots shell** — status: No Surprises Act LIVE (text ⚪ in RSR); state balance-billing laws vary
-
 **Rule**
-1. **Emergency care** and **out-of-network doctors at an in-network hospital** — no balance billing (No Surprises Act, effective Jan 1, 2022). The patient pays in-network cost-sharing; insurer and provider settle the rest.
-2. Ask for an **itemized bill** (not a total) — check the CPT codes and compare with the insurer's explanation of benefits.
-3. **Nonprofit hospitals** must have financial-assistance policies (IRS §501(r)) — ask.
-4. Billing error → written dispute → state attorney general / CMS complaint.
+- **Emergency care** and **out-of-network doctors at an in-network hospital** — no balance billing (No Surprises Act, effective Jan 1, 2022). The patient pays in-network cost-sharing; insurer and provider settle the rest.
+- Ask for an **itemized bill** (not a total) — check the CPT codes and compare with the insurer's explanation of benefits.
+- **Nonprofit hospitals** must have financial-assistance policies (IRS §501(r)) — ask (see US-36).
+- Billing error → written dispute → state attorney general / CMS complaint.
 
 **Why**
 The balance bill usually comes from an out-of-network clinician you never chose. The statute moves that fight off your bill and onto the insurer and the provider. Ask for the itemized bill before paying anything.
+
+**Five slots shell**
+- `coverage` — emergency care and out-of-network clinicians at an in-network facility; nonprofit-hospital financial assistance
+- `clock` — when the bill arrives; the plan's or state's claim/appeal window
+- `amount` — balance billed, in-network cost-sharing, financial-assistance eligibility
+- `procedure` — itemized bill → compare CPT codes and EOB → written dispute with insurer/provider → state AG / CMS complaint
+- `exception` — elective out-of-network care you chose; ground ambulance; self-pay patients not using insurance
+
+**Three actions, in order**
+1. Ask for an itemized bill and the explanation of benefits; do not pay the out-of-network balance yet.
+2. Write to the insurer and the provider disputing the balance bill under the No Surprises Act; ask for financial assistance if the hospital is nonprofit.
+3. If unresolved, complain to the state AG / insurance department and CMS; keep copies of everything.
 
 **When it fails**
 - Elective care from an out-of-network provider you chose.
@@ -257,18 +300,27 @@ The balance bill usually comes from an out-of-network clinician you never chose.
 > **Federal anchor** · no U.S. federal platform-account statute ⚪; contract (ToS); EU DSA for EU users ✅
 > **Pull** · platform × platform — account banned or suspended
 
-> **Five slots shell** — ToS; state consumer law (and city) overlay ⚪
-
 **Rule**
 A platform is a private company; the First Amendment does not bind it. It can suspend or terminate an account under its Terms of Service. What you can do:
-
-1. **Read the ToS clause** cited (or the absence of one) and demand the stated reason in writing.
-2. Use the platform's **appeal** process; keep timestamps, screenshots, and the exact wording.
-3. **Money is the hook**: held funds, payouts, or purchases → a contract/consumer claim (small claims, state AG, CFPB for payments).
-4. **EU/UK users** have extra rights (DSA notice-and-appeal for large platforms); **U.S. users have no federal statute** requiring a platform to explain or provide an appeal.
+- **Read the ToS clause** cited (or the absence of one) and demand the stated reason in writing.
+- Use the platform's **appeal** process; keep timestamps, screenshots, and the exact wording.
+- **Money is the hook**: held funds, payouts, or purchases → a contract/consumer claim (small claims, state AG, CFPB for payments).
+- **EU/UK users** have extra rights (DSA notice-and-appeal for large platforms); **U.S. users have no federal statute** requiring a platform to explain or provide an appeal.
 
 **Why**
 There is no U.S. equivalent of "file a complaint with the platform regulator." The realistic levers are (a) the ToS process, (b) the money, (c) state consumer law. Do not spend energy on "free speech" arguments — they do not work against a private platform.
+
+**Five slots shell**
+- `coverage` — account holder (U.S. user; EU/UK extra rights under DSA/Online Safety Act); business seller (US-51) or gig worker (US-48)
+- `clock` — appeal window in the ToS; payout or held-fund deadlines
+- `amount` — held funds, payouts, purchases, ad spend
+- `procedure` — read the ToS → appeal → written demand for the reason → contract claim / small claims; state AG (consumer) or CFPB (payments)
+- `exception` — no money involved; ToS violation (spam, fraud, harassment); no U.S. federal statute requiring an appeal
+
+**Three actions, in order**
+1. Screenshot the ban notice, the cited ToS clause, and your account balance/payout page.
+2. Send a written request for the specific reason and use the platform appeal; keep timestamps and the exact wording.
+3. If money is held, send a written demand and file a small-claims/contract claim (or state AG / CFPB for payments).
 
 **When it fails**
 - No money involved and the ToS gives the platform discretion → very limited remedies.
@@ -288,18 +340,28 @@ There is no U.S. equivalent of "file a complaint with the platform regulator." T
 > **Federal anchor** · Title VII, 42 U.S.C. §2000e-5; ADA, 42 U.S.C. §12117; ADEA, 29 U.S.C. §626 ✅
 > **Pull** · employment × employer / agency — discrimination or retaliation
 
-> **Five slots shell** — state FEPA exists? agency? protected classes? (drives the 300-day hook)
-
 **Rule**
-1. File a charge with the **EEOC within 180 days** of the discriminatory act — **300 days** if a state/local law covers the same basis and a state/local agency exists.
-2. **ADEA (age, 40+)**: the 300-day extension applies only if a **state** law (not just a local ordinance) covers age.
-3. **Equal Pay Act**: no EEOC charge required — go directly to court; **2 years**, or **3 if willful**.
-4. Employer size: Title VII / ADA **15+** employees; ADEA **20+**.
-5. After the EEOC closes: **right-to-sue letter**, then **90 days** to file suit.
-6. **Retaliation** is a separate claim and often the strongest one.
+- File a charge with the **EEOC within 180 days** of the discriminatory act — **300 days** if a state/local law covers the same basis and a state/local agency exists.
+- **ADEA (age, 40+)**: the 300-day extension applies only if a **state** law (not just a local ordinance) covers age.
+- **Equal Pay Act**: no EEOC charge required — go directly to court; **2 years**, or **3 if willful**.
+- Employer size: Title VII / ADA **15+** employees; ADEA **20+**.
+- After the EEOC closes: **right-to-sue letter**, then **90 days** to file suit.
+- **Retaliation** is a separate claim and often the strongest one.
 
 **Why**
 The 180/300-day clock is the single most common way a good case dies. File the charge early — you can amend it later, but you cannot revive an expired one.
+
+**Five slots shell**
+- `coverage` — employers of 15+ (Title VII/ADA) or 20+ (ADEA); employees and applicants; federal employees follow a separate EEO process
+- `clock` — 180 days, or 300 with a state/local FEPA; 90 days from right-to-sue; EPA 2 or 3 years; federal EEO counselor 45 days
+- `amount` — back pay, reinstatement, compensatory and punitive damages (statutory caps), attorney's fees
+- `procedure` — EEOC charge (and/or state FEPA) → mediation/investigation → right-to-sue → court
+- `exception` — deadline missed; federal-employee process; continuing violation; small employer below the threshold
+
+**Three actions, in order**
+1. Put the date of the discriminatory act on the calendar and calculate the 180/300-day deadline; check whether your state has a FEPA.
+2. File an EEOC charge (online, by mail, or in person) and/or a state FEPA charge; keep the charge number and a copy.
+3. Preserve evidence (emails, texts, witness names, performance reviews); after the right-to-sue letter, file suit within 90 days or pursue state remedies.
 
 **When it fails**
 - The deadline has passed (unless equitable tolling applies — ask a lawyer).
@@ -318,29 +380,39 @@ The 180/300-day clock is the single most common way a good case dies. File the c
 > **Federal anchor** · FLSA, 29 U.S.C. §§207, 216(b), 255(a) ✅
 > **Pull** · employment × employer — hours over 40 in a workweek unpaid
 
-> **Five slots shell** — state exempt salary floor · daily overtime rule · state minimum wage
-
 **Rule**
-1. **Non-exempt employees**: 1.5 × regular rate for every hour over **40 in a workweek** (29 U.S.C. §207). Each workweek stands alone.
-2. **Exempt** requires **both** a salary basis (≥$684/week, $35,568/year federal) **and** a duties test. Job title does not decide; a 1099 does not decide.
-3. **Regular rate** includes nondiscretionary bonuses and commissions.
-4. **Statute of limitations: 2 years; 3 years if willful** (§255(a)).
-5. **Remedies**: back wages + **an equal amount in liquidated damages** + attorney's fees (§216(b)); **collective actions** (§216(b)).
-6. **Free complaint** with the DOL Wage & Hour Division (1-866-487-9243); retaliation is prohibited (§215(a)(3)).
+- **Non-exempt employees**: 1.5 × regular rate for every hour over **40 in a workweek** (29 U.S.C. §207). Each workweek stands alone.
+- **Exempt** requires **both** a salary basis (≥$684/week, $35,568/year federal) **and** a duties test. Job title does not decide; a 1099 does not decide.
+- **Regular rate** includes nondiscretionary bonuses and commissions.
+- **Statute of limitations: 2 years; 3 years if willful** (§255(a)).
+- **Remedies**: back wages + **an equal amount in liquidated damages** + attorney's fees (§216(b)); **collective actions** (§216(b)).
+- **Free complaint** with the DOL Wage & Hour Division (1-866-487-9243); retaliation is prohibited (§215(a)(3)).
 
 **Why**
 The FLSA makes it cheap to start (free DOL complaint) and expensive to ignore (double damages + fees). The exemptions are narrower than most employers assume: a salary alone does not make you exempt.
 
+**Five slots shell**
+- `coverage` — non-exempt employees; exempt requires salary basis + duties test; independent contractors under the economic-realities test
+- `clock` — each workweek stands alone; 2 years to sue, 3 if willful
+- `amount` — 1.5× over 40 hours; liquidated damages equal to back pay; attorney's fees
+- `procedure` — DOL WHD complaint (free) → collective action; state wage claim if state law gives more
+- `exception` — genuinely exempt (executive, administrative, professional, outside sales, certain computer employees); off-the-clock work needs your records
+
+**Three actions, in order**
+1. Keep your own time records (hours, dates, duties, pay stubs) going back 2–3 years; note any off-the-clock work.
+2. Raise it in writing; file a free complaint with the DOL Wage & Hour Division (or your state labor agency) and keep the complaint number.
+3. If needed, follow up with a collective action or state wage claim; do not sign a release without payment.
+
 **When it fails**
 - You are genuinely exempt (executive, administrative, professional, outside sales, certain computer employees).
 - Independent contractor — but the label is not decisive; the economic-realities test decides.
-- State law may give more: California's exempt salary floor is $70,304 (2026), and daily overtime (over 8 hours) applies.
+- State law may give more: a higher exempt salary floor or daily overtime — check the state base card (⚪ if not verified).
 - Off-the-clock work: your own records matter (§211(c)).
 
 **Sources**
 - FLSA, 29 U.S.C. §207 (overtime), §216(b) (damages, collective action), §255(a) (2/3 years), §215(a)(3) (retaliation) ✅
 - DOL Fact Sheet 17A (salary threshold $684/week) ✅
-- CA 2026 exempt salary floor $70,304 — legal-news figure, official release not read → ⚪; daily overtime over 8 hours: state law ⚪
+- State salary floors and daily overtime: state law ⚪ — see `protocols/state-base-cards.md`
 
 ---
 
@@ -350,21 +422,31 @@ The FLSA makes it cheap to start (free DOL complaint) and expensive to ignore (d
 > **Federal anchor** · state HOA statutes (e.g. CA Davis-Stirling, Civ. Code §4000 et seq.) ✅
 > **Pull** · housing × HOA — fine, assessment or lien
 
-> **Five slots shell** — fine cap · hearing requirement · lien/foreclosure rule · statute cite
-
 **Rule**
-1. An HOA can **fine** you only under its CC&Rs and state HOA statute, after **notice and an opportunity to be heard** (board hearing).
-2. Unpaid assessments can become a **lien** — and in many states foreclosure. Never simply ignore an HOA letter.
-3. Read three documents: the **CC&Rs**, the **annual budget/reserve study**, and the **state HOA statute** (e.g., California Davis-Stirling Act, Civ. Code §4000 et seq.).
-4. Remedies: appeal within the HOA process (often 30 days), then court or state AG (where available).
+- An HOA can **fine** you only under its CC&Rs and state HOA statute, after **notice and an opportunity to be heard** (board hearing).
+- Unpaid assessments can become a **lien** — and in many states foreclosure. Never simply ignore an HOA letter.
+- Read three documents: the **CC&Rs**, the **annual budget/reserve study**, and the **state HOA statute** (e.g., California Davis-Stirling Act, Civ. Code §4000 et seq.).
+- Remedies: appeal within the HOA process (often a short window), then court or state AG (where available).
 
 **Why**
 Unlike a Chinese owners' committee, a U.S. HOA has statutory teeth — fines, liens, foreclosure. The defense is usually procedural: was there notice, a hearing, a board vote, and a record?
 
+**Five slots shell**
+- `coverage` — HOA member/owner; board; CC&Rs plus the state HOA statute
+- `clock` — notice and hearing deadline; internal appeal window; assessment due dates
+- `amount` — fine cap, assessments, lien, foreclosure costs
+- `procedure` — notice → board hearing → internal appeal → court or state AG
+- `exception` — no notice or hearing; failure to exhaust; stopping assessments risks a lien
+
+**Three actions, in order**
+1. Write to the HOA for the CC&Rs, the fine notice, the board minutes, and the hearing procedure.
+2. Demand a hearing and submit written objections; pay undisputed assessments under written protest if needed to avoid a lien.
+3. Appeal within the HOA process; if denied, sue in court or contact the state AG (where available).
+
 **When it fails**
 - You did not exhaust the HOA's internal appeal process.
 - You stopped paying assessments → foreclosure risk; pay under protest in writing.
-- State law may cap fines (for example, some states limit per-violation fines and require a hearing).
+- State law may cap fines (some states limit per-violation fines and require a hearing).
 
 **Sources**
 - State HOA statutes (CA: Davis-Stirling Act, Cal. Civ. Code §4000 et seq.) ✅
@@ -378,15 +460,25 @@ Unlike a Chinese owners' committee, a U.S. HOA has statutory teeth — fines, li
 > **Federal anchor** · CARD Act, 15 U.S.C. §1693l-1 ⚪; state unclaimed property ⚪
 > **Pull** · consumer × issuer / merchant — gift card or prepaid balance
 
-> **Five slots shell** — state unclaimed-property claim site · dormancy period · claim process
-
 **Rule**
-1. **Federal (CARD Act 2009, 15 U.S.C. §1693l-1)**: gift cards cannot expire within **5 years** of issuance; **no dormancy or inactivity fees in the first 12 months**.
-2. **Business closed** → state **unclaimed property** law may apply after a period (state-by-state).
-3. **Prepaid services** (gym, classes, salons) are different: state prepaid-service laws vary; check the contract and the state AG.
+- **Federal (CARD Act 2009, 15 U.S.C. §1693l-1)**: gift cards cannot expire within **5 years** of issuance; **no dormancy or inactivity fees in the first 12 months**.
+- **Business closed** → state **unclaimed property** law may apply after a period (state-by-state).
+- **Prepaid services** (gym, classes, salons) are different: state prepaid-service laws vary; check the contract and the state AG.
 
 **Why**
 Gift cards are one of the few consumer items with a clear federal floor. Prepaid services are the opposite — almost entirely state law, so the state name is the first question.
+
+**Five slots shell**
+- `coverage` — gift certificates/cards from retailers; prepaid services (gym, classes, salons) are separate
+- `clock` — federal 5-year expiry floor; 12 months with no fees; state unclaimed-property dormancy period
+- `amount` — balance, fees, refund
+- `procedure` — issuer → written demand → state AG or unclaimed-property claim site
+- `exception` — promotional/reward cards; partly used services; bankruptcy
+
+**Three actions, in order**
+1. Check the card terms, receipt, and expiry/fee history; photograph the card and keep the purchase proof.
+2. Write to the issuer demanding the balance or refund; cite the CARD Act (5-year expiry; 12-month fee ban).
+3. If the business closed, check the state unclaimed-property site and file a claim; complain to the state AG.
 
 **When it fails**
 - Promotional or reward cards may have different rules.
@@ -405,16 +497,26 @@ Gift cards are one of the few consumer items with a clear federal floor. Prepaid
 > **Federal anchor** · state small-claims statutes ✅
 > **Pull** · procedure × any civil party — money claim within the small-claims cap
 
-> **Five slots shell** — small-claims limit · filing fee · lawyer allowed? · appeal de novo
-
 **Rule**
-- Dollar limits vary by state: **CA $12,500** (individual), **TX $20,000** (justice court), **NY $10,000** (NYC Civil Court), **FL $8,000**.
+- Dollar limits vary by state and by court level (and sometimes by whether the plaintiff is a person or a business): **check your state's base card / Code Map row** — never use another state's cap.
 - Filing fees are low (often tens of dollars to ~$100); lawyers are usually not required.
 - **Send a demand letter first** — it resolves many disputes in two weeks.
 - Above the limit: file in limited civil court, or waive the excess.
 
 **Why**
-For claims under the limit, small claims is faster and cheaper than any other route. The main risk is **collection** — winning is not the same as getting paid (see US collection tools).
+For claims under the limit, small claims is faster and cheaper than any other route. The main risk is **collection** — winning is not the same as getting paid (see the collection tools in US-48 and US-27).
+
+**Five slots shell**
+- `coverage` — civil money claims within the state's cap; excluded claims (eviction, family, certain torts)
+- `clock` — statute of limitations for the underlying claim; filing deadline
+- `amount` — cap; filing fee; costs; interest
+- `procedure` — demand letter → file in small claims → hearing → judgment → collection
+- `exception` — claim above the cap; defendant has no assets; excluded subject matter
+
+**Three actions, in order**
+1. Send a demand letter with a deadline (e.g., 14 days) and keep proof of delivery.
+2. Look up the local small-claims cap and filing fee; prepare a one-page timeline, receipts, photos, and messages; file.
+3. Serve the defendant and appear; if the claim exceeds the cap, either waive the excess or file in limited civil court.
 
 **When it fails**
 - Claim above the limit.
@@ -422,8 +524,8 @@ For claims under the limit, small claims is faster and cheaper than any other ro
 - Some claims (eviction, certain family matters) are not small-claims.
 
 **Sources**
-- State small claims limits (CA / TX / NY / FL above): secondary compilations, not read in the state codes → 🟡
-- CA: Cal. Civ. Code §1950.5(o) (deposit claims up to $12,500) ⚪
+- State small-claims statutes and court self-help pages — check `protocols/state-base-cards.md` and `code-maps/code-map-51.md` ⚪
+- No federal small-claims statute ⚪
 
 ---
 
@@ -433,8 +535,6 @@ For claims under the limit, small claims is faster and cheaper than any other ro
 > **Federal anchor** · no federal ban (FTC rule vacated/removed — see Rule Status Register); state law governs ✅
 > **Pull** · employment × employer — non-compete clause
 
-> **Five slots shell** — non-compete: status (void/limited/enforceable) · income threshold · notice days · exceptions · effective date
-
 **Rule**
 **The FTC's 2024 non-compete rule is dead.** A federal court set it aside in August 2024, and the FTC formally removed it from the Code of Federal Regulations on **Feb 12, 2026**. So there is **no federal ban**.
 
@@ -443,10 +543,22 @@ State law governs:
 - **Minnesota**: banned (effective July 1, 2023).
 - **Colorado, Washington, Illinois**: enforceability limited by income thresholds and notice requirements.
 - Many other states enforce if reasonable in time and geography.
-- **Florida**: Fla. Stat. §542.335 (reasonableness; court must modify an overbroad restraint) + the 2025 **CHOICE Act** (ss. 542.41–.45: covered noncompete up to 4 years for high earners; 7-day notice, right to counsel, written acknowledgment).
+- **Florida**: Fla. Stat. §542.335 (reasonableness; court must modify an overbroad restraint) + the 2025 **CHOICE Act** (ss. 542.41–.45) — a separate covered-noncompete regime for high earners with notice and counsel conditions (worked details in the FL base card).
 
 **Why**
 The old headline ("FTC banned non-competes") is wrong. The answer depends on the state — and for a California employee, the clause is very likely void.
+
+**Five slots shell**
+- `coverage` — employee vs. employer; sale-of-business exceptions; high earners under a state threshold
+- `clock` — duration, notice, consideration; state-specific limits
+- `amount` — damages or injunction exposure; any statutory limits
+- `procedure` — review the clause → negotiate a carve-out → court challenge or defense; check the choice-of-law clause
+- `exception` — void states; sale of a business; a separate non-solicit or confidentiality clause may still be enforceable
+
+**Three actions, in order**
+1. Check the law of the state where you work (and any choice-of-law clause) before signing, resigning, or accepting a competitor's offer.
+2. Ask for the clause to be narrowed in writing (scope, geography, duration, customers) or for consideration; keep the offer and the signed version.
+3. If the former employer threatens enforcement, get a lawyer and consider a declaratory-judgment action; check the non-solicit and confidentiality clauses too.
 
 **When it fails**
 - You are in a state that still enforces reasonable non-competes.
@@ -466,29 +578,39 @@ The old headline ("FTC banned non-competes") is wrong. The answer depends on the
 > **Federal anchor** · state comprehensive privacy law (e.g. Cal. Civ. Code §1798.100 et seq.) ✅
 > **Pull** · privacy × business — consumer-privacy rights (access / delete / opt-out)
 
-> **Five slots shell** — law name · thresholds · response days · private right of action · opt-out rights
-
 **Rule**
 California residents (CCPA/CPRA, Cal. Civ. Code §1798.100 et seq.):
-1. Right to **know**, **delete**, **correct**, and **opt out** of sale/sharing; limit use of sensitive personal information.
-2. A business must respond within **45 days** (extendable by 45).
-3. **Right to non-discrimination** for exercising these rights.
-4. **B2B and employee data** are covered (since Jan 1, 2023).
-5. Enforcement: **California Privacy Protection Agency** and the state AG; **no private right of action** except data breach.
+- Right to **know**, **delete**, **correct**, and **opt out** of sale/sharing; limit use of sensitive personal information.
+- A business must respond within **45 days** (extendable by 45).
+- **Right to non-discrimination** for exercising these rights.
+- **B2B and employee data** are covered (since Jan 1, 2023).
+- Enforcement: **California Privacy Protection Agency** and the state AG; **no private right of action** except data breach.
 
-Other states (Virginia, Colorado, Connecticut, Utah, Texas, Oregon, Montana) have similar laws with different thresholds.
+Other states (Virginia, Colorado, Connecticut, Utah, Texas, Oregon, Montana, and others — see the Code Map privacy column) have similar laws with different thresholds and effective dates.
 
 **Why**
 The state you live in decides everything. California is the broadest; the "right to opt out" is the most practical lever for ordinary people.
 
+**Five slots shell**
+- `coverage` — state residents; businesses over statutory thresholds; employee/B2B data; sensitive data
+- `clock` — 45 days to respond (extendable by 45); request and appeal windows
+- `amount` — statutory damages only where the law provides them; no private right of action except data breach
+- `procedure` — verified request to know/delete/correct/opt out → response → complaint to the privacy agency or state AG
+- `exception` — not a resident; business below thresholds; exemptions; no private right of action
+
+**Three actions, in order**
+1. Identify your state's privacy law (Code Map privacy column) and the business's request channel; send a verified request to know, delete, correct, or opt out.
+2. Keep proof of the request date and diarize the response deadline (45 days, extendable).
+3. If ignored, complain to the state privacy agency or attorney general; a private suit is available only for a data breach.
+
 **When it fails**
 - You are not a state resident (GDPR applies only if you are in the EU or the company targets EU residents).
-- The business is below the CCPA thresholds (revenue / data volume).
+- The business is below the state-law thresholds (revenue / data volume).
 - "No private right of action" — you must go through the CPPA or AG.
 
 **Sources**
 - CCPA/CPRA, Cal. Civ. Code §1798.100 et seq. ✅
-- State privacy laws (VA/CO/CT/UT/TX/OR/MT) ⚪ — check your state
+- State privacy laws (VA/CO/CT/UT/TX/OR/MT and others) ⚪ — check your state
 
 ---
 

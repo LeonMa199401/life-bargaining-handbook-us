@@ -1,7 +1,7 @@
 ---
 name: life-bargaining-handbook-us
-version: 0.6.1
-status: sample-15-online-v3
+version: 0.6.2
+status: sample-62-online
 display_name: 人生博弈斗争手册（美国版·样板）
 display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
 description_zh: 同一套方法论、针对美国法律环境重新长出来；联网标准：一州一张底座卡＋通用定位算法＋五槽＋规则状态表，判据不写死五十州数值。
@@ -45,8 +45,8 @@ Ask **connecting points** (哪些连接点):
 
 Then resolve:
 
-1. **State** → does it appear in the worked examples (CA/NY/TX/FL/WA)? If not → **do not borrow another state's number**; run the **State Base & Rule Locator** (`protocols/state-data-protocol.md`): load that state's **base card** (one per state, 8 cells, same for every question) → Tag → Code Map → five slots.
-2. **City** → big cities have their own ordinances (rent control, local ARL, minimum wage, 311). Ask "is it one of the big cities?" — overlays go in the State Data Block.
+1. **State** → does it have a full **base card** in the top-15 worked set (CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN)? Yes → load that card (`protocols/state-base-cards.md`, 8 cells). No → **do not borrow another state's number**: take that state's row in `code-maps/code-map-51.md` → run the **State Base & Rule Locator** (`protocols/state-data-protocol.md`): Tag → Code Map → five slots, and mark numbers ⚪ until retrieved.
+2. **City** → big cities have their own ordinances (rent control, local ARL, minimum wage, 311). Ask "which city?" — cell **F** of the state card and `protocols/city-overlays-2026-12-16.md` give the largest city of each top-15 state; other cities → municipal code (⚪ until checked).
 3. **Choice-of-law / arbitration clause** → if the contract picks another state's law (remote work, app ToS), treat the governing law as an open question (see US-02).
 4. **Special jurisdictions → fall back to the general path, do not pretend**: federal employees, military, tribal lands, U.S. territories (PR / VI / GU), and **non-U.S. users** (UK / EU — this edition gives the U.S. rule only; EU users get the DSA note in US-08, UK users get the general path).
 
@@ -95,6 +95,24 @@ Both gates must pass. A close match that fails a gate is not a match.
 | 🟡 Reported | Official guide or multi-source secondary — context, not statute text |
 | ⚪ Unverified | Memory, inference, or lookup failed — label it |
 
+### Output format (every answer — card hit or gap)
+
+Use these nine fields, in this order:
+
+【Tag】structural / operational; counterparty; basis (contract / statute / custom / none)
+【Jurisdiction】state · city · level (Stage −1 connecting point)
+【Locate】tag → sub-topic → Code Map → US-XX (or "gap / out of scope / red line / safety gate")
+【Five slots】coverage=… · clock=… · amount=… · procedure=… · exception=…
+【Answer】one-line judgment + three numbered actions in order (① → ② → ③)
+【Basis】rule IDs + source tags ✅/🟢/🟡/⚪ + checked date for anything retrieved
+【Verify】what the user must check before relying on it
+【Boundary】tool reasoning ≠ court outcome
+【Self-check】① right card or outcome ② state handled ③ three actions pass the executable test ④ no invented citation / no borrowed number ⑤ safety or red line (if relevant)
+
+- **No card (gap)**: also give the six-line gap block in `protocols/next-step-protocol.md` §4 (`Gap` · `Looked up` · `Next step (0–72h)` · `Then` · `Where it goes` · `What would change the answer` · `Stop / get a lawyer if`). `Answer` may be a compact ①/②/③ mirror of `Next step` / `Then` / `Where it goes`.
+- **Out of scope**: one line + three doors + one protective step; no five slots.
+- The same nine fields are the regression format in `tests/README.md`.
+
 ---
 
 ## 3. What is different from the Chinese edition (read this first)
@@ -118,18 +136,18 @@ Both gates must pass. A close match that fails a gate is not a match.
 | ID | Scenario | Core move | Tag (Code Map) |
 |---|---|---|---|
 | US-01 | Fired with no reason | At-will is the default — check the four exceptions | employment |
-| US-02 | Arbitration clause in contract/app | Check the clause before suing — four doors out | federal only |
-| US-03 | Security deposit withheld | State deadline + written forwarding address + itemized statement | **housing（试点）** |
+| US-02 | Arbitration clause in contract/app | Check the clause before suing — four doors out | procedure |
+| US-03 | Security deposit withheld | State deadline + written forwarding address + itemized statement | housing |
 | US-04 | Subscription auto-renewal | Federal click-to-cancel is dead → ROSCA + state ARL | consumer |
-| US-05 | Credit report error | FCRA: 30 days, then delete | federal only |
-| US-06 | Debt collector calls | FDCPA: 30-day written dispute stops collection | federal only |
-| US-07 | Surprise medical bill | No Surprises Act: no balance billing | federal only |
+| US-05 | Credit report error | FCRA: 30 days, then delete | consumer |
+| US-06 | Debt collector calls | FDCPA: 30-day written dispute stops collection | consumer |
+| US-07 | Surprise medical bill | No Surprises Act: no balance billing | consumer |
 | US-08 | Platform account ban | ToS + appeal + contract claim for money | platform |
 | US-09 | Discrimination at work | EEOC charge: 180 / 300 days | employment |
 | US-10 | Unpaid overtime | FLSA: 1.5x over 40 hrs; 2/3 years | employment |
 | US-11 | HOA fine | Notice + hearing + state statute | housing |
 | US-12 | Gift card / prepaid | Federal 5-year expiry rule; state unclaimed property | consumer |
-| US-13 | Small claims | Limits vary $2,500–$25,000; no lawyer needed | procedure |
+| US-13 | Small claims | Limits vary by state (base card / Code Map); no lawyer needed | procedure |
 | US-14 | Non-compete | No federal ban — state law governs | employment |
 | US-15 | Data privacy | CCPA/CPRA for California; state laws vary | privacy |
 
@@ -137,13 +155,13 @@ Both gates must pass. A close match that fails a gate is not a match.
 
 **US-16 … US-60 (45 more, added v0.5.0)** — employment 16–25 (final pay · UI · FMLA · ADA · harassment · workers' comp · retaliation · deductions/tips · misclassification · background checks) · consumer 26–37 (TCPA · debt suit · identity theft · Reg E · student loans · timeshare · lemon · undelivered goods · FCBA · credit repair · hospital aid · insurance) · housing 38–46 (eviction · repairs · retaliation · entry · rent increase · lockout · screening · roommates · foreclosure) · platform 47–51 (breach · gig deactivation · NCII/doxxing · deepfake · marketplace) · public 52–56 (FOIA · fair hearing · SSDI · police · voting) · extras 57–60 (OSHA · voucher discrimination · payday · court fines).
 
-*Open `criteria/us-criteria-62.md` for the full text of each (Rule → Why → Five slots → Three actions → When it fails → Sources). Potential micro-topics without a card yet are marked `gap` in `protocols/tag-subtopics.md`.*
+*Open `criteria/us-criteria-62.md` for the full text of each (Rule → Why → Five slots shell → Three actions, in order → When it fails → Sources). Card IDs by sub-topic are in `protocols/tag-subtopics.md`; potential micro-topics without a card yet are marked `gap` there.*
 
 ---
 
 ## 5. State Base & Rule Locator — one base per state, any question (⭐ v0.3.0)
 
-**Read `protocols/state-data-protocol.md` (SBL v2.0) in full.** In short — two invariants:
+**Read `protocols/state-data-protocol.md` (SBL v2.1) in full.** In short — two invariants:
 
 **Invariant 1 — one base card per state (8 cells), the same for every question**
 A code entry & search pattern · **B Code Map** (topic → code/chapter — the locator's core) · C procedure base (small-claims cap · filing fee · lawyer? · appeal de novo · SOL · arbitration act) · D agencies · E flags (rent_control · ARL · wage floor · FEPA · mini-WARN · noncompete · privacy) · F city overlay · G federal floor (FLSA · FCRA · FDCPA · WARN · FAA · NSA) · H check meta.
@@ -171,7 +189,7 @@ A code entry & search pattern · **B Code Map** (topic → code/chapter — the 
 
 - **Before any answer rests on a federal rule**: check the register. If the rule is **VACATED / WITHDRAWN** → never cite it as authority; say when it died (🟢 case) and give the substitute.
 - **Must re-check before answering** when: the rule is <3 years old · has been litigated · its tag is ⚪/🟡 · the user says "I heard it changed" · the register row is >6 months stale.
-- **Quarterly sweep** (§5 of the register): federalregister.gov → agencies (FTC/DOL/EEOC/CFPB) → CA/NY/TX/FL/WA legislature & AG → appellate courts.
+- **Quarterly sweep** (§5 of the register): federalregister.gov → agencies (FTC/DOL/EEOC/CFPB) → the 15 top-state legislatures & AGs → appellate courts.
 - **Conflict** (found ≠ stored) → answer on the current value + log `CONFLICT | …` + fix next version (mirrors the Chinese edition's "conflict triggers maintenance").
 
 ---
@@ -220,6 +238,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.6.2** — full QA pass (decision · execution · operational · output · accuracy · structure): old 15 cards rewritten to the template (**Five slots shell** with 5 bullets + **Three actions, in order** with 3 steps); all state-specific numbers removed from `criteria/` (worked examples now live only in `protocols/state-base-cards.md`); US-02 tag `federal only` → `procedure`; state base cards gain cells **G** and **H**; SKILL gains the nine-field **Output format**; stale references fixed (Stage −1, SDP, README, tests README, tag index, RSR sweep, code-map note, Chinese notes); `verify_repo.py` now checks three actions, five slots, topic tags and G/H cells.
 - **v0.6.1** — added **`protocols/next-step-protocol.md`** (Stage 3 gap playbook: out-of-scope branch · D1–D4 triage · executable test · five slots for gaps · six-line gap block · stop rules · **rule of 3** against card inflation); SKILL Stage 3 rewritten to point to it; SDP §5 gains a `gap` exit; tests README adds the executable-next-step scoring bar.
 - **v0.6.0** — from the 50-question test and follow-up: **62 issue cards** (added **US-61 child labor/minors**, **US-62 NLRA §7 wage discussions**); **city overlays** for the largest city of each top-15 state (`protocols/city-overlays-2026-12-16.md`, cell **F** of every base card); `protocols/tag-subtopics.md` gaps 童工 / 工会 → cards.
 - **v0.5.1** — after the **50-question realistic-voice test** (online standard, 2026-12-16): added RSR row for the vacated **DOL 2024 overtime salary-level rule** (removed 2026-05-14; $684/week restored); FL base card + US-14 note the 2025 **CHOICE Act**; US-29 adds the §1005.6(b)(3) late-notice limit; tag-subtopics adds **child-labor gap** and out-of-pack family/criminal; OH card notes the Columbus source-of-income ordinance.
@@ -233,5 +252,5 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 - **v0.2.0** — online standard: added **Stage −1 Jurisdiction Step** (connecting points + city overlay + special jurisdictions); new `protocols/state-data-protocol.md` (five steps, 10 classes, 51-jurisdiction entry table, conflict/cannot-retrieve exits); new `protocols/rule-status-register.md` (alive/dead + quarterly sweep); US-03 becomes the SD-1 pilot; each criterion gains a parameter slot.
 - **v0.1.1** — after the 20-question English-reader test: "which state" as question 0 (now folded into Stage −1); US-03 state-not-in-table fallback; source tags aligned with `protocols/verification-log.md`.
 - **v0.1.0** — sample: 15 criteria, method skeleton, source discipline.
-- **Next**: (1) fill the five worked-example base cards (CA / NY / TX / FL / WA) fully from primary sources; (2) run the deposit pilot (US-03) end-to-end with real retrieval on 3 states (CA / GA / WA) through the Locator; (3) fill the other 46 jurisdictions' base cards in the same 8-cell shape (one card per state, not a per-issue table); (4) quarterly sweep per `protocols/rule-status-register.md`.
+- **Next**: (1) quarterly sweep per `protocols/rule-status-register.md` §5 (federal register → agencies → the 15 top-state legislatures/AGs → appellate courts); (2) gaps marked `gap` in `protocols/tag-subtopics.md` — add a card only when the rule of 3 is met (`protocols/next-step-protocol.md` §6), otherwise patch an existing card's "When it fails"; (3) add base cards for the remaining 36 jurisdictions as they are needed (their Code Map rows exist).
 - **Caveat**: not legal advice. Statutes and rules change; every citation carries the date it was checked.

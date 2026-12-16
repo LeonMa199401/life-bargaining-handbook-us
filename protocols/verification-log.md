@@ -3,7 +3,7 @@
 > *Internal verification log (Chinese). Machine-readable provenance for the numbers used in `criteria/` and `code-maps/`. Tag legend: ✅ = primary text read · 🟡 = official guide / multi-source secondary · ⚪ = not verified.*
 
 > 检查日期：2026-12-15 / 16
-> 用途：记录 15 条判据中每一个具体数字、期限的出处，并标出 2025–2026 年发生变动的规则。
+> 用途：记录**首批 15 条判据（US-01…US-15）**中每一个具体数字、期限的出处，并标出 2025–2026 年发生变动的规则；后续 US-16…US-62 与州底座卡的来源见各卡 `Sources`、`protocols/state-base-cards.md` 与 `tests/report-*.md`。
 > 标级：✅ 已读一手文本 ／ 🟡 二手报道 ／ ⚪ 未核验
 
 ---

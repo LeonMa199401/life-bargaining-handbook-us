@@ -39,9 +39,9 @@
 - <citation> <tag>
 - <citation> <tag>
 
-**Parameter slot** (if state-specific: point to the code-map row / SDP class; keep numbers out)
-- `code-map`: `<state → code · chapter>`
-- `lookup`: `protocols/state-data-protocol.md` §2 (locator) → §3 (five slots)
+**State lookup** (keep numbers out — the five-slot shell above is the only parameter block)
+- `code-map`: `<state → code · chapter>` (row in `code-maps/code-map-51.md`)
+- `lookup`: `protocols/state-data-protocol.md` §2 (locator) → §3 (five slots); worked examples live in `protocols/state-base-cards.md`
 
 ---
 

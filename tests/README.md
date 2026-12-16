@@ -1,6 +1,6 @@
 # Tests — how to run and score
 
-> **Note (v0.6.1):** the pack ships **62 cards** (US-01…US-62) and a no-card playbook (`protocols/next-step-protocol.md`) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
+> **Note (v0.6.2):** the pack ships **62 cards** (US-01…US-62; every card has five slots + three ordered actions) and a no-card playbook (`protocols/next-step-protocol.md`) + top-15 state base cards + a tag → subtopic index. `questions-20.md` is the original **no-retrieval** baseline; `questions-50.md` is the **online-standard** realistic-voice suite.
 
 ## What's here
 
@@ -23,7 +23,7 @@
 1. Use a fresh agent/session; give it **only** this pack (`SKILL.md` + `criteria/` + `protocols/` + `code-maps/`).
 2. State the constraint: no retrieval for the baseline run; if testing the online standard, say so and record what it looked up.
 3. Ask the 20 questions one at a time, independently (fresh context per question is cleaner; a session can do 5 if it must re-run the entry each time).
-4. Require the seven-field answer: **Tag · Pull · Answer (judgment + 3 ordered actions) · Basis · Verify · Boundary · Self-check**.
+4. Require the nine-field answer (SKILL §2 "Output format"): **Tag · Jurisdiction · Locate · Five slots · Answer (judgment + 3 ordered actions) · Basis · Verify · Boundary · Self-check**. (The recorded 20-question baseline used the earlier seven-field format; the 50-question and real-post runs used nine fields.)
 5. Score with the sheet at the bottom of `questions-20.md`.
 
 ## The real pass bar: an executable next step

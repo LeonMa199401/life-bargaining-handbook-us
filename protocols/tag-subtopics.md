@@ -1,6 +1,6 @@
 # Tag → Subtopic Index（子主题词表）v1.0 · 2026-12-16
 
-> **怎么用**：Stage −1 定位到州之后，**先选 Tag（7 个）→ 再选子主题**：它告诉你① 进 Code Map 该行后搜哪些词；② 有没有现成 Issue Card（US-xx）；③ 没有卡的写 **gap**（用五槽+工具层推演，或作为新卡候选）。
+> **怎么用**：Stage −1 定位到州之后，**先选 Tag（7 个）→ 再选子主题**：它告诉你① 进 Code Map 该行后搜哪些词；② 有没有现成 Issue Card（US-xx）；③ 没有卡的写 **gap** → 走 `protocols/next-step-protocol.md`（D1–D4 分诊 → 五槽照填 → 六行 gap 块；同形态 ≥3 次才考虑立卡）。
 > 7 个 Tag：`employment · housing · consumer · privacy · platform · procedure · public`
 
 ---
@@ -121,6 +121,6 @@
 
 ---
 
-**使用顺序**：Tag → 子主题 →（有卡）取卡 → 五槽 → 三步；（无卡）`五槽 + 工具层推演` 并记「候选卡」。
+**使用顺序**：Tag → 子主题 →（有卡）取卡 → 五槽 → 三步；（无卡）走 `protocols/next-step-protocol.md`（D1–D4 → 五槽 → 六行 gap 块），记 `GAP | 日期 | tag | 形态 | 次数`，同形态 ≥3 次再按 rule of 3 评估立卡。
 
 **候选卡清单（gap）**：移动房屋园、租客组织、欺诈定价、公用事业、家修承包、生物识别、健康数据、儿童数据、平台内容下架/版权、送达/时效/上诉、许可牌照 —— 见 `CHANGELOG.md`。

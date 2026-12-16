@@ -91,17 +91,33 @@ for i in range(1, len(parts) - 1, 2):
     cards[parts[i]] = parts[i + 1]
 if len(cards) != 62:
     errors.append("criteria: expected 62 US-NN cards, found %d" % len(cards))
-required = ("**Rule**", "**Why**", "**When it fails**", "**Sources**")
+required = ("**Rule**", "**Why**", "**When it fails**", "**Sources**",
+            "**Five slots shell**", "**Three actions, in order**")
+TAGS = ("employment", "housing", "consumer", "privacy", "platform", "procedure", "public")
+SLOTS = ("coverage", "clock", "amount", "procedure", "exception")
 for cid, body in cards.items():
     for r in required:
         if r not in body:
             errors.append("criteria %s: missing %s" % (cid, r))
     if "Five slots" not in body:
         errors.append("criteria %s: missing five-slot shell" % cid)
+    for s in SLOTS:
+        if s not in body:
+            errors.append("criteria %s: five-slot term missing: %s" % (cid, s))
+    m_act = re.search(r"(?ms)\*\*Three actions, in order\*\*(.*?)\*\*When it fails\*\*", body)
+    if not m_act:
+        errors.append("criteria %s: three-actions section not found before When it fails" % cid)
+    elif len(re.findall(r"(?m)^\d\. ", m_act.group(1))) != 3:
+        errors.append("criteria %s: three-actions section must have exactly 3 numbered steps" % cid)
+    m_tag = re.search(r"\*\*Topic tag\*\*\s*·\s*`([^`]+)`", body)
+    if not m_tag:
+        errors.append("criteria %s: no topic tag" % cid)
+    elif m_tag.group(1).strip() not in TAGS:
+        errors.append("criteria %s: topic tag '%s' is not one of the 7 tags" % (cid, m_tag.group(1).strip()))
     if not re.search(r"[✅🟢🟡⚪]", body):
         errors.append("criteria %s: no source tag" % cid)
 if not errors:
-    ok.append("criteria: %d cards with Rule/Why/When it fails/Sources + five slots" % len(cards))
+    ok.append("criteria: %d cards with Rule/Why/Five slots shell/Three actions/When it fails/Sources + valid tag" % len(cards))
 
 # --- 5. code map: 51 rows, 8 columns -------------------------------------
 cm = read("code-maps/code-map-51.md")
@@ -150,7 +166,12 @@ st = re.findall(r"(?m)^### ([A-Z]{2}) ", sbc)
 if len(st) != 15 or len(set(st)) != 15:
     errors.append("state-base-cards: expected 15 state cards, found %d (%s)" % (len(st), ",".join(st)))
 else:
-    ok.append("state-base-cards: 15 states (%s)" % " ".join(st))
+    bl = re.split(r"(?m)^### [A-Z]{2} ", sbc)[1:]
+    for code, body in zip(st, bl):
+        for cell in ("**G 联邦地板**", "**H 核验元**"):
+            if cell not in body:
+                errors.append("state-base-cards: %s missing cell %s" % (code, cell))
+    ok.append("state-base-cards: 15 states with cells A-H (%s)" % " ".join(st))
 ts = read("protocols/tag-subtopics.md")
 tags = ["employment", "housing", "consumer", "privacy", "platform", "procedure", "public"]
 missing_tags = [x for x in tags if not re.search(r"(?m)^## \d+\. " + x + r"[（ ]", ts)]

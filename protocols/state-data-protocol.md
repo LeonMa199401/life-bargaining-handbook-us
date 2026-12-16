@@ -1,7 +1,7 @@
-# State Base & Rule Locator (SBL) v2.0 — 2026-12-16
+# State Base & Rule Locator (SBL) v2.1 — 2026-12-16
 
 > **为什么从 v0.2 改**：v0.2 把取数办法按 10 个问题类写成 10 张模板（SD-1…SD-10）——**问题无限，模板就永远写不完**，每出新问题都要新模板。
-> **v2.0 (2026-12-16)** 五张样例底座卡已填实（CA/NY/TX/FL/WA）。
+> **v2.1 (2026-12-16)** 15 个人口州底座卡已填实（`protocols/state-base-cards.md`，含 15 城市叠加层）；其余 36 法域走 Code Map + 运行时取数。
 > **本版**：**一州一张「州底座卡」（与问题无关）＋ 一套通用「定位算法」（与问题无关）＋ 五个固定槽位（与问题无关）**。不再有「类」——只剩「给问题打主题标签 → 在 Code Map 里查一次表」。
 
 ---
@@ -76,7 +76,7 @@ H stale_after=6m
 
 **Step 4 · 填五槽**（§3）— 不是按类定字段，是按槽抓条文
 
-**Step 5 · 回判据 / 推演** — 有判据 → 填槽（判据的「参数槽」＝这五槽）；没判据 → 五槽 + 工具层推演，并记「候选判据」（走三问再立）
+**Step 5 · 回判据 / 无卡路径** — 有判据 → 填槽（判据的五槽壳＝这五槽）；没判据 → 走 `protocols/next-step-protocol.md`（D1–D4 分诊 → 五槽照填 → 六行 gap 块 → 记 GAP 台账，同形态 ≥3 次再按 rule of 3 评估立卡）
 
 ### 产出（State Data Block · 任何类同形）
 
@@ -106,7 +106,7 @@ H stale_after=6m
 ## 4. 州底座卡（15 人口州 → `protocols/state-base-cards.md`）
 
 **完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN（人口前 15，核于 2026-12-16）。
-- 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限等） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control） · F 城市叠加 ⚪ · G 联邦地板（统一） · H 核验元。
+- 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限等） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control） · F 城市叠加（15 州最大城市已核，详见 `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一） · H 核验元。6 张卡另附**押金五槽**样例（截至 2026-12-16）。
 - 其余 36 法域：`code-maps/code-map-51.md` v1.1（51 行全核）定位法典 → `§2` Locator → `§3` 五槽。
 - 已验证押金五槽（样例，核于 2026-12-16）：CA 21 日 （腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）。
 - **数值仍以运行时复核为准**（SDP §5）。
@@ -199,5 +199,5 @@ H stale_after=6m
 3. **Code Map**：标签 → 哪本法典/哪章（卡上 B 格，一次查表）
 4. **定位条文**：同义词 → 邻接条 → 阶梯（州→市→联邦→机构→判例→无）
 5. **填五槽**：coverage · clock · amount · procedure · exception
-6. **回判据/推演**：有 → 填槽；无 → 五槽＋工具＋记候选
+6. **回判据 / 无卡**：有 → 填槽；无 → 走 Next-Step Protocol（D1–D4 → 五槽 → 六行 gap 块 → 记 GAP）
 7. **标级记元**：✅/🟡/⚪ ＋ 查于日期 ＋ 条文号；取不到 → 三动作照给＋自查入口

@@ -1,55 +1,62 @@
-# 人生博弈斗争手册 · 美国版样板（v0.3.3）— 使用说明
+# 人生博弈斗争手册 · 美国版（v0.6.2）— 中文说明
 
-> 这不是翻译，是「同一套刀、换一套案件」＋「联网标准」。
-> 更新：2026-12-16 ｜ 规模：15 条判据 ＋ 州底座卡 ＋ 通用定位算法 ＋ 五槽 ＋ 规则状态表
+> 不是翻译，是「同一套方法、换一套法源」＋「联网标准」。
+> 更新：2026-12-16 ｜ 规模：62 条判据壳 ＋ 15 张州底座卡（各附最大城市叠加层）＋ 51 法域 Code Map ＋ 规则状态表 ＋ 无卡路径规程
 
 ---
 
-## 五个文件
+## 文件分工
 
 | 文件 | 是什么 |
 |---|---|
-| `SKILL.md` | 主文件：Stage −1 法域定位 → 三阶入口 → 判据索引（Tag 列）→ 州底座与定位 → 规则状态表 → 工具层 → 红线 |
-| `criteria/us-criteria-62.md` | 15 条判据全文：四部件 ＋ **五槽**（coverage · clock · amount · procedure · exception）＋ Tag |
-| `protocols/state-data-protocol.md` | **SBL v2.0（州底座＋定位器）**：一州一张底座卡（8 格）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 五州样例 · 51 法域入口表 · 三出口 |
-| `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING；季度扫 4 个源；什么时候必须复核 |
-| `protocols/verification-log.md` | 逐条数字出处与日期（中文）；2025—2026 规则变动清单 |
+| `SKILL.md` | 主文件：Stage −1 法域定位 → 三阶入口 → 九字段输出格式 → 62 卡索引 → 州底座与定位 → 规则状态表 → 工具层 → 红线 |
+| `criteria/us-criteria-62.md` | 62 条判据全文：Rule → Why → Five slots shell（5 槽）→ Three actions, in order（3 步）→ When it fails → Sources；**卡内不写州数值** |
+| `criteria/_TEMPLATE_issue-card.md` | 新卡模板（含 3 道回归题与提交前自检） |
+| `protocols/state-data-protocol.md` | **SBL v2.1**：一州一张底座卡（8 格 A–H）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 51 法域入口表 · 四个出口（取不到 / 冲突 / 无检索 / 缓存） |
+| `protocols/state-base-cards.md` | 15 个人口州完整底座卡（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN；核于 2026-12-16；6 州附押金五槽样例） |
+| `protocols/city-overlays-2026-12-16.md` | 15 州最大城市的叠加条例（F 格） |
+| `protocols/tag-subtopics.md` | 7 个 Tag → 子主题 → 检索词 → 卡 ID / gap |
+| `protocols/next-step-protocol.md` | **Stage 3 无卡路径**：范围外分流 → D1–D4 分诊 → 可执行测试 → 五槽照填 → 六行 gap 块 → 停止规则 → rule of 3 反立卡膨胀 |
+| `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING／SUNSET；触发复核；季度扫 |
+| `protocols/verification-log.md` | 首批 15 条判据逐条数字出处（中文）；2025–2026 规则变动清单 |
+| `code-maps/code-map-51.md` | 51 法域 × 主题 → 法典/章（v1.1，全核于 2026-12-16）；原始核验在 `verification-2026-12-16/` |
+| `tests/` | 20 题基线（无检索）· 50 题口吻（联网）· 50 条真实帖（联网）· 押金试点 · 无卡规程试点；逐题原文与报告 |
 
 ---
 
-## v0.3.0 改了什么：从「每类一张模板」改为「一州一张底座 ＋ 一套定位算法」
-
-**v0.2.0 的毛病**：把取数办法按 10 个问题类写成 10 张模板（SD-1…SD-10）——**问题无限，模板就永远写不完**，每出新问题都要新模板。
-**v0.3.0 的改法**：
+## 四个不变式
 
 | 不变式 | 是什么 | 落在哪 |
 |---|---|---|
-| **一州一底座** | 每州**一张卡 · 8 格**（法源入口 / **Code Map 主题→法典章** / 程序底座 / 机构 / 开关 flags / 城市叠加 / 联邦地板 / 核验元）——**答十个问题只要一张** | `protocols/state-data-protocol.md` §1、§4 五州样例 |
-| **一题一算法** | 任何问题走**同一条定位序列（五步）**：定位 → **Tag**（employment/housing/consumer/privacy/platform/procedure/public）→ 读 **Code Map**（一次查表）→ 章内定位（同义词表 → 邻接条 → 阶梯）→ **填五槽** | `protocols/state-data-protocol.md` §2 |
-| **五槽** | 所有问题共享五个空位：**coverage · clock · amount · procedure · exception**——判据的「参数槽」就是这五槽；不再按类定字段 | `protocols/state-data-protocol.md` §3 |
-| **应不了的那部分** | 规则会死（click-to-cancel 已被撤销、竞业禁令已移除）→ 状态词表 ＋ 触发复核 ＋ 季度扫 | `protocols/rule-status-register.md` |
+| **一州一底座** | 每州一张卡、固定 8 格（法源入口 / **Code Map** / 程序底座 / 机构 / 开关 / 城市叠加 / 联邦地板 / 核验元）；答十个问题只用一张 | `protocols/state-base-cards.md`（15 州）、`protocols/state-data-protocol.md` §1 |
+| **一题一算法** | 定位 → Tag（7 个）→ Code Map → 章内定位（同义词·邻接条·阶梯）→ 填五槽 | `protocols/state-data-protocol.md` §2 |
+| **五槽** | 所有问题共用：coverage · clock · amount · procedure · exception；判据壳就是这五槽 ＋ 三步动作 | `protocols/state-data-protocol.md` §3 |
+| **无卡也是规程** | 没命中判据 → 不硬套、不自由发挥：D1–D4 分诊 → 五槽 → 六行 gap 块 → 可执行下一步；同形态 ≥3 次才考虑立卡 | `protocols/next-step-protocol.md` |
 
-**新问题怎么加**：只加判据（五槽壳 + 一个 Tag）——**底座不动、模板不增**。
-
-**数值规则**：数字不是底座卡的独立字段，是 B/C/E 格下钻后用五槽填出来的；判据里的数字是**已验证样例**（带日期、带州名）；其他州 → 查 Code Map 填五槽；取不到 → 三步动作照给 + ⚪，**绝不借他州数字**。
+**数值规则**：州数值不进判据卡、不进 SKILL；存在底座卡里的只是「带日期、带州名的已验证样例」，其他州/其他日期以运行时检索为准；取不到 → ⚪ ＋ 三步动作照给 ＋ Code Map 入口自查，**绝不借他州数字**。
 
 ---
 
 ## 三个最硬的发现（说明为什么不能翻译）
 
-1. **中国最热的「被裁拿 N」在美国不存在**——at-will 默认；US-01 反过来写：先查四个例外，查不到就追欠你的钱。
-2. **两条规则死了，网上还在传它们活**——FTC click-to-cancel（2025-07-08 撤销）与 FTC 竞业禁令（2024-08 撤销、2026-02-12 移除）。→ 这就是为什么要 `protocols/rule-status-register.md`。
-3. **命门在期限和程序**——EEOC 180/300 天、FCRA 30 天、FDCPA 30 天、FLSA 2/3 年、押金州差异、WARN 60 天、仲裁四道门。
+1. **中国最热的「被裁拿 N」在美国不存在**——at-will 默认；US-01 反过来写：先查四个例外（歧视/报复、书面承诺、just-cause、WARN），查不到就追「不管怎样都欠你的钱」。
+2. **两条规则死了，网上还在传它们活**——FTC click-to-cancel（2025-07-08 被第八巡回撤销）、FTC 竞业禁令（2024-08 撤销、2026-02-12 从 CFR 移除）。→ 所以必须有 `protocols/rule-status-register.md`。
+3. **命门在期限和程序**——EEOC 180/300 天、FCRA 30 天、FDCPA 30 天、FLSA 2/3 年、押金州差异、WARN 60 天、强制仲裁的四个例外。
 
 ---
 
-## 下一步（v0.3.0 之后）
+## 测试与当前判断
 
-1. **五张样例底座卡补全**（CA/NY/TX/FL/WA）：从一手源把 8 格填满（Code Map 是全州通用的定位表，值得一次填实）
-2. **用定位器跑押金试点**：CA / GA / WA 三州真检索（一州一手、一州打不开、一州缺 → 看是不是照 SBL 给出的「五槽＋三步＋⚪」）
-3. **其余 46 法域一张一张填同样的 8 格**（不是 50 州 × N 类）
-4. **季度扫启动**：Federal Register → FTC/DOL/EEOC/CFPB → 五州立法/AG → 上诉法院
+- **20 题基线**（无检索）：结构 20/20，命中 15，编造条号 0。
+- **50 题口吻**（联网）：50/50 结构；45 卡命中 + 2 缺口 + 1 范围外 + 1 红线 + 1 安全；死规则陷阱 3/3。
+- **50 条真实帖**（Law/Workplace/Money StackExchange）：50/50 结构；39 卡命中 + 11 缺口/范围外；可执行答案 50/50；借州 0、编造 0。
+- **无卡规程试点**：4 道真实 gap 题重跑 → 4/4 六行块、4/4 五槽、4/4 可执行测试。
+- 结论：**命中率是覆盖指标，不是质量指标**；质量线 = 可执行下一步 + 对的 forum + 不编条号 + 不借州数。
 
 ---
 
-**一句话**：v0.1 证明「方法层可搬、判据层必须重写」；v0.2 把数值挪到运行时；v0.3 把「按问题类建模板」也拆了——**一州一张底座（8 格）＋ 一套定位算法（五步）＋ 五个固定槽，任何问题都从同一张卡出发**。
+## 下一步
+
+1. 季度扫（`protocols/rule-status-register.md` §5）：联邦公报 → 机构 → 15 州立法/AG → 上诉法院。
+2. 缺口池（`protocols/tag-subtopics.md` 标 `gap` 的子主题）：同形态被真实问题撞上 ≥3 次 → 按 rule of 3 评估立卡；优先给已有卡的 When it fails 打一行补丁。
+3. 其余 36 州：Code Map 已有；需要时按 SDP §1 模板补底座卡。
