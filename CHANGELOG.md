@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.8.0 — 2026-12-16 · standard-card fill-in pass (deposit five slots · C/E columns · 50 cities)
+- **Deposit five slots for all 36 standard cards** (`protocols/state-base-cards.md`): each gains a `押金五槽` line — deadline + trigger · itemization · normal wear · penalty · cap, with cites and ✅/🟡/⚪ tags. Deposit samples now cover **42/51** cards (6 detailed + 36 standard).
+- **C column** for the 36 standard cards: verified **filing fee / lawyer / appeal de novo** per state (still-unknown points left ⚪); small-claims cap corrections where the law changed.
+- **E column** negative findings filled: **mini_WARN** (0/1), **rent_control** (statewide / preemption / none), **ARL** (general automatic-renewal law 0/1), plus other flags touched by the research.
+- **City overlays extended 15 → 50 cities** (`protocols/city-overlays-2026-12-16.md`): added the largest city of each of the 35 remaining standard jurisdictions (DC needs none — city = state); each cell F now points to the overlay.
+- **Notable corrections**: AL deposit return 60 days (§35-9A-201, not the old 35); CO HB25-1249 effective 2026-01-01; CT 21 days / 15 days after forwarding address; ID small-claims cap $5,000 → $15,000 (2026 ch. 196); MA and MN mini-WARN = 0; MD ARL cite §14-1328; OK deposit return 45 days; SD deposit return 21 days (SL 2026 ch. 179); SC magistrate fee → $105 from 2027-01-01; WI small-claims filing total $124 (Milwaukee $131.50); VT card flags a conflict between §5531 ($10,000) and the official form ($5,000).
+- **SDP → SBL v2.3**; SKILL / README / docs updated; `verify_repo.py` now requires a `押金五槽` line in every card and ≥50 city sections. Research notes: `_state_cards_batch2/（batchA–F，工作区，不在仓库内）` (verified 2026-12-16).
+
 ## v0.7.0 — 2026-12-16 · 51-jurisdiction state base cards complete
 - **Added the remaining 36 standard state base cards** to `protocols/state-base-cards.md` (AL AK AR CO CT DE HI ID IN IA KS KY LA ME MD MA MN MS MO MT NE NV NH NM ND OK OR SC SD UT VT WV WI WY DC), same 8-cell template A–H as the 15 detailed cards.
 - **B Code Map**: employment/housing/consumer/procedure/privacy copied from the verified `code-maps/code-map-51.md` v1.1; added **`public`** (state open-records statute + cite) for every state.

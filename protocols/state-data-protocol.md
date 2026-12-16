@@ -1,6 +1,7 @@
-# State Base & Rule Locator (SBL) v2.2 — 2026-12-16
+# State Base & Rule Locator (SBL) v2.3 — 2026-12-16
 
 > **为什么从 v0.2 改**：v0.2 把取数办法按 10 个问题类写成 10 张模板（SD-1…SD-10）——**问题无限，模板就永远写不完**，每出新问题都要新模板。
+> **v2.3 (2026-12-16)** 二轮补齐：36 张标准版卡加 **押金五槽**（合计 42/51 卡有押金样例）· **C 列**（filing fee / lawyer / appeal de novo）与 **E 列阴性项**（mini_WARN / rent_control / ARL）逐州补核 · **城市叠加层扩到 50 城**（51 法域最大城市，DC 市=州）。
 > **v2.2 (2026-12-16)** **51 法域底座卡已全部建成**（`protocols/state-base-cards.md`：15 个人口州详版，含押金样例与 15 城叠加层；其余 36 法域标准版，8 格满、未核标 ⚪）。
 > **本版**：**一州一张「州底座卡」（与问题无关）＋ 一套通用「定位算法」（与问题无关）＋ 五个固定槽位（与问题无关）**。不再有「类」——只剩「给问题打主题标签 → 在 Code Map 里查一次表」。
 
@@ -46,7 +47,7 @@ H stale_after=6m
 
 ## 2. 通用定位算法（Locator）— 任何问题 · 五步 · 15 秒
 
-> **Tag → 子主题词表见 `protocols/tag-subtopics.md`**（7 个 Tag × 子主题 → 搜什么词 → 哪张卡 / `gap`）。**15 人口州完整底座卡见 `protocols/state-base-cards.md`**（§4 指向）。
+> **Tag → 子主题词表见 `protocols/tag-subtopics.md`**（7 个 Tag × 子主题 → 搜什么词 → 哪张卡 / `gap`）。**51 法域完整底座卡见 `protocols/state-base-cards.md`**（§4 指向）。
 
 **Step 1 · Tag** — 给问题打 1—2 个主题标签：
 `employment｜housing｜consumer｜privacy｜platform｜procedure｜public`
@@ -106,9 +107,9 @@ H stale_after=6m
 ## 4. 州底座卡（51 法域 → `protocols/state-base-cards.md`）
 
 **完整底座卡见 [`protocols/state-base-cards.md`](state-base-cards.md)** —— 51 法域全建（2026-12-16）：15 个人口州详版（CA · TX · FL · NY · PA · IL · OH · GA · NC · MI · NJ · VA · WA · AZ · TN）＋ 其余 36 法域标准版（AL…WY + DC）。
-- 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限等） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control） · F 城市叠加（15 州最大城市已核，详见 `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一） · H 核验元。6 张卡另附**押金五槽**样例（截至 2026-12-16）。
-- 其余 36 法域：标准版卡已建（8 格满）；B 的 5 列取自 `code-maps/code-map-51.md` v1.1，F 格只到「最大城市＋市政法典入口」，城市叠加未核 ⚪。格内未标 ✅ 的一律先当 ⚪，按 `§2` Locator → `§3` 五槽取数。
-- 已验证押金五槽（样例，核于 2026-12-16）：CA 21 日 （腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）。
+- 每卡 8 格：A 入口 · B Code Map · C 程序底座（小额上限 + filing fee / lawyer / appeal de novo） · D 机构 · E 开关（ARL / 竞业 / 隐私 / FEPA / rent_control / mini_WARN） · F 城市叠加（**50 城**已核：15 人口州最大城市 + 36 标准版法域最大城市，详见 `protocols/city-overlays-2026-12-16.md`） · G 联邦地板（统一） · H 核验元。**押金五槽**样例 **42/51 卡**（6 张详版 CA·NY·TX·FL·WA·GA + 36 张标准版）。
+- 其余 36 法域：标准版卡已建（8 格满）；B 的 5 列取自 `code-maps/code-map-51.md` v1.1；C 列 filing fee / lawyer / appeal de novo 与 E 列阴性项已于 2026-12-16 二轮逐州补核（仍取不到者留 ⚪）；F 格为最大城市叠加层要点。格内未标 ✅ 的一律先当 ⚪，按 `§2` Locator → `§3` 五槽取数。
+- 已验证押金五槽（样例，核于 2026-12-16，节选）：CA 21 日（腾退起）· NY 14 日 · TX 30 日（书面新地址触发）· FL 15/30 日 · WA 30 日 · GA 30 日（无法定倍数）· AL 60 日 · CO 30 日（HB25-1249，2026-01-01 起）· MS 45 日（终止+交房+催告）· OK 45 日 · SD 21 日（SL 2026 ch.179）· WI 21 日 · WY 30 日（以较晚者为准）。**其余各州见各卡 `押金五槽` 行**。
 - **数值仍以运行时复核为准**（SDP §5）。
 
 ---

@@ -1,4 +1,6 @@
-# Code Map 51 — 主题 → 法典名（定位表）v1.1 · 2026-12-16
+# Code Map 51 — 主题 → 法典名（定位表）v1.2 · 2026-12-16
+
+> **v1.2（2026-12-16 二轮）**：procedure 列更正两处小额上限 — **ID $5,000 → $15,000**（2026 ch. 196）· **ME $6,000 → $10,000**（2026-01-01 起）。其余 49 行同 v1.1。
 
 > **怎么用**：读懂「哪个主题去哪本法典」即可，**不用背条文号**。先取州底座卡（SDP §1）→ 本表找该州的 `employment / housing / consumer / procedure / privacy` 列 → 进对应法典官网搜同义词（SDP §2 同义词表）。
 > **等级**：**51 行全部核于 2026-12-16**（4 批子代理逐州查官方法典/法院/AG 站＋隐私追踪源；原始报告存 `_verify_codemap_2026-12-16/`）。`H`＝各格均对到官方原文/官方页；`M`＝有一格是「阴性发现」（如"无综合隐私法"）或名称仍待确认（标 ⚪）。
@@ -22,14 +24,14 @@
 | **FL** | leg.state.fl.us | Fla. Stat. Title XXXI（Ch. 440–448） | Ch. 83 Part II（§83.49 押金） | Ch. 501（FDUTPA） | Fla. Sm. Cl. R.；**$8,000** | FIPA（Ch. 501.171）＋FDBR（Ch. 501.70 · 2024）⚪ | H |
 | **GA** | georgiacommons.org | Title 34（Labor） | Title 44 ch. 7 art. 2（押金 §44-7-34） | Title 10 ch. 1（FBPA §10-1-390） | Magistrate Ct.（§15-10-2）；**$15,000** ⚪ | No | H |
 | HI | capitol.hawaii.gov | HRS ch. 387（工资工时）· ch. 388（支付） | HRS ch. 521（RLT Code）；押金 §521-44 | HRS ch. 480（§480-2；私诉 §480-13） | District Ct. Small Claims §633-27；**$5,000**（押金索无上限） | No（2025 SB 1037 未过） | H |
-| ID | legislature.idaho.gov | Title 44（ch. 15 最低工资）；Title 45 ch. 6 工资索 | §6-321（押金，Title 6 ch. 3）；**无一般 RLTA** | §48-601（ICPA） | Small Claims Dept. §1-2301；**$5,000** | No（⚪） | H |
+| ID | legislature.idaho.gov | Title 44（ch. 15 最低工资）；Title 45 ch. 6 工资索 | §6-321（押金，Title 6 ch. 3）；**无一般 RLTA** | §48-601（ICPA） | Small Claims Dept. §1-2301；**$15,000**（2026 ch. 196） | No（⚪） | H |
 | IL | ilga.gov | 820 ILCS 105（最低工资）· 820 ILCS 115（工资支付） | 765 ILCS 705 · **765 ILCS 710**（押金）；驱逐 735 ILCS 5/9-101 | 815 ILCS 505（ICFA） | Circuit Ct. 小额（Ill. S. Ct. R. 281–289）；**$10,000** | No（BIPA 740 ILCS 14／PIPA 815 ILCS 530 仅部门/泄露） | H |
 | IN | iga.in.gov | IC Title 22 art. 2（ch. 2/5/9） | IC 32-31（押金 ch. 3） | IC 24-5-0.5（DCSA） | Circuit/Superior small claims（IC 33-28-3-4）；**$10,000** | INCDPA（IC 24-15 · 2023），2026-01-01 | H |
 | IA | legis.iowa.gov | ch. 91A（工资）· ch. 91D（最低工资） | ch. 562A（URLTA）；押金 §562A.12 | §714.16（Iowa CFA） | Dist. Ct. ch. 631；**$6,500** | ICDPA 2023（ch. 715D），2025-01-01 | H |
 | KS | ksrevisor.gov | K.S.A. 44-313（Wage Payment Act）· 44-1201 | K.S.A. 58-2540–2573（RLTA） | K.S.A. 50-623（KCPA） | Dist. Ct. ch. 61 art. 27（§61-2701）；**$10,000** | No（⚪） | H |
 | KY | legislature.ky.gov | KRS ch. 337（Wages & Hours） | KRS ch. 383（URLTA）；押金 §383.580 | KRS 367.110（KCPA） | Dist. Ct. Small Claims KRS 24A.200–360；**$2,500** | KCDPA 2024（KRS 367.3611），2026-01-01 | H |
 | LA | legis.la.gov | La. R.S. 23:631–634；无州最低工资 | La. R.S. 9:3251–3253；LSA-C.C. art. 2668 | La. R.S. 51:1401（LUTPA） | City Ct. La. R.S. 13:5200；**$5,000** | **已立法·未生效**：LDPA 2026（Act 502，R.S. 51:1780.1），**2027-01-01** | H |
-| ME | legislature.maine.gov | 26 M.R.S.（ch. 7 工资工时；§664 最低工资） | 14 M.R.S. §§6021–6050；押金 §§6031–6038 | 5 M.R.S. §§207–214（UTPA） | Dist. Ct. 14 M.R.S. §7481；**$6,000** | No（⚪ 2026 法案未过） | M |
+| ME | legislature.maine.gov | 26 M.R.S.（ch. 7 工资工时；§664 最低工资） | 14 M.R.S. §§6021–6050；押金 §§6031–6038 | 5 M.R.S. §§207–214（UTPA） | Dist. Ct. 14 M.R.S. §7481；**$10,000**（2026-01-01） | No（⚪ 2026 法案未过） | M |
 | MD | mgaleg.maryland.gov | Labor & Employment Title 3 Subtitle 4（§3-401） | Real Prop. Title 8 Subtitle 2（押金 §8-203） | Com. Law Title 13 Subtitle 1（§13-101） | Dist. Ct. §4-405；**$5,000** | MODPA 2024（Com. Law §14-4601），2025-10-01 | H |
 | MA | malegislature.gov | c. 149 §§148–150C · c. 151（最低工资） | c. 186 §15B（押金）· c. 239 §8A | c. 93A | Dist./BMC c. 218 §21；**$7,000** | No（⚪ 两院版本在协商，未确认通过） | M |
 | MI | legislature.mi.gov | MCL 408.411（最低工资）· 408.471（工资支付） | MCL 554.601–616；押金 554.603 | MCL 445.901（MCPA） | Dist. Ct. Small Claims MCL 600.8401；**$7,000** | No | H |

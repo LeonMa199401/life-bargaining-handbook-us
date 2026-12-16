@@ -1,7 +1,7 @@
-# 人生博弈斗争手册 · 美国版（v0.6.2）— 中文说明
+# 人生博弈斗争手册 · 美国版（v0.8.0）— 中文说明
 
 > 不是翻译，是「同一套方法、换一套法源」＋「联网标准」。
-> 更新：2026-12-16 ｜ 规模：62 条判据壳 ＋ 51 法域底座卡（15 人口州详版＋36 标准版；最大城市叠加层 15 城）＋ 51 法域 Code Map ＋ 规则状态表 ＋ 无卡路径规程
+> 更新：2026-12-16 ｜ 规模：62 条判据壳 ＋ 51 法域底座卡（15 人口州详版＋36 标准版；押金五槽样例 42/51；最大城市叠加层 50 城）＋ 51 法域 Code Map ＋ 规则状态表 ＋ 无卡路径规程
 
 ---
 
@@ -12,9 +12,9 @@
 | `SKILL.md` | 主文件：Stage −1 法域定位 → 三阶入口 → 九字段输出格式 → 62 卡索引 → 州底座与定位 → 规则状态表 → 工具层 → 红线 |
 | `criteria/us-criteria-62.md` | 62 条判据全文：Rule → Why → Five slots shell（5 槽）→ Three actions, in order（3 步）→ When it fails → Sources；**卡内不写州数值** |
 | `criteria/_TEMPLATE_issue-card.md` | 新卡模板（含 3 道回归题与提交前自检） |
-| `protocols/state-data-protocol.md` | **SBL v2.2**：一州一张底座卡（8 格 A–H）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 51 法域入口表 · 四个出口（取不到 / 冲突 / 无检索 / 缓存） |
-| `protocols/state-base-cards.md` | **51 法域底座卡**：15 个人口州详版（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN；6 州附押金五槽样例）＋ 其余 36 法域标准版（8 格满，未核标 ⚪）；核于 2026-12-16 |
-| `protocols/city-overlays-2026-12-16.md` | 15 州最大城市的叠加条例（F 格） |
+| `protocols/state-data-protocol.md` | **SBL v2.3**：一州一张底座卡（8 格 A–H）· 通用定位算法（Tag → Code Map → 条文 → 五槽）· 五槽定义 · 51 法域入口表 · 四个出口（取不到 / 冲突 / 无检索 / 缓存） |
+| `protocols/state-base-cards.md` | **51 法域底座卡**：15 个人口州详版（CA/TX/FL/NY/PA/IL/OH/GA/NC/MI/NJ/VA/WA/AZ/TN；6 州附押金五槽样例）＋ 其余 36 法域标准版（8 格满；**押金五槽、C 列 filing fee/lawyer/de novo、E 列阴性项已二轮补核**）；核于 2026-12-16 |
+| `protocols/city-overlays-2026-12-16.md` | **50 城**叠加条例（F 格）：15 人口州最大城市 ＋ 36 标准版法域最大城市（DC 市=州） |
 | `protocols/tag-subtopics.md` | 7 个 Tag → 子主题 → 检索词 → 卡 ID / gap |
 | `protocols/next-step-protocol.md` | **Stage 3 无卡路径**：范围外分流 → D1–D4 分诊 → 可执行测试 → 五槽照填 → 六行 gap 块 → 停止规则 → rule of 3 反立卡膨胀 |
 | `protocols/rule-status-register.md` | **规则状态表**：LIVE／VACATED／WITHDRAWN／PENDING／SUNSET；触发复核；季度扫 |
@@ -59,4 +59,4 @@
 
 1. 季度扫（`protocols/rule-status-register.md` §5）：联邦公报 → 机构 → 51 法域（优先 15 人口州）立法/AG → 上诉法院。
 2. 缺口池（`protocols/tag-subtopics.md` 标 `gap` 的子主题）：同形态被真实问题撞上 ≥3 次 → 按 rule of 3 评估立卡；优先给已有卡的 When it fails 打一行补丁。
-3. 其余 36 法域的底座卡已建（标准版）：⚠️ 格（未核项）按运行时检索结果逐格补 ✅；城市叠加仅 15 城，其余按 F 格市政入口自查。
+3. 其余 36 法域的标准版卡已补押金五槽、C 列程序项与 E 列阴性项，城市叠加扩至 50 城；剩余 ⚪（SOL / arb_law / 部分城市工资与带薪假）按运行时检索逐格补 ✅；9 张详版州（PA/IL/OH/NC/MI/NJ/VA/AZ/TN）的押金五槽样例待补。

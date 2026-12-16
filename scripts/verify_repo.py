@@ -167,11 +167,23 @@ if len(st) != 51 or len(set(st)) != 51:
     errors.append("state-base-cards: expected 51 state cards, found %d (%s)" % (len(st), ",".join(st)))
 else:
     bl = re.split(r"(?m)^### [A-Z]{2} ", sbc)[1:]
+    dep = 0
     for code, body in zip(st, bl):
         for cell in ("**A**", "**B Code Map**", "**C**", "**D**", "**E**", "**F 城市**", "**G 联邦地板**", "**H 核验元**"):
             if cell not in body:
                 errors.append("state-base-cards: %s missing cell %s" % (code, cell))
-    ok.append("state-base-cards: 51 jurisdictions with cells A-H")
+        if "**押金五槽**" in body:
+            dep += 1
+    if dep < 42:
+        errors.append("state-base-cards: deposit five-slot line in only %d cards (expected >= 42)" % dep)
+    ok.append("state-base-cards: 51 jurisdictions with cells A-H; deposit five slots in %d cards" % dep)
+    # city overlays: >= 50 city sections
+    cov = read("protocols/city-overlays-2026-12-16.md")
+    ncity = len(re.findall(r"(?m)^### .+ [(][A-Z]{2}[)]", cov))
+    if ncity < 50:
+        errors.append("city-overlays: expected >= 50 city sections, found %d" % ncity)
+    else:
+        ok.append("city-overlays: %d city sections" % ncity)
 ts = read("protocols/tag-subtopics.md")
 tags = ["employment", "housing", "consumer", "privacy", "platform", "procedure", "public"]
 missing_tags = [x for x in tags if not re.search(r"(?m)^## \d+\. " + x + r"[（ ]", ts)]
