@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.8.10 — 2026-12-17 · README fact-checked against SKILL.md and the protocols
+- **Connecting point fixed**: the hero said "the state and city you actually live in"; Stage −1 says the connecting point is where the relationship sits (work performed · home · where you bought/subscribed), never just residence.
+- **Four questions reordered** to the order SKILL §1 actually asks: right → counterparty (and weak spot) → what you can actually collect → what it costs / when to stop; collection check wording taken from the toolset (who can pay · where the assets are · how long to enforce).
+- **Move order restated** as Next-Step Protocol §1 states it: the *default* order protect → demand → forum ("usually"), cards' own actions follow the same logic, not a rigid template — never padded to three.
+- **Stop rules completed**: added the two bullets the README had dropped (child/safety/liberty issue; court forum and cannot self-represent in English) and the rule that "get a lawyer" only counts if it says how (legal aid, bar referral, court self-help center) and by when.
+- **"When it fails" gate** aligned to the cards + the gap block line *What would change the answer*; **out-of-scope list** completed (family, criminal, immigration, tax, student discipline, personal-injury litigation). Deposit leverage row now starts with the written forwarding address (US-03 action ①). Chinese translation synced.
+
 ## v0.8.9 — 2026-12-17 · README puts the bargaining / decision engine up front
 - New README section **"It is a bargaining manual, not a legal encyclopedia"** + banner under the hero: the four decision questions every answer runs (what the right rests on · what you can actually collect · who the counterparty is and where they are weak · what it costs to try and when to stop), the fixed move order **protect → demand → forum**, a **leverage map** (deposit · firing · collector · subscription · platform · insurer — weak spot, first move, forum), the **"when it fails" gate**, **stop rules** (deadline ≤7 days, court paper, criminal exposure, signing a release, above cap / other side has counsel) and the red lines.
 - `docs/README-zh.md` translated to match (same two additions). Version bumped to 0.8.9 across the docs. No rule, card, state number or test changed.

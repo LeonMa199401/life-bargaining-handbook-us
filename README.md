@@ -2,7 +2,7 @@
 
 **Your landlord kept the deposit and says "the carpet was dirty." Your paycheck came up short. The hospital bill says the doctor was "out-of-network." The dealer says "as-is." Your boss just put a five-year non-compete in front of you. The debt collector is calling about a card you never opened.**
 
-This is a free, open-source **bargaining and rights-defense skill for Americans**: one folder you hand to an AI agent — or read yourself — that tells you, for the state and city you actually live in, **what your right rests on, the next three moves in order, when the rule fails, and what to verify before you act.** No "consult a lawyer" dead end. No listicle. No made-up statute numbers.
+This is a free, open-source **bargaining and rights-defense skill for Americans**: one folder you hand to an AI agent — or read yourself — that tells you, for the state and city the relationship actually sits in — where you work, where you rent, where you bought — **what your right rests on, the next three moves in order, when the rule fails, and what to verify before you act.** No "consult a lawyer" dead end. No listicle. No made-up statute numbers.
 
 **Not legal advice.** It is a protocol: the law is retrieved, the moves are concrete.
 
@@ -35,11 +35,13 @@ That is the shape of it: **paycheck, deposit, rent, debt, subscriptions, insuran
 A right on paper is worth nothing until you know what it is worth **to the person holding your money** — and what that person is afraid of. So every answer is a decision, and every decision runs the same four questions:
 
 1. **What is your right resting on?** — contract, statute, custom, or nothing. If it is "nothing," the answer says so and gives the general path instead of a comforting story.
-2. **What can you actually collect?** — who can pay, where the money is, what a court or agency can order, and what it costs in fees and months to get there. A $900 claim with a 2× statutory penalty and fee-shifting is a different weapon from a $900 claim with neither.
-3. **Who is the counterparty — and where are they weak?** — the landlord who needs the unit re-rented and fears a forfeiture order; the employer who needs a clean personnel file; the collector who must verify or stop; the platform that cares about chargebacks, app-store complaints and card-network disputes. The pack maps what they gain, what they fear, and the weak spot.
-4. **What does it cost to try — and when do you stop?** — expected recovery against time and risk; fast (small claims, agency complaint, chargeback) versus slow (litigation); and the stop rules below.
+2. **Who is the counterparty — and where are they weak?** — the landlord who needs the unit re-rented and fears a forfeiture order; the employer who needs a clean personnel file; the collector who must verify or stop; the platform that cares about chargebacks, app-store complaints and card-network disputes. The pack maps what they gain, what they fear, and the weak spot.
+3. **What can you actually collect?** — who can pay, where the money is, what a court or agency can order, and how long enforcement takes (the pack's collection check: who can pay · where the assets are · how long to enforce). A $900 claim with a 2× statutory penalty and fee-shifting is a different weapon from a $900 claim with neither.
+4. **What does it cost to try — and when do you stop?** — expected recovery against fees, months and risk; fast (small claims, agency complaint, chargeback) versus slow (litigation); and the stop rules below.
 
-### The move order is always the same: protect → demand → forum
+### The default move order: protect → demand → forum
+
+For a gap (no card) the three actions follow the triage order — ① protect the deadline or freeze the doorstep risk → ② demand & record → ③ forum. The cards' own three actions follow the same logic, not a rigid template: if a step is unnecessary, the answer says why and never pads to three.
 
 1. **Protect the clock and the doorstep.** Put the date on the calendar — it is the only asset that expires; do not sign the release, do not swap the locks, do not let a court paper go unanswered.
 2. **Put it in writing to whoever holds the money or the record.** A dated demand, dispute or objection, by the channel that leaves proof (email + certified mail), using the words the statute or the rulebook actually uses.
@@ -49,16 +51,16 @@ A right on paper is worth nothing until you know what it is worth **to the perso
 
 | Your fight | Their weak spot | Your first leverage move | Where it goes |
 |---|---|---|---|
-| Deposit kept, no itemized notice | The landlord's statutory clock — miss it and the claim is forfeited; your objection deadline starts on his notice | Today: dated demand (email + certified mail) naming the notice defect; calendar the objection | Small claims + the state's multiplier and fee-shifting |
+| Deposit kept, no itemized notice | The landlord's statutory clock — miss it and the claim is forfeited; your objection deadline starts on his notice | Today: give your forwarding address in writing, then a dated demand (email + certified mail) naming the notice defect; calendar the objection | Small claims + the state's multiplier and fee-shifting |
 | Fired after pregnancy disclosure or a safety complaint | The charge deadline and the clean file | Written reason request and a dated memo today; file the charge before the 180/300-day wall; open the unemployment claim | EEOC (or state FEPA) / OSHA §11(c) / state whistleblower law |
 | Collector calls about a card you never had | They must verify the debt or stop collecting | Written dispute within 30 days — collection freezes until they verify | FDCPA claim / CFPB / state AG |
 | Subscription keeps charging after you cancelled | The state automatic-renewal law's consent and cancellation rules | Written cancel + a card chargeback notice before the statement deadline | State AG / small claims |
 | Platform holds your $3,000 | The contract, the chargeback window, the app-store complaint record | Export the evidence today; written appeal quoting their own terms; card dispute in parallel | Contract claim / small claims (your state's cap) |
 | Insurer says the surgery is "not medically necessary" | The ERISA clock and the external-review right | Internal appeal with the doctor's letter — then external review | Plan administrator → state insurance department / federal external review |
 
-**The "when it fails" gate:** every rule comes with its expiry condition — the fact that changes the answer (a signed arbitration clause, a missed deadline, a lease that says otherwise). If nothing would change the answer, the answer is wrong.
+**The "when it fails" gate:** every card carries its expiry condition — the fact that changes the answer (a signed arbitration clause, a missed deadline, a lease that says otherwise) — and a gap answer must name it in a required line: **What would change the answer**.
 
-**Stop rules — the next move is "get a lawyer":** a deadline inside 7 days · a court paper or summons in hand · possible criminal exposure · about to sign a release or settlement · the amount is above the small-claims cap, or the other side has counsel.
+**Stop rules — the next move is "get a lawyer":** a deadline inside 7 days, or a court paper / summons in hand · possible criminal exposure · about to sign a release, settlement or waiver · the amount is above the small-claims cap, or the other side has counsel · a child, safety or liberty issue (custody, eviction with nowhere to go, a protective order) · the forum is a court and you cannot self-represent in English. And "get a lawyer" only counts if it says **how** — legal aid, bar referral, court self-help center — and by when.
 
 **Red lines that do not bend:** no violence, threats, harassment or illegal acts; no invented citations; no promised outcomes; the judgment and the three moves come from the pack — the decision is yours. Safety comes before strategy.
 
@@ -83,7 +85,7 @@ Every answer comes in the same nine fields: **Tag · Jurisdiction · Locate · F
 1. **It starts with where you are, not with the question.** State → city → special jurisdiction (federal employee, military, territory, non-U.S. user). A rule from the wrong state is worse than no rule.
 2. **It shows the state's own numbers — and refuses to guess.** 51 jurisdiction base cards (50 states + D.C.) + the largest city of each jurisdiction: deposit rules, small-claims caps and filing fees, lawyer/appeal/SOL, minimum wage, automatic-renewal, rent-control preemption, mini-WARN, non-compete, privacy. Unverified stays marked unverified and is never upgraded; another state's number is never borrowed.
 3. **It knows what is dead.** A Rule Status Register (LIVE / VACATED / WITHDRAWN / PENDING) sits in front of every federal rule — so it will not hand you the FTC non-compete ban, the CARS Rule or the click-to-cancel rule as if they were in force.
-4. **It refuses to fake a hit.** No matching card → a no-card playbook: an executable next step, the right forum or agency, and a stop rule — instead of a stretched card. Family law, criminal defense and immigration are outside the scope and it says so in one line.
+4. **It refuses to fake a hit.** No matching card → a no-card playbook: an executable next step, the right forum or agency, and a stop rule — instead of a stretched card. Family law, criminal law, immigration — also tax, student discipline and personal-injury litigation — are outside the scope, and it says so in one line.
 5. **It is tested in the open.** 50 realistic-voice questions and 50 real questions pulled from public Q&A, run with answers, scoring and raw transcripts committed: structure 50/50, 46 card hits, 3/3 dead-rule traps corrected, 0 borrowed numbers, 0 invented citations.
 6. **Safety comes before the law.** Crisis, self-harm, violence: a safety gate answers first and the legal steps wait.
 
@@ -236,6 +238,7 @@ Run `python scripts/verify_repo.py` (same as CI). It checks: markdown references
 
 ## Status & version
 
+- **v0.8.10** — **README fact-checked against SKILL.md**: connecting point fixed (the state/city where the relationship sits — work, home, purchase — not where you "live"); the four questions reordered to match SKILL §1 (right → counterparty → collect → cost); move order restated as the protocol states it ("usually", not a template; never padded to three); stop rules completed with the two missing protocol bullets (child/safety/liberty issue; cannot self-represent in English) and the "how" rule; "when it fails" gate and the out-of-scope list aligned with the cards and Next-Step Protocol §0/§5.
 - **v0.8.9** — **README: the bargaining and decision engine moved to the front**. New section *It is a bargaining manual, not a legal encyclopedia*: the four questions every answer answers (right · what you can actually collect · counterparty and weak spot · cost and when to stop), the fixed move order **protect → demand → forum**, a leverage map (deposit · firing · collector · subscription · platform · insurer), the "when it fails" gate, stop rules and red lines. `docs/README-zh.md` translated to match.
 - **v0.8.8** — **portable skill**: `SKILL.md` frontmatter now conforms to the open Agent Skills standard (`name` + `description`, extras under `metadata:`); root `AGENTS.md` / `GEMINI.md` / `CLAUDE.md` + project pointer skills in `.claude/skills/` and `.agents/skills/` + `scripts/install.py` so the repo installs on **Claude Code, Codex, Gemini CLI and Grok Build**; `docs/README-zh.md` added (Chinese translation).
 - **v0.8.7** — **U.S.-facing README**: the front page now opens with the problems Americans actually bring (deposit, paycheck, rent, surprise bills, debt, subscriptions, platforms, benefits), shows a recorded answer, and states what the pack refuses to do. GitHub launch.

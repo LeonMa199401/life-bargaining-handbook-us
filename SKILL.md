@@ -3,7 +3,7 @@ name: life-bargaining-handbook-us
 description: A plain-English bargaining and rights-defense handbook for people in the United States — landlord kept your deposit, paycheck or overtime short, surprise out-of-network bill, non-compete or arbitration clause, debt collector, robocalls, auto-renewing subscription, platform holding your funds, benefits cut. Gives the next three actions in order for your state and city, with the statute, deadline and forum, or a gap block when there is no card. Not legal advice.
 license: MIT
 metadata:
-  version: "0.8.9"
+  version: "0.8.10"
   status: sample-62-online
   display_name: 人生博弈斗争手册（美国版·样板）
   display_name_en: Life Bargaining Handbook — U.S. Edition (Sample)
@@ -241,6 +241,7 @@ Criteria are **not answers** (they carry no state numbers) and **not optional**:
 
 ## 10. Version note
 
+- **v0.8.10** — **README checked against the operating text**: connecting point (relationship location, not residence), the four questions in SKILL §1 order, move order as the protocol states it (default, not a rigid template; never pad to three), stop rules completed to all six bullets + the "how" requirement, "when it fails" gate and out-of-scope list matched to the cards and Next-Step Protocol §0/§5. Docs only; no rule, card or number changed.
 - **v0.8.9** — **README front page now states the bargaining / decision core**: added the four decision questions (right · collectability · counterparty & weak spot · cost & when to stop), the fixed move order protect → demand → forum, the leverage map, the "when it fails" gate, stop rules and red lines; Chinese translation synced. No rule, card or state number changed.
 - **v0.8.8** — **portable skill: installs on Claude Code · Codex · Gemini CLI · Grok Build**: `SKILL.md` frontmatter now conforms to the open Agent Skills standard (`name` + `description`, version/metadata moved under `metadata:`); added root `AGENTS.md` (Codex, Grok Build), `GEMINI.md` (Gemini CLI), `CLAUDE.md` (Claude Code), project-scope pointer skills in `.claude/skills/life-bargaining-handbook-us/` and `.agents/skills/life-bargaining-handbook-us/`, and `scripts/install.py` (links or copies the repo into `~/.claude/skills`, `~/.agents/skills`, `~/.gemini/skills` for the four agents). README gains an **Install on your agent** table; `docs/README-zh.md` is a Chinese translation of the front page. No rule, card or state number changed; verifier adds a frontmatter + adapters check.
 - **v0.8.7** — **U.S.-facing front page + GitHub launch**: `README.md` rewritten for an American reader — opens with the problems people actually bring (deposit withheld, short paycheck, out-of-network bill, "as-is" used car, non-compete, debt collector, robocalls, auto-renewals, platform funds held, benefits cut), shows a recorded nine-field answer (Q18 Tampa deposit), lists what the pack refuses to do, and states plainly which layers are English and which working notes are bilingual. No rule, card or state number changed.
