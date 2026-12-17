@@ -1,5 +1,15 @@
 # Life Bargaining Handbook — U.S. Edition
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 **Your landlord kept the deposit and says "the carpet was dirty." Your paycheck came up short. The hospital bill says the doctor was "out-of-network." The dealer says "as-is." Your boss just put a five-year non-compete in front of you. The debt collector is calling about a card you never opened.**
 
 This is a free, open-source **bargaining and rights-defense skill for Americans**: one folder you hand to an AI agent — or read yourself — that tells you, for the state and city the relationship actually sits in — where you work, where you rent, where you bought — **what your right rests on, the next three moves in order, when the rule fails, and what to verify before you act.** No "consult a lawyer" dead end. No listicle. No made-up statute numbers.
